@@ -1,12 +1,12 @@
 {
   "command": "monitor",
-  "run_id": "46134887127-1",
-  "checked_at": "2026-11-28T10:22:46.332202+00:00",
+  "run_id": "46178404234-1",
+  "checked_at": "2026-11-28T18:55:06.175425+00:00",
   "status": "BLOCKED",
   "details": {
     "channels_registered": 10,
     "channels_attempted": 2,
-    "new_leads": 1,
+    "new_leads": 0,
     "api_enabled": true
   },
   "blockers": [
