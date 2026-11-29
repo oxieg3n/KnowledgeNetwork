@@ -48,6 +48,14 @@
       "url": "https://www.youtube.com/watch?v=1NaKZpKM4MA",
       "video_id": "1NaKZpKM4MA"
     },
+    "video:1Q5_RvonEho": {
+      "created_at": "2026-11-29T17:47:41.140642+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Subnautica 2 | Tar Trek Update Trailer",
+      "url": "https://www.youtube.com/watch?v=1Q5_RvonEho",
+      "video_id": "1Q5_RvonEho"
+    },
     "video:1YKTm0L7734": {
       "created_at": "2026-11-25T22:29:30.522682+00:00",
       "kind": "new_video",
@@ -703,6 +711,14 @@
       "title": "6 Underrated Ways to Use ChatGPT",
       "url": "https://www.youtube.com/watch?v=ErOVIC-MGVA",
       "video_id": "ErOVIC-MGVA"
+    },
+    "video:F6-8-Re1pCw": {
+      "created_at": "2026-11-29T17:47:40.606424+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Eminence in Shadow: Phantom Echoes - Release Date Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw",
+      "video_id": "F6-8-Re1pCw"
     },
     "video:FNTz0CdqL6g": {
       "created_at": "2026-11-12T22:14:07.369806+00:00",
@@ -2224,6 +2240,14 @@
       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA",
       "video_id": "qPSI_u2aGTA"
     },
+    "video:qUZhJS2cYpc": {
+      "created_at": "2026-11-29T17:47:40.606413+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "I Am Monkey - Launch Trailer | PS VR2 Games",
+      "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
+      "video_id": "qUZhJS2cYpc"
+    },
     "video:qiZEzSyw6fo": {
       "created_at": "2026-11-12T21:57:23.629858+00:00",
       "kind": "new_video",
@@ -2765,6 +2789,7 @@
     "https://poweredby.oxieg3n.com/blog/cursor-voice-chat-coding-agents/": "6c62a3df84ea533493ecf0c92cfca2b0cf1daaa61f1037e5584ad8882f0ba26a",
     "https://poweredby.oxieg3n.com/blog/custom-websites-vs-templates/": "aacf225ff3adeae546ce8aada43fa4701409984f1ba1d19d8bbdc010b5493acd",
     "https://poweredby.oxieg3n.com/blog/dbt-evals-test-ai-analytics-answers/": "e7435558ae5e95fc144b28c3c8c87990a41b0b97ace21499d81637bd19078c43",
+    "https://poweredby.oxieg3n.com/blog/design-md-preserve-site-style/": "54574300a6f13edac14fd30eabc233161b32da17eaf60e15f2e1d2c389e9972a",
     "https://poweredby.oxieg3n.com/blog/docling-docx-structure-patch/": "903bdf1d9b3bb981ab3ee3403d95b30352e9a73356e42d581363c586dfc29954",
     "https://poweredby.oxieg3n.com/blog/dreamteam-crm-correction-approval/": "79898aba4e242e217af036b6c05488ad9f75bd09118f76f0155f2a2da52dc428",
     "https://poweredby.oxieg3n.com/blog/dsg-wordpress-type-controls/": "f3a464918d034ed9c7938ccd89f1d52e5f9fd457f10f4f4562f3272b250b4652",
@@ -2805,6 +2830,7 @@
     "https://poweredby.oxieg3n.com/blog/gunz-november-update-bounty-attendance/": "2f190378dde49043155987929dfe76d30f130d36769dd30d2db158a1c9fa64b0",
     "https://poweredby.oxieg3n.com/blog/hangten-design-rules-human-review/": "a197d73f186568703d1701585ee06cc766b73f5a53d1324dcd1226617bc1300d",
     "https://poweredby.oxieg3n.com/blog/hedy-topic-files-meeting-context/": "a1800577096230de7acf3896a7df90e6c8507d8b536916ce7e381a4e8cb8ce63",
+    "https://poweredby.oxieg3n.com/blog/hermes-0235-terminal-session-resume/": "bc914620a3d1011d202238ece8f31d58c71b908b0617c82e2a33c0270609597a",
     "https://poweredby.oxieg3n.com/blog/hex-package-registry-account-reset/": "9f45ab8000a4feae6699826c4678ad8d223ed1c013d199d83d2b2f5b8c0b37fa",
     "https://poweredby.oxieg3n.com/blog/highlevel-email-sync-disclosure/": "1436cce00df07296a37ee881f7f5605004f0af724309b76bc6a8e50334094f41",
     "https://poweredby.oxieg3n.com/blog/hugging-face-openrouter-routing-provider-keys/": "2a9fb7dc0fc3ef77bec3ddea73a50913a6cbdfb26b6bfe008e485a943716d7c2",
@@ -2819,6 +2845,8 @@
     "https://poweredby.oxieg3n.com/blog/make-lead-fields-retry-fixes/": "3c0fb0b4eede2a39ceafce682b038a86af16a5b55549b74c8fd98d3353426ce8",
     "https://poweredby.oxieg3n.com/blog/make-module-run-panel-search/": "818263d5dbfa898ad8145e98134ce19f315c61f9052f04e4d7b161a8d205b6ea",
     "https://poweredby.oxieg3n.com/blog/makers-mark-identity-rollout/": "47d9e90505fdb0aedd6d81ff6da00f7f629bef274ced93f1a8ace3890b968589",
+    "https://poweredby.oxieg3n.com/blog/managed-airflow-upgrade-checks/": "0e3d0a181c1b6483ec24f4b8bd1d54620a34e8527d9183bc3ffbf96f1c29a6e8",
+    "https://poweredby.oxieg3n.com/blog/measure-ai-review-rework-cost/": "4cb71ba7a20b3037808e0b30837d5ecdf240d1d4622e8051d8b75b17d47cb7d7",
     "https://poweredby.oxieg3n.com/blog/memos-26-11-1-upgrade-readiness/": "73eb25f599659e98f4b9fba244f1f5220b1debec88a8de3ec738862c30003759",
     "https://poweredby.oxieg3n.com/blog/meta-muse-spaces-client-work/": "1cd81d40e8ce2ae290f03c354ea9e26792ea6888fd97efe556b33cb8dffdcf37",
     "https://poweredby.oxieg3n.com/blog/microsoft-project-helix-console-pc-games/": "81a1246ebbc92c290c85b49fcf894287cb8bb37f3e4f3916bed78aba49a574dd",
@@ -2827,6 +2855,7 @@
     "https://poweredby.oxieg3n.com/blog/motive-fleet-agent-demo/": "bca2ca146309e3cf3102ceba0e1e09cd9bf3e1179299f7bfeb9d43b7ad01219e",
     "https://poweredby.oxieg3n.com/blog/n8n-contract-approval-handoff/": "6c99cd21a5636a7e114437fcd532eb26c7aacd9badd747dd36262f01d2aaef0a",
     "https://poweredby.oxieg3n.com/blog/ncentral-hf3-agent-probe-updates/": "03673990e79222d77d0b68acf104b944397f8e8df8024e4f3a18a38dcb839d44",
+    "https://poweredby.oxieg3n.com/blog/nextjs-165-rc-turbopack-minify-before-chunking/": "ed710b1eeb9a5f00442ec47e41a07042d861dad87137c66148ba65296466ba90",
     "https://poweredby.oxieg3n.com/blog/nextjs-canary-rsc-cache-miss/": "3c7d27d35837ad6294558defb500a9d81e45135a8cf8eac6b1e5deef73106c5c",
     "https://poweredby.oxieg3n.com/blog/nextjs-canary-stale-route-types/": "d95b6e8a2dcfcf8adb3ac1ff465f4ddf6b1d4b3317dc4bbbaa613b317f3c7c76",
     "https://poweredby.oxieg3n.com/blog/ngrok-mcp-account-change-review/": "8f896fa9f6bd968815bfe706ed7ab9f48d086c7a17af5413f0c2618a488a709d",
@@ -2834,6 +2863,7 @@
     "https://poweredby.oxieg3n.com/blog/nvidia-agent-memory-context-compaction/": "97f1f3a1216b58e2e4060f68b4d8a128a692b84b425a4bcce82cc2bbedb2c668",
     "https://poweredby.oxieg3n.com/blog/open-webui-tether-local-mcp-access/": "b2a16a68c71e208cca789775e26371a75406a0d5ad163354856dbd5abe37d368",
     "https://poweredby.oxieg3n.com/blog/openai-embedded-assessment-evidence-limits/": "d1d1aae236251843416f6baced8f958777c97f8054c1cf7e3a934cee3f956907",
+    "https://poweredby.oxieg3n.com/blog/openclaw-2026-11-12-codex-worker-replies/": "5d6e928801af2f96f3a8b17c099718ebe25a26b4ba21d82f2547f57ef6925c7a",
     "https://poweredby.oxieg3n.com/blog/openclaw-long-session-restart-reliability/": "5841bbfc5f3ba10fcded0bcaf62e6fb0da707e934f72d6191fbca402077e5661",
     "https://poweredby.oxieg3n.com/blog/opencode-config-only-model-picker/": "5bb8bac591d8c0b980c16ac286fa91bd6aed8c228a8030229d30f3a547ca72f6",
     "https://poweredby.oxieg3n.com/blog/openhands-140-agent-workspace/": "e6b980e56d5459f37270835357305a7cb7dd0e838e70ee77ab082521349acd07",
@@ -2848,6 +2878,7 @@
     "https://poweredby.oxieg3n.com/blog/power-platform-environment-creation-cutoff/": "9b4723080eea65097d6d4fe18d6baa0f3d65cb7afad9b725f00ec98fe4ed132b",
     "https://poweredby.oxieg3n.com/blog/practical-ai-automation-small-business/": "6f29c3fe615878529e8a372d0722dbfa2bab32ff32d024a507a70a65ea53de2f",
     "https://poweredby.oxieg3n.com/blog/ps5-qssr-spider-man-rollout/": "67dd974deb5dd6176c62e1410c75138f592c9685044504236a5363288fe69dc8",
+    "https://poweredby.oxieg3n.com/blog/pydantic-ai-conversation-store-backends/": "0893a1db35d7a4d61560afec531abdc5e12265399840cefc11ae95d9e287fb25",
     "https://poweredby.oxieg3n.com/blog/pydantic-ai-windows-workspace-host-access/": "8a0bae139ec6e3791fc2b56bc9ba7562bdcf9e32c9c2762648db579f938eab7a",
     "https://poweredby.oxieg3n.com/blog/qwen-code-repository-event-filter/": "31afcfb9e43ad6ded67fe8be2afa8f7d2b01bb86409d716c6d06bf007155d340",
     "https://poweredby.oxieg3n.com/blog/react-flow-thirteen-migration-checks/": "52b38353d6edb0446147ac2656d65bb7fa0cbc32f1a232e1b49f8a56cc11a9d3",
@@ -2862,7 +2893,9 @@
     "https://poweredby.oxieg3n.com/blog/sneg-classic-strategy-pc-rereleases/": "5fae562d4a4af7e134c1fa294ee856c234765a6b0766eb07285cd91947256d9e",
     "https://poweredby.oxieg3n.com/blog/sons-sparta-ps4-hermes-erebus/": "c158b7a1cfd708568f73eee6d21d7bdedc2199d644f3aa402dd5d8cf72f73c93",
     "https://poweredby.oxieg3n.com/blog/splatoon-3-12-friends-season-timing/": "cd0e750753fd5d962259899e89ee38f09a9afaa88c2092bfea5640f85051f3cb",
+    "https://poweredby.oxieg3n.com/blog/stripe-checkout-tests-ai-generated-code/": "abb64986adba803ff3129599561713dc74d969910ad879966f3bfafd6e446032",
     "https://poweredby.oxieg3n.com/blog/super-meat-boy-again-familiar-new/": "0d1a722eb26cf92afaa774dd8befdede9bc8614f3fc3d3c03dfd3a5d9b5cc8a6",
+    "https://poweredby.oxieg3n.com/blog/tanstack-start-vitest-app-transforms/": "1c686f64f67222d85fe894424345b407d1d1c33463a163abbc37a7f9253be662",
     "https://poweredby.oxieg3n.com/blog/taste-ui-ux-pro-max-ai-design/": "6e67d327d2fed71d145a17284e5f1e2e3006c0193e285b33fc5faf16bb53409d",
     "https://poweredby.oxieg3n.com/blog/the-spotter-dig-or-die-console-launch/": "43c3f328dcafd1e2338a087836d06809bbb6b38cee4359909d650619563f2e82",
     "https://poweredby.oxieg3n.com/blog/todays-gaming-recap-2026-11-14/": "8d387b745abb0312e03c6ae8cc04c5f9be650e6739b0d4da8c822a089cafb9ab",
@@ -2903,8 +2936,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-11-28T01:57:51.345482+00:00",
-      "last_monitored_at": "2026-11-28T01:57:51.345371+00:00",
+      "last_attempt_at": "2026-11-29T17:47:40.606605+00:00",
+      "last_monitored_at": "2026-11-29T17:47:40.606531+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -3158,8 +3191,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-11-28T01:57:51.864684+00:00",
-      "last_monitored_at": "2026-11-28T01:57:51.864554+00:00",
+      "last_attempt_at": "2026-11-29T17:47:41.140833+00:00",
+      "last_monitored_at": "2026-11-29T17:47:41.140695+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -4834,6 +4867,19 @@
         "status": "needs_editorial_review",
         "title": "What to approve before an agent changes Vercel compute"
       },
+      "2418beb4e16293fdebf44c78c9e86dbf94dce047db5db3af317cd98cb0678c89": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/stripe-checkout-tests-ai-generated-code/",
+        "discovered_at": "2026-11-29T17:47:41.496258+00:00",
+        "id": "2418beb4e16293fdebf44c78c9e86dbf94dce047db5db3af317cd98cb0678c89",
+        "live_verified_at": "2026-11-29T17:47:41.496233+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 02:11:09 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "abb64986adba803ff3129599561713dc74d969910ad879966f3bfafd6e446032",
+        "status": "needs_editorial_review",
+        "title": "Four Tests for an AI-Built Stripe Checkout Integration"
+      },
       "251008619385d4f87d059a9862db4c7da97beaeb524d7ae67d2a942ded8000d1": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/copilot-cloud-sandbox-shared-compute-billing/",
@@ -4873,6 +4919,19 @@
         "status": "needs_editorial_review",
         "title": "Maker's Mark refreshes its identity around red wax"
       },
+      "282d278773a1600e5df37a05367f6494353bf5b0c23a2437ad089a42476d6e49": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/tanstack-start-vitest-app-transforms/",
+        "discovered_at": "2026-11-29T17:47:41.402205+00:00",
+        "id": "282d278773a1600e5df37a05367f6494353bf5b0c23a2437ad089a42476d6e49",
+        "live_verified_at": "2026-11-29T17:47:41.402182+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 17:10:44 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "1c686f64f67222d85fe894424345b407d1d1c33463a163abbc37a7f9253be662",
+        "status": "needs_editorial_review",
+        "title": "TanStack Start Brings Its App Transforms to Vitest"
+      },
       "286283c6f2ab5ec88b2ae4c161562ac10dd77144035370f9be14ca1ee153c49a": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/bonsai-2-5-local-coding-agent-memory/",
@@ -4911,6 +4970,19 @@
         "source_version": "9b21c822756077033c6f72fb7c39d30c34c27677f76dd37082ea4eb250644dc2",
         "status": "needs_editorial_review",
         "title": "Workspace MCP's OAuth cutoff: check the client, not just the login"
+      },
+      "299f60bda5490232934fa96a30282a6044e58ba94e54dd6e88925457ac57ba74": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/openclaw-2026-11-12-codex-worker-replies/",
+        "discovered_at": "2026-11-29T17:47:41.697807+00:00",
+        "id": "299f60bda5490232934fa96a30282a6044e58ba94e54dd6e88925457ac57ba74",
+        "live_verified_at": "2026-11-29T17:47:41.697782+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 17:02:39 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "5d6e928801af2f96f3a8b17c099718ebe25a26b4ba21d82f2547f57ef6925c7a",
+        "status": "needs_editorial_review",
+        "title": "OpenClaw Fixes Lost Replies From Reused Codex Workers"
       },
       "29afc73211d47cfca47c143f95f441c1f8ede8b057747b5a78bdccffec71c90a": {
         "attempts": 0,
@@ -5171,6 +5243,19 @@
         "source_version": "3c7d27d35837ad6294558defb500a9d81e45135a8cf8eac6b1e5deef73106c5c",
         "status": "needs_editorial_review",
         "title": "Next.js canary fixes an RSC cache-miss navigation failure"
+      },
+      "4773bbd8fa19eb62fe578a4f2870c13bf41b9b5ea6efc546e50cf00ef712c334": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/measure-ai-review-rework-cost/",
+        "discovered_at": "2026-11-29T17:47:41.901901+00:00",
+        "id": "4773bbd8fa19eb62fe578a4f2870c13bf41b9b5ea6efc546e50cf00ef712c334",
+        "live_verified_at": "2026-11-29T17:47:41.901877+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 14:14:44 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "4cb71ba7a20b3037808e0b30837d5ecdf240d1d4622e8051d8b75b17d47cb7d7",
+        "status": "needs_editorial_review",
+        "title": "Did AI Save Time, or Hand the Work to Your Reviewers?"
       },
       "49ca49be7d8722ec13aef78dbd4c76e8bba2937db305b5bba4102707c200149e": {
         "attempts": 0,
@@ -5653,6 +5738,19 @@
         "status": "needs_editorial_review",
         "title": "Shopify\u2019s ChatGPT checkout switch isn\u2019t a visibility switch"
       },
+      "8e97b2aa647a7c09ccfe3cd5c0a4ba4c57c2a43e72e4608eeafb5e2014775e80": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/design-md-preserve-site-style/",
+        "discovered_at": "2026-11-29T17:47:42.263861+00:00",
+        "id": "8e97b2aa647a7c09ccfe3cd5c0a4ba4c57c2a43e72e4608eeafb5e2014775e80",
+        "live_verified_at": "2026-11-29T17:47:42.263837+00:00",
+        "original_published_at": "Sat, 28 Nov 2026 02:09:42 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "54574300a6f13edac14fd30eabc233161b32da17eaf60e15f2e1d2c389e9972a",
+        "status": "needs_editorial_review",
+        "title": "How to Use DESIGN.md to Keep an AI-Built Page on Brand"
+      },
       "901cf38b0c8414c3a20e2628a6f267941aec8f9c0fd38ea5387482914e3706e7": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/ruby-httpx-oj-json-disclosure/",
@@ -5769,6 +5867,19 @@
         "source_version": "1436cce00df07296a37ee881f7f5605004f0af724309b76bc6a8e50334094f41",
         "status": "needs_editorial_review",
         "title": "HighLevel now explains who can read your synced email"
+      },
+      "9e79649745f57f89e3e3314d8f07eef62a696a6841ee714da15c51da444a1e0e": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/pydantic-ai-conversation-store-backends/",
+        "discovered_at": "2026-11-29T17:47:41.605795+00:00",
+        "id": "9e79649745f57f89e3e3314d8f07eef62a696a6841ee714da15c51da444a1e0e",
+        "live_verified_at": "2026-11-29T17:47:41.605771+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 02:18:52 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "0893a1db35d7a4d61560afec531abdc5e12265399840cefc11ae95d9e287fb25",
+        "status": "needs_editorial_review",
+        "title": "Pydantic AI Adds Database-Backed Conversation Storage"
       },
       "a019274c59bbf5151c1f2254c00dfd7c2d4aeca236736f0f32632baf012c9f16": {
         "attempts": 0,
@@ -6017,6 +6128,19 @@
         "status": "needs_editorial_review",
         "title": "Cloudflare\u2019s November 17 compatibility date needs a migration check"
       },
+      "bb431a1b793998769946f98c55d330e4fdb753ffdc66215f94769bdb4dd6ed53": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/hermes-0235-terminal-session-resume/",
+        "discovered_at": "2026-11-29T17:47:41.987569+00:00",
+        "id": "bb431a1b793998769946f98c55d330e4fdb753ffdc66215f94769bdb4dd6ed53",
+        "live_verified_at": "2026-11-29T17:47:41.987544+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 16:12:58 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "bc914620a3d1011d202238ece8f31d58c71b908b0617c82e2a33c0270609597a",
+        "status": "needs_editorial_review",
+        "title": "Hermes Agent 0.23.5 Can Resume Sessions in a Supporting Terminal"
+      },
       "bcf1f8a0e471478562d9514522994671dc8a2be65d5c2acf5dddee2b1b91ea57": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/google-cloud-php-patch-redeploy-checklist/",
@@ -6147,6 +6271,19 @@
         "status": "needs_editorial_review",
         "title": "OpenClaw 2026.11.4 focuses on long sessions and restart recovery"
       },
+      "c8509341e3ef58b948f9b8ce6b18d02615d4006c89a38cd1a149d979d7e4c4e0": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/managed-airflow-upgrade-checks/",
+        "discovered_at": "2026-11-29T17:47:42.181134+00:00",
+        "id": "c8509341e3ef58b948f9b8ce6b18d02615d4006c89a38cd1a149d979d7e4c4e0",
+        "live_verified_at": "2026-11-29T17:47:42.181108+00:00",
+        "original_published_at": "Sat, 28 Nov 2026 02:34:32 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "0e3d0a181c1b6483ec24f4b8bd1d54620a34e8527d9183bc3ffbf96f1c29a6e8",
+        "status": "needs_editorial_review",
+        "title": "What Google\u2019s Managed Airflow Upgrade Check Can Tell You"
+      },
       "c8f1f8e920dbe212912f0c9adc58ed6acad789c7b9bf87aa1869e6a190c5c605": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/hangten-design-rules-human-review/",
@@ -6159,6 +6296,19 @@
         "source_version": "a197d73f186568703d1701585ee06cc766b73f5a53d1324dcd1226617bc1300d",
         "status": "needs_editorial_review",
         "title": "Hang Ten\u2019s AI design handover puts the review criteria in writing"
+      },
+      "ca36b558456610098ed45cb00bae6f88be319bc6cea7dd8f123899ea04e06c09": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/nextjs-165-rc-turbopack-minify-before-chunking/",
+        "discovered_at": "2026-11-29T17:47:41.805725+00:00",
+        "id": "ca36b558456610098ed45cb00bae6f88be319bc6cea7dd8f123899ea04e06c09",
+        "live_verified_at": "2026-11-29T17:47:41.805702+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 14:23:49 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "ed710b1eeb9a5f00442ec47e41a07042d861dad87137c66148ba65296466ba90",
+        "status": "needs_editorial_review",
+        "title": "Next.js 16.5 RC Changes When Turbopack Minifies Your Code"
       },
       "cdd3b4a50cde9c9e99aaed8b9f7c6bbdbb0a32a196814ca758587d8cf13d69fc": {
         "attempts": 0,
@@ -8844,6 +8994,26 @@
         "url": "https://www.youtube.com/watch?v=1NaKZpKM4MA",
         "video_id": "1NaKZpKM4MA"
       },
+      "1Q5_RvonEho": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-11-29T17:47:41.140621+00:00",
+        "id": "1Q5_RvonEho",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-29T17:00:38Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Subnautica 2 | Tar Trek Update Trailer",
+        "url": "https://www.youtube.com/watch?v=1Q5_RvonEho",
+        "video_id": "1Q5_RvonEho"
+      },
       "1YKTm0L7734": {
         "api_verification": "verified",
         "attempts": 0,
@@ -10522,6 +10692,26 @@
         "title": "6 Underrated Ways to Use ChatGPT",
         "url": "https://www.youtube.com/watch?v=ErOVIC-MGVA",
         "video_id": "ErOVIC-MGVA"
+      },
+      "F6-8-Re1pCw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-11-29T17:47:40.606421+00:00",
+        "id": "F6-8-Re1pCw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-28T09:00:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Eminence in Shadow: Phantom Echoes - Release Date Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw",
+        "video_id": "F6-8-Re1pCw"
       },
       "FNTz0CdqL6g": {
         "api_verification": "verified",
@@ -14443,6 +14633,26 @@
         "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA",
         "video_id": "qPSI_u2aGTA"
       },
+      "qUZhJS2cYpc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-11-29T17:47:40.606388+00:00",
+        "id": "qUZhJS2cYpc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-28T13:00:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "I Am Monkey - Launch Trailer | PS VR2 Games",
+        "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
+        "video_id": "qUZhJS2cYpc"
+      },
       "qiZEzSyw6fo": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15665,7 +15875,7 @@
       "upload": 0
     },
     "2026-11-29": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -16121,7 +16331,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 833,
+  "revision": 843,
   "rights_ledger": {},
   "runs": [
     {
@@ -18066,6 +18276,31 @@
       },
       "run_id": "46243919269-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-11-29T17:47:39.941910+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "46291567456-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-11-29T17:47:41.161664+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 9
+      },
+      "run_id": "46291567456-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
