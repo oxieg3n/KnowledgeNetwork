@@ -2216,6 +2216,14 @@
       "url": "https://www.youtube.com/watch?v=qOxyLmDUsFY",
       "video_id": "qOxyLmDUsFY"
     },
+    "video:qPSI_u2aGTA": {
+      "created_at": "2026-11-29T00:36:02.588560+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA",
+      "video_id": "qPSI_u2aGTA"
+    },
     "video:qiZEzSyw6fo": {
       "created_at": "2026-11-12T21:57:23.629858+00:00",
       "kind": "new_video",
@@ -2255,6 +2263,14 @@
       "title": "\ud83d\udc2a Kingdom Two Crowns: Pharaoh Lands | Launching December 1st, 2026! \u2600\ufe0f",
       "url": "https://www.youtube.com/watch?v=sEQOI49VJlA",
       "video_id": "sEQOI49VJlA"
+    },
+    "video:sHWEMk0l2iU": {
+      "created_at": "2026-11-29T00:36:02.588572+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.",
+      "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU",
+      "video_id": "sHWEMk0l2iU"
     },
     "video:sOdmxvqhBq0": {
       "created_at": "2026-11-21T01:30:03.340534+00:00",
@@ -2971,8 +2987,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-11-27T08:24:59.577774+00:00",
-      "last_monitored_at": "2026-11-27T08:24:59.577664+00:00",
+      "last_attempt_at": "2026-11-29T00:36:02.588725+00:00",
+      "last_monitored_at": "2026-11-29T00:36:02.588602+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -3028,8 +3044,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-11-27T08:24:58.947088+00:00",
-      "last_monitored_at": "2026-11-27T08:24:58.946949+00:00",
+      "last_attempt_at": "2026-11-29T00:36:02.107884+00:00",
+      "last_monitored_at": "2026-11-29T00:36:02.107746+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -6630,6 +6646,15 @@
         "discovered_at": "2026-11-23T00:50:03.079812+00:00",
         "id": "2026-11-22",
         "local_date": "2026-11-22",
+        "rights_path": "original_required",
+        "status": "needs_verified_story_lineup",
+        "story_ids": []
+      },
+      "2026-11-28": {
+        "attempts": 0,
+        "discovered_at": "2026-11-29T00:36:02.616258+00:00",
+        "id": "2026-11-28",
+        "local_date": "2026-11-28",
         "rights_path": "original_required",
         "status": "needs_verified_story_lineup",
         "story_ids": []
@@ -14398,6 +14423,26 @@
         "url": "https://www.youtube.com/watch?v=qOxyLmDUsFY",
         "video_id": "qOxyLmDUsFY"
       },
+      "qPSI_u2aGTA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-11-29T00:36:02.588540+00:00",
+        "id": "qPSI_u2aGTA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-28T17:03:54Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Sharing code gives more people a chance to spot problems and fix them.",
+        "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA",
+        "video_id": "qPSI_u2aGTA"
+      },
       "qiZEzSyw6fo": {
         "api_verification": "verified",
         "attempts": 0,
@@ -14500,6 +14545,26 @@
         "title": "\ud83d\udc2a Kingdom Two Crowns: Pharaoh Lands | Launching December 1st, 2026! \u2600\ufe0f",
         "url": "https://www.youtube.com/watch?v=sEQOI49VJlA",
         "video_id": "sEQOI49VJlA"
+      },
+      "sHWEMk0l2iU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-11-29T00:36:02.588568+00:00",
+        "id": "sHWEMk0l2iU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-27T18:06:08Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.",
+        "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU",
+        "video_id": "sHWEMk0l2iU"
       },
       "sOdmxvqhBq0": {
         "api_verification": "verified",
@@ -15595,7 +15660,7 @@
       "upload": 0
     },
     "2026-11-28": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -16051,7 +16116,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 814,
+  "revision": 824,
   "rights_ledger": {},
   "runs": [
     {
@@ -17955,6 +18020,31 @@
         "new_leads": 0
       },
       "run_id": "46178404234-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-11-29T00:36:01.627671+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "46207152240-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Editorial lineup, original script and approved narration/render required; no filler generated"
+      ],
+      "checked_at": "2026-11-29T00:36:02.616097+00:00",
+      "command": "recap",
+      "details": {},
+      "run_id": "46207152240-1",
       "status": "BLOCKED"
     }
   ],
