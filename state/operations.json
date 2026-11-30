@@ -1224,6 +1224,14 @@
       "url": "https://www.youtube.com/watch?v=Qk4R02ZS1BQ",
       "video_id": "Qk4R02ZS1BQ"
     },
+    "video:Qr4xU7lJi7o": {
+      "created_at": "2026-11-30T21:27:26.035694+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "NVIDIA GTC DC starts on Tuesday. Who's ready?",
+      "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o",
+      "video_id": "Qr4xU7lJi7o"
+    },
     "video:QsIDIiED5kc": {
       "created_at": "2026-11-12T21:57:26.204259+00:00",
       "kind": "new_video",
@@ -1263,6 +1271,14 @@
       "title": "Fable: Deep Dive Into New Gameplay With Playground Games | Official XBOX Podcast",
       "url": "https://www.youtube.com/watch?v=RoIL8hDHF9A",
       "video_id": "RoIL8hDHF9A"
+    },
+    "video:RqZM1E16sDc": {
+      "created_at": "2026-11-30T21:27:26.035716+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+      "video_id": "RqZM1E16sDc"
     },
     "video:TBzQebgt9Ww": {
       "created_at": "2026-11-26T05:00:05.435360+00:00",
@@ -2745,7 +2761,9 @@
     "https://poweredby.oxieg3n.com/blog/a2ui-native-component-catalog/": "8fd5919c33001bc38f493dfefa2c9edf006a17a76b279734595afb672336af03",
     "https://poweredby.oxieg3n.com/blog/ag-ui-langgraph-changed-input-approval/": "702b6bf124b551e715a6849fe0231d79609ae252e5e8a0ddb5b23b3de7513085",
     "https://poweredby.oxieg3n.com/blog/ag2-cached-token-accounting/": "87a196f505aee655efeb089b2d17f3ac5afe2d5d9539aabee499551984cc5942",
+    "https://poweredby.oxieg3n.com/blog/agentic-pm-claude-code-codex-delegation/": "f1e52daf0328ce0032051828d6a534bfce5cbd4c7e2288d9bfbc4e7f4df937a1",
     "https://poweredby.oxieg3n.com/blog/ai-memory-correction-test/": "accb85819d8cab6394ed45eb5fdce153be778476c64ff728a1e62c12ec0fc71d",
+    "https://poweredby.oxieg3n.com/blog/alphasignal-ai-news-feed-account-links/": "4955d24e06760a82d35a0b28f2d88c4fc426b25a5bb8f39c5e85843b0aa4542d",
     "https://poweredby.oxieg3n.com/blog/android-developer-verification-github-apk/": "de4f10ae2108d14d5c585510fb929415bc57b258222ccd1c6f5e0b5e211eda11",
     "https://poweredby.oxieg3n.com/blog/anthropic-rust-api-migration-parity-checks/": "21c820782831a0fe5787870d7be432b107126028b6f135bdfe8374f6dd73bd96",
     "https://poweredby.oxieg3n.com/blog/apple-health-ai-study-consent-evidence/": "3cfd8bf5b88f8545874095f331e3bad3ea143479adea837ba30c33daacaf0dc5",
@@ -2793,6 +2811,7 @@
     "https://poweredby.oxieg3n.com/blog/docling-docx-structure-patch/": "903bdf1d9b3bb981ab3ee3403d95b30352e9a73356e42d581363c586dfc29954",
     "https://poweredby.oxieg3n.com/blog/dreamteam-crm-correction-approval/": "79898aba4e242e217af036b6c05488ad9f75bd09118f76f0155f2a2da52dc428",
     "https://poweredby.oxieg3n.com/blog/dsg-wordpress-type-controls/": "f3a464918d034ed9c7938ccd89f1d52e5f9fd457f10f4f4562f3272b250b4652",
+    "https://poweredby.oxieg3n.com/blog/eve-160-evaluate-next-turn-fixed-history/": "bef78324c10499eb22f6d1fc2323df49958650c188534cdc014e3527c14fe51b",
     "https://poweredby.oxieg3n.com/blog/executorch-webgpu-browser-evaluation/": "9abf5221aef8fa90b54145f3bd53a1384d47fd38c4046af513ad7c74e3848de2",
     "https://poweredby.oxieg3n.com/blog/fable-model-cost-accepted-result/": "b8fd754b0a8f31090301200fb13fa430968d37f45a9c2b34776f2dd01634d1e0",
     "https://poweredby.oxieg3n.com/blog/ffxiv-return-campaign-login-clock/": "654f432db52867b4c1b78695f950f1bd2384ea8ec40058583c93d45fbe0ec239",
@@ -2835,6 +2854,7 @@
     "https://poweredby.oxieg3n.com/blog/highlevel-email-sync-disclosure/": "1436cce00df07296a37ee881f7f5605004f0af724309b76bc6a8e50334094f41",
     "https://poweredby.oxieg3n.com/blog/hugging-face-openrouter-routing-provider-keys/": "2a9fb7dc0fc3ef77bec3ddea73a50913a6cbdfb26b6bfe008e485a943716d7c2",
     "https://poweredby.oxieg3n.com/blog/inkling-2-mini-local-memory/": "67f4babe893eb2b19921814f65203e762d5c5b6aa4fdba79f492a02ba1ef85de",
+    "https://poweredby.oxieg3n.com/blog/kanal-opening-variable-type-wayfinding/": "1cbd84128fe8e049efdec0cacce5a8d55c4cfbdfd2260d699f4e46cf9ca4e6e9",
     "https://poweredby.oxieg3n.com/blog/katalon-ai-test-runner-evidence-review/": "95d77966e906ac3b90a089b43236371a3cf134a9cfd1ba313963d120997b5d00",
     "https://poweredby.oxieg3n.com/blog/langchain-mistral-reasoning-streams-python-floor/": "fac6550185671875d3d41125c56d96c71616c6d9f91eb80c886785e8c3f75775",
     "https://poweredby.oxieg3n.com/blog/langgraph-child-stream-events-restored/": "72e1e324f6df11687ce81ea7aeef7798cd88219394f49d5074a662165418cb3e",
@@ -2860,12 +2880,14 @@
     "https://poweredby.oxieg3n.com/blog/nextjs-canary-stale-route-types/": "d95b6e8a2dcfcf8adb3ac1ff465f4ddf6b1d4b3317dc4bbbaa613b317f3c7c76",
     "https://poweredby.oxieg3n.com/blog/ngrok-mcp-account-change-review/": "8f896fa9f6bd968815bfe706ed7ab9f48d086c7a17af5413f0c2618a488a709d",
     "https://poweredby.oxieg3n.com/blog/nod-local-agent-first-test/": "970c34ad755c7328f9e97b2f33fb9ac3eb213038ad0fba04a9d5546e4e5e1133",
+    "https://poweredby.oxieg3n.com/blog/nuxt-pwa-205-ssr-safe-prompts/": "2979e0d0afb8e78cf3bbcf60aae31671fd4e393915754314e846ddda357330ae",
     "https://poweredby.oxieg3n.com/blog/nvidia-agent-memory-context-compaction/": "97f1f3a1216b58e2e4060f68b4d8a128a692b84b425a4bcce82cc2bbedb2c668",
     "https://poweredby.oxieg3n.com/blog/open-webui-tether-local-mcp-access/": "b2a16a68c71e208cca789775e26371a75406a0d5ad163354856dbd5abe37d368",
     "https://poweredby.oxieg3n.com/blog/openai-embedded-assessment-evidence-limits/": "d1d1aae236251843416f6baced8f958777c97f8054c1cf7e3a934cee3f956907",
     "https://poweredby.oxieg3n.com/blog/openclaw-2026-11-12-codex-worker-replies/": "5d6e928801af2f96f3a8b17c099718ebe25a26b4ba21d82f2547f57ef6925c7a",
     "https://poweredby.oxieg3n.com/blog/openclaw-long-session-restart-reliability/": "5841bbfc5f3ba10fcded0bcaf62e6fb0da707e934f72d6191fbca402077e5661",
     "https://poweredby.oxieg3n.com/blog/opencode-config-only-model-picker/": "5bb8bac591d8c0b980c16ac286fa91bd6aed8c228a8030229d30f3a547ca72f6",
+    "https://poweredby.oxieg3n.com/blog/opencode-rune-native-desktop-browser-engine/": "a091809b5dbb46ad954a15b6a96500bc748d245d68af55b546b2c8f71b8e4fba",
     "https://poweredby.oxieg3n.com/blog/openhands-140-agent-workspace/": "e6b980e56d5459f37270835357305a7cb7dd0e838e70ee77ab082521349acd07",
     "https://poweredby.oxieg3n.com/blog/openhands-canvas-projects-preview/": "03f8792f6ffd70c74dc2dc304836bba0573154e24fd3e20d1a286fe5c0e180c6",
     "https://poweredby.oxieg3n.com/blog/openmausbot-reviewer-handoff-trail/": "3544c973bbe968a033a39a1b803f164a1c61afc8fc852d55f7fe8e9cd8c12a4c",
@@ -3020,8 +3042,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-11-29T00:36:02.588725+00:00",
-      "last_monitored_at": "2026-11-29T00:36:02.588602+00:00",
+      "last_attempt_at": "2026-11-30T21:27:26.035859+00:00",
+      "last_monitored_at": "2026-11-30T21:27:26.035739+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -3077,8 +3099,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-11-29T00:36:02.107884+00:00",
-      "last_monitored_at": "2026-11-29T00:36:02.107746+00:00",
+      "last_attempt_at": "2026-11-30T21:27:25.481204+00:00",
+      "last_monitored_at": "2026-11-30T21:27:25.481087+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -4672,6 +4694,19 @@
         "status": "needs_editorial_review",
         "title": "Microsoft\u2019s Release Planner deadline arrives: check your planning links"
       },
+      "11e11b33b680e948b33c9a4a4d6da9ff068f44b93233ce12147e96538e603a8f": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/nuxt-pwa-205-ssr-safe-prompts/",
+        "discovered_at": "2026-11-30T21:27:26.551504+00:00",
+        "id": "11e11b33b680e948b33c9a4a4d6da9ff068f44b93233ce12147e96538e603a8f",
+        "live_verified_at": "2026-11-30T21:27:26.551485+00:00",
+        "original_published_at": "Mon, 30 Nov 2026 16:15:13 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "2979e0d0afb8e78cf3bbcf60aae31671fd4e393915754314e846ddda357330ae",
+        "status": "needs_editorial_review",
+        "title": "Nuxt PWA 2.0.5 Fixes Install Prompts During Server Rendering"
+      },
       "1606f442b3fcf0a4090e41f6560558380a5e03fd41429583c35e55c6c95f53ed": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/langgraph-child-stream-events-restored/",
@@ -4749,6 +4784,19 @@
         "source_version": "f3a464918d034ed9c7938ccd89f1d52e5f9fd457f10f4f4562f3272b250b4652",
         "status": "needs_editorial_review",
         "title": "Design Studio for Gutenberg brings finer type control to WordPress"
+      },
+      "1ca94ca5df81be895624b86b1f4e6676df51aeef048d3c6aae38264c8ad04207": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/kanal-opening-variable-type-wayfinding/",
+        "discovered_at": "2026-11-30T21:27:29.435056+00:00",
+        "id": "1ca94ca5df81be895624b86b1f4e6676df51aeef048d3c6aae38264c8ad04207",
+        "live_verified_at": "2026-11-30T21:27:29.435037+00:00",
+        "original_published_at": "Sun, 29 Nov 2026 23:13:08 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "1cbd84128fe8e049efdec0cacce5a8d55c4cfbdfd2260d699f4e46cf9ca4e6e9",
+        "status": "needs_editorial_review",
+        "title": "KANAL Opens in Brussels With a Typeface Built to Change"
       },
       "1cbc2216e525ee1d16f69a8b8470256af1cadbfcb97a46c49f0396b9e4f663cf": {
         "attempts": 0,
@@ -4944,6 +4992,19 @@
         "source_version": "ce4f14c5829cafa2105c02ff33d1891bdbbd35e61a19946fde0440502e41eb13",
         "status": "needs_editorial_review",
         "title": "Bonsai 2.5 Fits in a 6 GB File. Will Your Coding Agent Fit?"
+      },
+      "28f5e22d8eb792b7efc941526c7f142e40c210453db47e9da698b52dd56718d6": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/opencode-rune-native-desktop-browser-engine/",
+        "discovered_at": "2026-11-30T21:27:26.450080+00:00",
+        "id": "28f5e22d8eb792b7efc941526c7f142e40c210453db47e9da698b52dd56718d6",
+        "live_verified_at": "2026-11-30T21:27:26.450065+00:00",
+        "original_published_at": "Mon, 30 Nov 2026 17:15:29 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "a091809b5dbb46ad954a15b6a96500bc748d245d68af55b546b2c8f71b8e4fba",
+        "status": "needs_editorial_review",
+        "title": "OpenCode Rune Starts Without Chromium. Its Browser Engine Downloads Separately."
       },
       "295817c4472b1f27a49d76a74586ac9df2a7d2e4edb49f07e1d17d85c1cbc6a3": {
         "attempts": 0,
@@ -5399,6 +5460,19 @@
         "source_version": "fb9016538935074b13e8f668e45b5b0447c5ad175b0851c9db977d0947a8d372",
         "status": "needs_editorial_review",
         "title": "Original Xbox games on PC: check compatibility and achievements"
+      },
+      "5e230efc1cac79fb4dcc4e8ff49137a1037bb50d2b07e67c06adb335158adf26": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/agentic-pm-claude-code-codex-delegation/",
+        "discovered_at": "2026-11-30T21:27:27.192959+00:00",
+        "id": "5e230efc1cac79fb4dcc4e8ff49137a1037bb50d2b07e67c06adb335158adf26",
+        "live_verified_at": "2026-11-30T21:27:27.192940+00:00",
+        "original_published_at": "Mon, 30 Nov 2026 02:06:15 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "f1e52daf0328ce0032051828d6a534bfce5cbd4c7e2288d9bfbc4e7f4df937a1",
+        "status": "needs_editorial_review",
+        "title": "Agentic PM Lets Claude Code and Codex Send Each Other Jobs"
       },
       "615be919d7a9d9e1c0149a5cb80ae13e21e61d66c23ae96ebe7a436a5bbc0066": {
         "attempts": 0,
@@ -6167,6 +6241,19 @@
         "status": "needs_editorial_review",
         "title": "Apple's health AI study: read the research and consent separately"
       },
+      "bf982b8f9b8ab8bb8ad75df2b55f6fdfea401c96c41b8026db3b8ffdc0d7e075": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/eve-160-evaluate-next-turn-fixed-history/",
+        "discovered_at": "2026-11-30T21:27:26.749798+00:00",
+        "id": "bf982b8f9b8ab8bb8ad75df2b55f6fdfea401c96c41b8026db3b8ffdc0d7e075",
+        "live_verified_at": "2026-11-30T21:27:26.749777+00:00",
+        "original_published_at": "Mon, 30 Nov 2026 16:24:16 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "bef78324c10499eb22f6d1fc2323df49958650c188534cdc014e3527c14fe51b",
+        "status": "needs_editorial_review",
+        "title": "Vercel Eve 1.6.0 Lets You Test the Next Turn Without Replaying the Whole Chat"
+      },
       "bff4e7b63bb3410081fe0d54123b3066a2ec53fbb89c6cd1d5f8e22561bc281f": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/vercel-daemon-traces-export-path/",
@@ -6413,6 +6500,19 @@
         "source_version": "2484b2f41bce4e73221ea5d09481dbc4f0af77a536d1f81f3f574d73a3efd8b7",
         "status": "needs_editorial_review",
         "title": "Canva can generate your promo video in chat. Keep the offer editable."
+      },
+      "d66b68e50e630323a235507195aa764b5ca9c59e5ba5d9cd135223aff7f15241": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/alphasignal-ai-news-feed-account-links/",
+        "discovered_at": "2026-11-30T21:27:26.998120+00:00",
+        "id": "d66b68e50e630323a235507195aa764b5ca9c59e5ba5d9cd135223aff7f15241",
+        "live_verified_at": "2026-11-30T21:27:26.998099+00:00",
+        "original_published_at": "Mon, 30 Nov 2026 17:28:35 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "4955d24e06760a82d35a0b28f2d88c4fc426b25a5bb8f39c5e85843b0aa4542d",
+        "status": "needs_editorial_review",
+        "title": "AlphaSignal\u2019s AI News Feed Can Be Useful Without Connecting GitHub"
       },
       "d6962e397219a61cfb0f0fa4523fad92fa8677476303005ee3af6713312ffd13": {
         "attempts": 0,
@@ -12016,6 +12116,26 @@
         "url": "https://www.youtube.com/watch?v=Qk4R02ZS1BQ",
         "video_id": "Qk4R02ZS1BQ"
       },
+      "Qr4xU7lJi7o": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-11-30T21:27:26.035673+00:00",
+        "id": "Qr4xU7lJi7o",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-29T21:13:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "NVIDIA GTC DC starts on Tuesday. Who's ready?",
+        "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o",
+        "video_id": "Qr4xU7lJi7o"
+      },
       "QsIDIiED5kc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12119,6 +12239,26 @@
         "title": "Fable: Deep Dive Into New Gameplay With Playground Games | Official XBOX Podcast",
         "url": "https://www.youtube.com/watch?v=RoIL8hDHF9A",
         "video_id": "RoIL8hDHF9A"
+      },
+      "RqZM1E16sDc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-11-30T21:27:26.035712+00:00",
+        "id": "RqZM1E16sDc",
+        "live_state": "upcoming",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-25T01:00:39Z",
+        "rights_path": "original_required",
+        "status": "wait_for_completed_video",
+        "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+        "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+        "video_id": "RqZM1E16sDc"
       },
       "TBzQebgt9Ww": {
         "api_verification": "verified",
@@ -15889,7 +16029,7 @@
       "upload": 0
     },
     "2026-11-30": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -16345,7 +16485,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 862,
+  "revision": 872,
   "rights_ledger": {},
   "runs": [
     {
@@ -18355,6 +18495,31 @@
       },
       "run_id": "46380003782-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-11-30T21:27:24.906574+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "46516912934-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-11-30T21:27:26.060284+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 6
+      },
+      "run_id": "46516912934-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
