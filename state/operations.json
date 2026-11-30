@@ -3048,8 +3048,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-11-28T18:55:07.416102+00:00",
-      "last_monitored_at": "2026-11-28T18:55:07.415968+00:00",
+      "last_attempt_at": "2026-11-30T08:14:45.475861+00:00",
+      "last_monitored_at": "2026-11-30T08:14:45.475725+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -3135,8 +3135,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-11-28T18:55:06.843359+00:00",
-      "last_monitored_at": "2026-11-28T18:55:06.843270+00:00",
+      "last_attempt_at": "2026-11-30T08:14:45.046645+00:00",
+      "last_monitored_at": "2026-11-30T08:14:45.046541+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -15887,6 +15887,11 @@
       "general": 18,
       "search": 0,
       "upload": 0
+    },
+    "2026-11-30": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -16340,7 +16345,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 853,
+  "revision": 862,
   "rights_ledger": {},
   "runs": [
     {
@@ -18334,6 +18339,21 @@
       "command": "recap",
       "details": {},
       "run_id": "46327147455-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-11-30T08:14:44.528000+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "46380003782-1",
       "status": "BLOCKED"
     }
   ],
