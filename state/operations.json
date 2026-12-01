@@ -2986,8 +2986,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-11-29T08:43:10.268891+00:00",
-      "last_monitored_at": "2026-11-29T08:43:10.268712+00:00",
+      "last_attempt_at": "2026-12-01T10:52:54.900600+00:00",
+      "last_monitored_at": "2026-12-01T10:52:54.900441+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -3127,8 +3127,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-11-29T08:43:10.721269+00:00",
-      "last_monitored_at": "2026-11-29T08:43:10.721136+00:00",
+      "last_attempt_at": "2026-12-01T10:52:55.616032+00:00",
+      "last_monitored_at": "2026-12-01T10:52:55.615886+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -16032,6 +16032,11 @@
       "general": 12,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-01": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -16485,7 +16490,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 872,
+  "revision": 881,
   "rights_ledger": {},
   "runs": [
     {
@@ -18520,6 +18525,21 @@
       },
       "run_id": "46516912934-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-01T10:52:54.277830+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "46630961790-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
