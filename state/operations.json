@@ -1728,6 +1728,14 @@
       "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ",
       "video_id": "aAbtjH0-oQQ"
     },
+    "video:aQve3I79ctk": {
+      "created_at": "2026-12-03T11:31:32.812444+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Bluey's Happy Snaps \u2013 Christmas Update Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=aQve3I79ctk",
+      "video_id": "aQve3I79ctk"
+    },
     "video:aRIFzzr_Mi0": {
       "created_at": "2026-11-18T02:53:35.187861+00:00",
       "kind": "new_video",
@@ -2128,6 +2136,14 @@
       "url": "https://www.youtube.com/watch?v=jwDYCmVM2z8",
       "video_id": "jwDYCmVM2z8"
     },
+    "video:k1EhsKPpG8c": {
+      "created_at": "2026-12-03T11:31:32.812472+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Make a wish.",
+      "url": "https://www.youtube.com/watch?v=k1EhsKPpG8c",
+      "video_id": "k1EhsKPpG8c"
+    },
     "video:kI9IT2QJX7A": {
       "created_at": "2026-12-02T08:58:53.635508+00:00",
       "kind": "new_video",
@@ -2295,6 +2311,14 @@
       "title": "For The King II - A Mother Below Free Update/Dust To Dust Paid Character Pack DLC | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=o-nRCd6YHls",
       "video_id": "o-nRCd6YHls"
+    },
+    "video:o0PrjF7u8ow": {
+      "created_at": "2026-12-03T11:31:32.812459+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Kirby and the World Beyond \u2013 Pre-Order Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
+      "video_id": "o0PrjF7u8ow"
     },
     "video:oAruxERyZOc": {
       "created_at": "2026-11-26T23:50:02.662148+00:00",
@@ -2511,6 +2535,14 @@
       "title": "Arknights: Endfield - Meeting You in the World o'Shrooms Version Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=qv2ve1vmULY",
       "video_id": "qv2ve1vmULY"
+    },
+    "video:ryRx7Z-BrI0": {
+      "created_at": "2026-12-03T11:31:32.812422+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Minecraft Dungeons II: The Humblers Awaken \u2013 Launch Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=ryRx7Z-BrI0",
+      "video_id": "ryRx7Z-BrI0"
     },
     "video:s-P09UGp4eE": {
       "created_at": "2026-11-18T02:53:34.617955+00:00",
@@ -2965,7 +2997,7 @@
       "ranking": "best_available"
     },
     "UCGIY_O-8vW4rfX98KlMkvRg": {
-      "checked_at": "2026-11-18T11:37:38.919577+00:00",
+      "checked_at": "2026-12-03T11:31:33.644552+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -2990,12 +3022,12 @@
       "ranking": "best_available"
     },
     "UCXZCJLdBC09xxGZ6gcdrc6A": {
-      "checked_at": "2026-11-19T11:35:39.287229+00:00",
+      "checked_at": "2026-12-03T11:31:34.419421+00:00",
       "count": 10,
       "ranking": "best_available"
     },
     "UC_x5XG1OV2P6uZZ5FSM9Ttw": {
-      "checked_at": "2026-11-19T11:35:39.008016+00:00",
+      "checked_at": "2026-12-03T11:31:34.028846+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -3262,8 +3294,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-11-30T00:09:09.786066+00:00",
-      "last_monitored_at": "2026-11-30T00:09:09.785973+00:00",
+      "last_attempt_at": "2026-12-03T11:31:32.812697+00:00",
+      "last_monitored_at": "2026-12-03T11:31:32.812494+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -3433,8 +3465,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-11-30T00:09:10.261195+00:00",
-      "last_monitored_at": "2026-11-30T00:09:10.261077+00:00",
+      "last_attempt_at": "2026-12-03T11:31:33.236823+00:00",
+      "last_monitored_at": "2026-12-03T11:31:33.236758+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -13652,6 +13684,26 @@
         "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ",
         "video_id": "aAbtjH0-oQQ"
       },
+      "aQve3I79ctk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-03T11:31:32.812436+00:00",
+        "id": "aQve3I79ctk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-01T18:00:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Bluey's Happy Snaps \u2013 Christmas Update Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=aQve3I79ctk",
+        "video_id": "aQve3I79ctk"
+      },
       "aRIFzzr_Mi0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -14685,6 +14737,26 @@
         "url": "https://www.youtube.com/watch?v=jwDYCmVM2z8",
         "video_id": "jwDYCmVM2z8"
       },
+      "k1EhsKPpG8c": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-03T11:31:32.812467+00:00",
+        "id": "k1EhsKPpG8c",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-11-30T23:00:23Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Make a wish.",
+        "url": "https://www.youtube.com/watch?v=k1EhsKPpG8c",
+        "video_id": "k1EhsKPpG8c"
+      },
       "kI9IT2QJX7A": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15114,6 +15186,26 @@
         "title": "For The King II - A Mother Below Free Update/Dust To Dust Paid Character Pack DLC | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=o-nRCd6YHls",
         "video_id": "o-nRCd6YHls"
+      },
+      "o0PrjF7u8ow": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-03T11:31:32.812453+00:00",
+        "id": "o0PrjF7u8ow",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-01T14:00:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Kirby and the World Beyond \u2013 Pre-Order Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
+        "video_id": "o0PrjF7u8ow"
       },
       "oAruxERyZOc": {
         "api_verification": "verified",
@@ -15670,6 +15762,26 @@
         "title": "Arknights: Endfield - Meeting You in the World o'Shrooms Version Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=qv2ve1vmULY",
         "video_id": "qv2ve1vmULY"
+      },
+      "ryRx7Z-BrI0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-03T11:31:32.812395+00:00",
+        "id": "ryRx7Z-BrI0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-01T20:00:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Minecraft Dungeons II: The Humblers Awaken \u2013 Launch Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=ryRx7Z-BrI0",
+        "video_id": "ryRx7Z-BrI0"
       },
       "s-P09UGp4eE": {
         "api_verification": "verified",
@@ -16910,6 +17022,11 @@
       "general": 6,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-03": {
+      "general": 8,
+      "search": 3,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -17363,7 +17480,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 890,
+  "revision": 905,
   "rights_ledger": {},
   "runs": [
     {
@@ -19428,6 +19545,31 @@
       },
       "run_id": "46846396458-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-03T11:31:32.122117+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 4
+      },
+      "run_id": "47096747591-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-03T11:31:33.271660+00:00",
+      "command": "archive",
+      "details": {
+        "candidates": 30
+      },
+      "run_id": "47096747591-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
