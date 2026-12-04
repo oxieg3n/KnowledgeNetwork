@@ -16,6 +16,14 @@
       "url": "https://www.youtube.com/watch?v=-O0tMcyH4Wo",
       "video_id": "-O0tMcyH4Wo"
     },
+    "video:-myejXOjk7k": {
+      "created_at": "2026-12-04T23:54:32.782996+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Build & launch in Webflow Campaigns",
+      "url": "https://www.youtube.com/watch?v=-myejXOjk7k",
+      "video_id": "-myejXOjk7k"
+    },
     "video:-wJapkOeArE": {
       "created_at": "2026-11-26T05:00:05.435348+00:00",
       "kind": "new_video",
@@ -855,6 +863,14 @@
       "title": "The Eminence in Shadow: Phantom Echoes - Release Date Announcement Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw",
       "video_id": "F6-8-Re1pCw"
+    },
+    "video:FLqiRrZ8o-Y": {
+      "created_at": "2026-12-04T23:54:32.782986+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Redesign a Website with ChatGPT \u2013 Webflow tutorial",
+      "url": "https://www.youtube.com/watch?v=FLqiRrZ8o-Y",
+      "video_id": "FLqiRrZ8o-Y"
     },
     "video:FNTz0CdqL6g": {
       "created_at": "2026-11-12T22:14:07.369806+00:00",
@@ -2320,6 +2336,14 @@
       "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es",
       "video_id": "ha-gDrDm8Es"
     },
+    "video:hqgBX6wlhKs": {
+      "created_at": "2026-12-04T23:54:32.783001+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Intro to Responsive Design \u2014 Webflow Tutorial",
+      "url": "https://www.youtube.com/watch?v=hqgBX6wlhKs",
+      "video_id": "hqgBX6wlhKs"
+    },
     "video:hwKct_1ilEQ": {
       "created_at": "2026-11-26T23:50:02.270189+00:00",
       "kind": "new_video",
@@ -2559,6 +2583,14 @@
       "title": "How to claim your business in ChatGPT with Shopify",
       "url": "https://www.youtube.com/watch?v=mX7wHNnsghs",
       "video_id": "mX7wHNnsghs"
+    },
+    "video:mZBW7hyPd58": {
+      "created_at": "2026-12-04T23:54:32.783006+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "View Source: Early look at Webflow\u2019s next-gen agentic CMS",
+      "url": "https://www.youtube.com/watch?v=mZBW7hyPd58",
+      "video_id": "mZBW7hyPd58"
     },
     "video:mdSB_Fizm0A": {
       "created_at": "2026-11-12T21:57:07.518758+00:00",
@@ -3152,6 +3184,14 @@
       "url": "https://www.youtube.com/watch?v=vVVdxMwPBuA",
       "video_id": "vVVdxMwPBuA"
     },
+    "video:vZUHF0DC8oM": {
+      "created_at": "2026-12-04T23:54:32.783011+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "A website that scrolls like a film",
+      "url": "https://www.youtube.com/watch?v=vZUHF0DC8oM",
+      "video_id": "vZUHF0DC8oM"
+    },
     "video:vdBDMj2UhDg": {
       "created_at": "2026-11-12T21:57:04.667509+00:00",
       "kind": "new_video",
@@ -3666,8 +3706,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-01T10:52:54.900600+00:00",
-      "last_monitored_at": "2026-12-01T10:52:54.900441+00:00",
+      "last_attempt_at": "2026-12-04T23:54:32.783126+00:00",
+      "last_monitored_at": "2026-12-04T23:54:32.783018+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -3807,8 +3847,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-01T10:52:55.616032+00:00",
-      "last_monitored_at": "2026-12-01T10:52:55.615886+00:00",
+      "last_attempt_at": "2026-12-04T23:54:33.269571+00:00",
+      "last_monitored_at": "2026-12-04T23:54:33.269523+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -9703,6 +9743,26 @@
         "url": "https://www.youtube.com/watch?v=-O0tMcyH4Wo",
         "video_id": "-O0tMcyH4Wo"
       },
+      "-myejXOjk7k": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-04T23:54:32.782993+00:00",
+        "id": "-myejXOjk7k",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-03T15:37:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Build & launch in Webflow Campaigns",
+        "url": "https://www.youtube.com/watch?v=-myejXOjk7k",
+        "video_id": "-myejXOjk7k"
+      },
       "-wJapkOeArE": {
         "api_verification": "verified",
         "attempts": 0,
@@ -11852,6 +11912,26 @@
         "title": "The Eminence in Shadow: Phantom Echoes - Release Date Announcement Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw",
         "video_id": "F6-8-Re1pCw"
+      },
+      "FLqiRrZ8o-Y": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-04T23:54:32.782964+00:00",
+        "id": "FLqiRrZ8o-Y",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-04T14:15:08Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Redesign a Website with ChatGPT \u2013 Webflow tutorial",
+        "url": "https://www.youtube.com/watch?v=FLqiRrZ8o-Y",
+        "video_id": "FLqiRrZ8o-Y"
       },
       "FNTz0CdqL6g": {
         "api_verification": "verified",
@@ -15637,6 +15717,26 @@
         "url": "https://www.youtube.com/watch?v=ha-gDrDm8Es",
         "video_id": "ha-gDrDm8Es"
       },
+      "hqgBX6wlhKs": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-04T23:54:32.782999+00:00",
+        "id": "hqgBX6wlhKs",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-02T16:36:31Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Intro to Responsive Design \u2014 Webflow Tutorial",
+        "url": "https://www.youtube.com/watch?v=hqgBX6wlhKs",
+        "video_id": "hqgBX6wlhKs"
+      },
       "hwKct_1ilEQ": {
         "api_verification": "verified",
         "attempts": 0,
@@ -16257,6 +16357,26 @@
         "title": "How to claim your business in ChatGPT with Shopify",
         "url": "https://www.youtube.com/watch?v=mX7wHNnsghs",
         "video_id": "mX7wHNnsghs"
+      },
+      "mZBW7hyPd58": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-04T23:54:32.783004+00:00",
+        "id": "mZBW7hyPd58",
+        "live_state": "upcoming",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-02T06:00:36Z",
+        "rights_path": "original_required",
+        "status": "wait_for_completed_video",
+        "title": "View Source: Early look at Webflow\u2019s next-gen agentic CMS",
+        "url": "https://www.youtube.com/watch?v=mZBW7hyPd58",
+        "video_id": "mZBW7hyPd58"
       },
       "mdSB_Fizm0A": {
         "api_verification": "verified",
@@ -17791,6 +17911,26 @@
         "url": "https://www.youtube.com/watch?v=vVVdxMwPBuA",
         "video_id": "vVVdxMwPBuA"
       },
+      "vZUHF0DC8oM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-04T23:54:32.783009+00:00",
+        "id": "vZUHF0DC8oM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-01T20:35:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "A website that scrolls like a film",
+        "url": "https://www.youtube.com/watch?v=vZUHF0DC8oM",
+        "video_id": "vZUHF0DC8oM"
+      },
       "vdBDMj2UhDg": {
         "api_verification": "verified",
         "attempts": 0,
@@ -18504,7 +18644,7 @@
       "upload": 0
     },
     "2026-12-04": {
-      "general": 6,
+      "general": 11,
       "search": 0,
       "upload": 0
     }
@@ -18960,7 +19100,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 923,
+  "revision": 931,
   "rights_ledger": {},
   "runs": [
     {
@@ -21079,6 +21219,21 @@
         "new_leads": 12
       },
       "run_id": "47381854606-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-04T23:54:32.092289+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 5
+      },
+      "run_id": "47450380511-1",
       "status": "BLOCKED"
     }
   ],
