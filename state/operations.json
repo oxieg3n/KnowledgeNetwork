@@ -584,6 +584,14 @@
       "url": "https://www.youtube.com/watch?v=82S5ZTYwcbk",
       "video_id": "82S5ZTYwcbk"
     },
+    "video:82q_tzFR-BI": {
+      "created_at": "2026-12-05T23:14:20.909702+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+      "video_id": "82q_tzFR-BI"
+    },
     "video:86m1y-Ku6Y8": {
       "created_at": "2026-11-25T22:29:30.522671+00:00",
       "kind": "new_video",
@@ -1160,6 +1168,14 @@
       "url": "https://www.youtube.com/watch?v=Hv1-wDoeF84",
       "video_id": "Hv1-wDoeF84"
     },
+    "video:HyOg_PdrvGg": {
+      "created_at": "2026-12-05T23:14:20.909695+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Getting started with dots",
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+      "video_id": "HyOg_PdrvGg"
+    },
     "video:Hz9lmh9NBp0": {
       "created_at": "2026-11-16T01:00:11.753735+00:00",
       "kind": "new_video",
@@ -1239,6 +1255,14 @@
       "title": "SOMBRAS: negative frames - Launch Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=J3WgBkU6_Eo",
       "video_id": "J3WgBkU6_Eo"
+    },
+    "video:JCR6OzPjFsI": {
+      "created_at": "2026-12-05T23:14:21.518723+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "POV: You\u2019re spending the holidays in a haunted castle \ud83d\udd6f\ufe0f",
+      "url": "https://www.youtube.com/watch?v=JCR6OzPjFsI",
+      "video_id": "JCR6OzPjFsI"
     },
     "video:JEgTn37Sk50": {
       "created_at": "2026-11-21T17:29:31.495064+00:00",
@@ -3920,6 +3944,14 @@
       "url": "https://www.youtube.com/watch?v=vZUHF0DC8oM",
       "video_id": "vZUHF0DC8oM"
     },
+    "video:v_8JKG3rwQc": {
+      "created_at": "2026-12-05T23:14:20.909684+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
+      "video_id": "v_8JKG3rwQc"
+    },
     "video:vdBDMj2UhDg": {
       "created_at": "2026-11-12T21:57:04.667509+00:00",
       "kind": "new_video",
@@ -4570,8 +4602,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-04T07:53:39.621552+00:00",
-      "last_monitored_at": "2026-12-04T07:53:39.621449+00:00",
+      "last_attempt_at": "2026-12-05T23:14:21.518831+00:00",
+      "last_monitored_at": "2026-12-05T23:14:21.518738+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -4657,8 +4689,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-04T07:53:39.203453+00:00",
-      "last_monitored_at": "2026-12-04T07:53:39.203370+00:00",
+      "last_attempt_at": "2026-12-05T23:14:20.909900+00:00",
+      "last_monitored_at": "2026-12-05T23:14:20.909819+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -12125,6 +12157,28 @@
         "url": "https://www.youtube.com/watch?v=82S5ZTYwcbk",
         "video_id": "82S5ZTYwcbk"
       },
+      "82q_tzFR-BI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-05T23:14:20.909699+00:00",
+        "id": "82q_tzFR-BI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-04T16:00:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How GoDaddy scales security with OpenAI Daybreak",
+        "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+        "video_id": "82q_tzFR-BI"
+      },
       "86m1y-Ku6Y8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -13599,6 +13653,28 @@
         "url": "https://www.youtube.com/watch?v=Hv1-wDoeF84",
         "video_id": "Hv1-wDoeF84"
       },
+      "HyOg_PdrvGg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-05T23:14:20.909692+00:00",
+        "id": "HyOg_PdrvGg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-04T18:00:05Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Getting started with dots",
+        "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+        "video_id": "HyOg_PdrvGg"
+      },
       "Hz9lmh9NBp0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -13798,6 +13874,26 @@
         "title": "SOMBRAS: negative frames - Launch Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=J3WgBkU6_Eo",
         "video_id": "J3WgBkU6_Eo"
+      },
+      "JCR6OzPjFsI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
+        "channel_name": "Google",
+        "discovered_at": "2026-12-05T23:14:21.518706+00:00",
+        "id": "JCR6OzPjFsI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-04T16:59:43Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "POV: You\u2019re spending the holidays in a haunted castle \ud83d\udd6f\ufe0f",
+        "url": "https://www.youtube.com/watch?v=JCR6OzPjFsI",
+        "video_id": "JCR6OzPjFsI"
       },
       "JEgTn37Sk50": {
         "api_verification": "verified",
@@ -20687,6 +20783,28 @@
         "url": "https://www.youtube.com/watch?v=vZUHF0DC8oM",
         "video_id": "vZUHF0DC8oM"
       },
+      "v_8JKG3rwQc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-05T23:14:20.909663+00:00",
+        "id": "v_8JKG3rwQc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-04T22:31:42Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How GoDaddy scales security with OpenAI Daybreak",
+        "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
+        "video_id": "v_8JKG3rwQc"
+      },
       "vdBDMj2UhDg": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21505,7 +21623,7 @@
       "upload": 0
     },
     "2026-12-05": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -21961,7 +22079,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 952,
+  "revision": 961,
   "rights_ledger": {},
   "runs": [
     {
@@ -24136,6 +24254,21 @@
       },
       "run_id": "47546373126-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-05T23:14:20.240629+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 4
+      },
+      "run_id": "47581320865-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
