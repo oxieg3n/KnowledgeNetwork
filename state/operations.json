@@ -4526,8 +4526,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-04T23:54:32.783126+00:00",
-      "last_monitored_at": "2026-12-04T23:54:32.783018+00:00",
+      "last_attempt_at": "2026-12-06T13:26:08.159400+00:00",
+      "last_monitored_at": "2026-12-06T13:26:08.159268+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -4667,8 +4667,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-04T23:54:33.269571+00:00",
-      "last_monitored_at": "2026-12-04T23:54:33.269523+00:00",
+      "last_attempt_at": "2026-12-06T13:26:08.685787+00:00",
+      "last_monitored_at": "2026-12-06T13:26:08.685726+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -21654,6 +21654,11 @@
       "general": 18,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-06": {
+      "general": 5,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -22107,7 +22112,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 970,
+  "revision": 979,
   "rights_ledger": {},
   "runs": [
     {
@@ -24312,6 +24317,31 @@
       },
       "run_id": "47605790409-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-06T13:26:07.463425+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "47654950503-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-06T13:26:08.727352+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "47654950503-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
