@@ -1392,6 +1392,14 @@
       "url": "https://www.youtube.com/watch?v=L9DeimIaJmA",
       "video_id": "L9DeimIaJmA"
     },
+    "video:L9gUT4N1Duk": {
+      "created_at": "2026-12-06T03:57:22.516282+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
+      "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk",
+      "video_id": "L9gUT4N1Duk"
+    },
     "video:LQnfddO2ICw": {
       "created_at": "2026-11-12T23:07:37.009564+00:00",
       "kind": "new_video",
@@ -4574,8 +4582,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-04T16:58:24.756487+00:00",
-      "last_monitored_at": "2026-12-04T16:58:24.756372+00:00",
+      "last_attempt_at": "2026-12-06T03:57:22.516427+00:00",
+      "last_monitored_at": "2026-12-06T03:57:22.516331+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -4631,8 +4639,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-04T16:58:24.161349+00:00",
-      "last_monitored_at": "2026-12-04T16:58:24.161228+00:00",
+      "last_attempt_at": "2026-12-06T03:57:21.984924+00:00",
+      "last_monitored_at": "2026-12-06T03:57:21.984820+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -14226,6 +14234,26 @@
         "url": "https://www.youtube.com/watch?v=L9DeimIaJmA",
         "video_id": "L9DeimIaJmA"
       },
+      "L9gUT4N1Duk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-06T03:57:22.516262+00:00",
+        "id": "L9gUT4N1Duk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-05T16:05:36Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
+        "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk",
+        "video_id": "L9gUT4N1Duk"
+      },
       "LQnfddO2ICw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21623,7 +21651,7 @@
       "upload": 0
     },
     "2026-12-05": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -22079,7 +22107,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 961,
+  "revision": 970,
   "rights_ledger": {},
   "runs": [
     {
@@ -24268,6 +24296,21 @@
         "new_leads": 4
       },
       "run_id": "47581320865-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-06T03:57:21.493624+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "47605790409-1",
       "status": "BLOCKED"
     }
   ],
