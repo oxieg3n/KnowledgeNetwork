@@ -4642,8 +4642,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-05T17:11:31.946076+00:00",
-      "last_monitored_at": "2026-12-05T17:11:31.945941+00:00",
+      "last_attempt_at": "2026-12-07T03:27:31.215103+00:00",
+      "last_monitored_at": "2026-12-07T03:27:31.214945+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -4813,8 +4813,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-05T17:11:32.557606+00:00",
-      "last_monitored_at": "2026-12-05T17:11:32.557471+00:00",
+      "last_attempt_at": "2026-12-07T03:27:31.767494+00:00",
+      "last_monitored_at": "2026-12-07T03:27:31.767364+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -21964,7 +21964,7 @@
       "upload": 0
     },
     "2026-12-06": {
-      "general": 13,
+      "general": 19,
       "search": 0,
       "upload": 0
     }
@@ -22420,7 +22420,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 991,
+  "revision": 1000,
   "rights_ledger": {},
   "runs": [
     {
@@ -24675,6 +24675,21 @@
       },
       "run_id": "47706426026-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-07T03:27:30.785244+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "47742505570-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
