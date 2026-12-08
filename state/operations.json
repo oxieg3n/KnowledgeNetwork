@@ -72,6 +72,14 @@
       "url": "https://www.youtube.com/watch?v=0zDPquLAT2I",
       "video_id": "0zDPquLAT2I"
     },
+    "video:12DGuTxjfmE": {
+      "created_at": "2026-12-08T16:40:33.996339+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "AI teammates and workflows",
+      "url": "https://www.youtube.com/watch?v=12DGuTxjfmE",
+      "video_id": "12DGuTxjfmE"
+    },
     "video:1FJPxlBjuRc": {
       "created_at": "2026-12-02T08:58:53.635352+00:00",
       "kind": "new_video",
@@ -4264,6 +4272,14 @@
       "url": "https://www.youtube.com/watch?v=xkeXefmxArU",
       "video_id": "xkeXefmxArU"
     },
+    "video:xw9iVpSTjAU": {
+      "created_at": "2026-12-08T16:40:33.996352+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "AI workflows in Webflow",
+      "url": "https://www.youtube.com/watch?v=xw9iVpSTjAU",
+      "video_id": "xw9iVpSTjAU"
+    },
     "video:y3E0aK1-C2Y": {
       "created_at": "2026-11-28T01:57:51.345274+00:00",
       "kind": "new_video",
@@ -4670,8 +4686,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-06T13:26:08.159400+00:00",
-      "last_monitored_at": "2026-12-06T13:26:08.159268+00:00",
+      "last_attempt_at": "2026-12-08T16:40:33.996504+00:00",
+      "last_monitored_at": "2026-12-08T16:40:33.996382+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -4811,8 +4827,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-06T13:26:08.685787+00:00",
-      "last_monitored_at": "2026-12-06T13:26:08.685726+00:00",
+      "last_attempt_at": "2026-12-08T16:40:34.639207+00:00",
+      "last_monitored_at": "2026-12-08T16:40:34.639119+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -11002,6 +11018,26 @@
         "title": "Holiday cheer has reached the search bar \u2728",
         "url": "https://www.youtube.com/watch?v=0zDPquLAT2I",
         "video_id": "0zDPquLAT2I"
+      },
+      "12DGuTxjfmE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-08T16:40:33.996322+00:00",
+        "id": "12DGuTxjfmE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T20:08:08Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "AI teammates and workflows",
+        "url": "https://www.youtube.com/watch?v=12DGuTxjfmE",
+        "video_id": "12DGuTxjfmE"
       },
       "1FJPxlBjuRc": {
         "api_verification": "verified",
@@ -21751,6 +21787,26 @@
         "url": "https://www.youtube.com/watch?v=xkeXefmxArU",
         "video_id": "xkeXefmxArU"
       },
+      "xw9iVpSTjAU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-08T16:40:33.996348+00:00",
+        "id": "xw9iVpSTjAU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T14:17:44Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "AI workflows in Webflow",
+        "url": "https://www.youtube.com/watch?v=xw9iVpSTjAU",
+        "video_id": "xw9iVpSTjAU"
+      },
       "y3E0aK1-C2Y": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22166,6 +22222,11 @@
     },
     "2026-12-07": {
       "general": 12,
+      "search": 0,
+      "upload": 0
+    },
+    "2026-12-08": {
+      "general": 5,
       "search": 0,
       "upload": 0
     }
@@ -22621,7 +22682,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1018,
+  "revision": 1026,
   "rights_ledger": {},
   "runs": [
     {
@@ -24920,6 +24981,21 @@
         "new_leads": 7
       },
       "run_id": "47986274375-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-08T16:40:33.302084+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "48108853904-1",
       "status": "BLOCKED"
     }
   ],
