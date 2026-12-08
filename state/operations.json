@@ -272,6 +272,14 @@
       "url": "https://www.youtube.com/watch?v=3B-4_-HIMx4",
       "video_id": "3B-4_-HIMx4"
     },
+    "video:3GC2Km67WVk": {
+      "created_at": "2026-12-08T04:24:19.171541+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
+      "video_id": "3GC2Km67WVk"
+    },
     "video:3MSsMna0utU": {
       "created_at": "2026-11-17T20:52:58.268391+00:00",
       "kind": "new_video",
@@ -343,6 +351,14 @@
       "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
       "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4",
       "video_id": "45YGVZc8Rp4"
+    },
+    "video:4LVEgiv-SjE": {
+      "created_at": "2026-12-08T04:24:19.171585+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "22 questions with the person behind the \ud83e\udd17",
+      "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE",
+      "video_id": "4LVEgiv-SjE"
     },
     "video:4MFBNFyBmQg": {
       "created_at": "2026-11-25T02:24:25.860706+00:00",
@@ -1304,6 +1320,14 @@
       "url": "https://www.youtube.com/watch?v=JU4s9cM0Dag",
       "video_id": "JU4s9cM0Dag"
     },
+    "video:Jc46W--7qZ8": {
+      "created_at": "2026-12-08T04:24:19.171567+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+      "video_id": "Jc46W--7qZ8"
+    },
     "video:JlOGuapN_5k": {
       "created_at": "2026-12-04T07:53:39.203298+00:00",
       "kind": "new_video",
@@ -1768,6 +1792,14 @@
       "url": "https://www.youtube.com/watch?v=Q747LpUuLTA",
       "video_id": "Q747LpUuLTA"
     },
+    "video:QBOMbphmJQI": {
+      "created_at": "2026-12-08T04:24:19.171557+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
+      "video_id": "QBOMbphmJQI"
+    },
     "video:QJC_-z-UkeU": {
       "created_at": "2026-12-04T07:53:39.203176+00:00",
       "kind": "new_video",
@@ -2135,6 +2167,14 @@
       "title": "Invincible VS - Agent Spider Gameplay Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
       "video_id": "WOCA2A8C854"
+    },
+    "video:WZJYnB_Xme8": {
+      "created_at": "2026-12-08T04:24:19.171603+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+      "video_id": "WZJYnB_Xme8"
     },
     "video:W_Wjpk-oUbc": {
       "created_at": "2026-11-12T21:57:21.142742+00:00",
@@ -2663,6 +2703,14 @@
       "title": "Derelikt - Launch Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=eL8FtjEmylI",
       "video_id": "eL8FtjEmylI"
+    },
+    "video:eftyt10Yg-4": {
+      "created_at": "2026-12-08T04:24:19.171595+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
+      "url": "https://www.youtube.com/watch?v=eftyt10Yg-4",
+      "video_id": "eftyt10Yg-4"
     },
     "video:eifr9DVQKnc": {
       "created_at": "2026-12-05T07:41:13.428687+00:00",
@@ -3647,6 +3695,14 @@
       "title": "I Am Monkey - Launch Trailer | PS VR2 Games",
       "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
       "video_id": "qUZhJS2cYpc"
+    },
+    "video:qZKrIWPAMtc": {
+      "created_at": "2026-12-08T04:24:19.171574+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
+      "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc",
+      "video_id": "qZKrIWPAMtc"
     },
     "video:qiZEzSyw6fo": {
       "created_at": "2026-11-12T21:57:23.629858+00:00",
@@ -4670,8 +4726,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-06T03:57:22.516427+00:00",
-      "last_monitored_at": "2026-12-06T03:57:22.516331+00:00",
+      "last_attempt_at": "2026-12-08T04:24:19.171794+00:00",
+      "last_monitored_at": "2026-12-08T04:24:19.171665+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -4727,8 +4783,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-06T03:57:21.984924+00:00",
-      "last_monitored_at": "2026-12-06T03:57:21.984820+00:00",
+      "last_attempt_at": "2026-12-08T04:24:18.656188+00:00",
+      "last_monitored_at": "2026-12-08T04:24:18.656033+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -11455,6 +11511,26 @@
         "url": "https://www.youtube.com/watch?v=3B-4_-HIMx4",
         "video_id": "3B-4_-HIMx4"
       },
+      "3GC2Km67WVk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171519+00:00",
+        "id": "3GC2Km67WVk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-08T01:51:13Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+        "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
+        "video_id": "3GC2Km67WVk"
+      },
       "3MSsMna0utU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -11639,6 +11715,26 @@
         "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
         "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4",
         "video_id": "45YGVZc8Rp4"
+      },
+      "4LVEgiv-SjE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171581+00:00",
+        "id": "4LVEgiv-SjE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T17:24:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "22 questions with the person behind the \ud83e\udd17",
+        "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE",
+        "video_id": "4LVEgiv-SjE"
       },
       "4MFBNFyBmQg": {
         "api_verification": "verified",
@@ -14093,6 +14189,26 @@
         "url": "https://www.youtube.com/watch?v=JU4s9cM0Dag",
         "video_id": "JU4s9cM0Dag"
       },
+      "Jc46W--7qZ8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171562+00:00",
+        "id": "Jc46W--7qZ8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T22:57:00Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Securing AI Agents With Open Models and Real-Time Controls",
+        "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+        "video_id": "Jc46W--7qZ8"
+      },
       "JlOGuapN_5k": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15094,7 +15210,7 @@
         "published_at": "2026-12-01T20:19:05Z",
         "rights_path": "original_required",
         "status": "needs_editorial_review",
-        "title": "How NVIDIA and CrowdStrike Check Agent Actions in Real Time",
+        "title": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
         "url": "https://www.youtube.com/watch?v=PGrboy9AscU",
         "video_id": "PGrboy9AscU"
       },
@@ -15281,6 +15397,26 @@
         "title": "Once Human - Season 5: Dissonant Resonance Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=Q747LpUuLTA",
         "video_id": "Q747LpUuLTA"
+      },
+      "QBOMbphmJQI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171551+00:00",
+        "id": "QBOMbphmJQI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-08T00:14:47Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+        "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
+        "video_id": "QBOMbphmJQI"
       },
       "QJC_-z-UkeU": {
         "api_verification": "verified",
@@ -16228,6 +16364,26 @@
         "title": "Invincible VS - Agent Spider Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
         "video_id": "WOCA2A8C854"
+      },
+      "WZJYnB_Xme8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171599+00:00",
+        "id": "WZJYnB_Xme8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T17:00:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+        "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+        "video_id": "WZJYnB_Xme8"
       },
       "W_Wjpk-oUbc": {
         "api_verification": "verified",
@@ -17500,7 +17656,7 @@
         "published_at": "2026-12-01T20:08:41Z",
         "rights_path": "original_required",
         "status": "needs_editorial_review",
-        "title": "Who Decides What an Agent Can Do?",
+        "title": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
         "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
         "video_id": "c_D02NbFzhk"
       },
@@ -17584,6 +17740,26 @@
         "title": "Derelikt - Launch Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=eL8FtjEmylI",
         "video_id": "eL8FtjEmylI"
+      },
+      "eftyt10Yg-4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171590+00:00",
+        "id": "eftyt10Yg-4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T17:00:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
+        "url": "https://www.youtube.com/watch?v=eftyt10Yg-4",
+        "video_id": "eftyt10Yg-4"
       },
       "eifr9DVQKnc": {
         "api_verification": "verified",
@@ -20113,6 +20289,26 @@
         "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
         "video_id": "qUZhJS2cYpc"
       },
+      "qZKrIWPAMtc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-08T04:24:19.171571+00:00",
+        "id": "qZKrIWPAMtc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-07T21:46:45Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
+        "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc",
+        "video_id": "qZKrIWPAMtc"
+      },
       "qiZEzSyw6fo": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21969,7 +22165,7 @@
       "upload": 0
     },
     "2026-12-07": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -22425,7 +22621,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1009,
+  "revision": 1018,
   "rights_ledger": {},
   "runs": [
     {
@@ -24709,6 +24905,21 @@
         "new_leads": 0
       },
       "run_id": "47851519266-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-08T04:24:18.064646+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 7
+      },
+      "run_id": "47986274375-1",
       "status": "BLOCKED"
     }
   ],
