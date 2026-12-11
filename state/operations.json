@@ -5278,8 +5278,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-08T16:40:33.996504+00:00",
-      "last_monitored_at": "2026-12-08T16:40:33.996382+00:00",
+      "last_attempt_at": "2026-12-11T14:59:43.286920+00:00",
+      "last_monitored_at": "2026-12-11T14:59:43.286777+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -5419,8 +5419,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-08T16:40:34.639207+00:00",
-      "last_monitored_at": "2026-12-08T16:40:34.639119+00:00",
+      "last_attempt_at": "2026-12-11T14:59:43.897263+00:00",
+      "last_monitored_at": "2026-12-11T14:59:43.897198+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -21060,13 +21060,13 @@
         "channel_name": "Webflow",
         "discovered_at": "2026-12-04T23:54:32.783004+00:00",
         "id": "mZBW7hyPd58",
-        "live_state": "upcoming",
+        "live_state": "none",
         "metadata_source": "youtube_data_api",
         "primary_sources": [],
-        "published_at": "2026-12-02T06:00:36Z",
+        "published_at": "2026-12-09T06:04:22Z",
         "rights_path": "original_required",
-        "status": "wait_for_completed_video",
-        "title": "View Source: Early look at Webflow\u2019s next-gen agentic CMS",
+        "status": "needs_editorial_review",
+        "title": "Early look at Webflow\u2019s next-gen agentic CMS",
         "url": "https://www.youtube.com/watch?v=mZBW7hyPd58",
         "video_id": "mZBW7hyPd58"
       },
@@ -24337,6 +24337,11 @@
       "general": 6,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-11": {
+      "general": 5,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -24790,7 +24795,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1067,
+  "revision": 1075,
   "rights_ledger": {},
   "runs": [
     {
@@ -27174,6 +27179,21 @@
       "command": "recap",
       "details": {},
       "run_id": "48678689345-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-11T14:59:42.668190+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "48808406603-1",
       "status": "BLOCKED"
     }
   ],
