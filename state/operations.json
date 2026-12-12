@@ -1,5 +1,13 @@
 {
   "alerts": {
+    "video:-8STvr0068I": {
+      "created_at": "2026-12-12T07:42:26.884994+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=-8STvr0068I",
+      "video_id": "-8STvr0068I"
+    },
     "video:-9ffzWW-jhg": {
       "created_at": "2026-11-12T21:57:21.142809+00:00",
       "kind": "new_video",
@@ -32,6 +40,14 @@
       "url": "https://www.youtube.com/watch?v=-myejXOjk7k",
       "video_id": "-myejXOjk7k"
     },
+    "video:-o-1ls6D-UY": {
+      "created_at": "2026-12-12T07:42:26.885144+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Warrants: A Ready or Not Story - Global Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=-o-1ls6D-UY",
+      "video_id": "-o-1ls6D-UY"
+    },
     "video:-wJapkOeArE": {
       "created_at": "2026-11-26T05:00:05.435348+00:00",
       "kind": "new_video",
@@ -56,6 +72,14 @@
       "url": "https://www.youtube.com/watch?v=05Os8Cqr7Ic",
       "video_id": "05Os8Cqr7Ic"
     },
+    "video:0PgQ82XHrRQ": {
+      "created_at": "2026-12-12T07:42:26.885149+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Vindictus: Defying Fate - TGA Gameplay Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=0PgQ82XHrRQ",
+      "video_id": "0PgQ82XHrRQ"
+    },
     "video:0WyL5nwqwBA": {
       "created_at": "2026-12-02T08:58:54.158494+00:00",
       "kind": "new_video",
@@ -79,6 +103,14 @@
       "title": "Helldivers 2 - Premonition | PS5 & PC Games",
       "url": "https://www.youtube.com/watch?v=0kVzAOSV8kw",
       "video_id": "0kVzAOSV8kw"
+    },
+    "video:0vrnQ-QZ1pY": {
+      "created_at": "2026-12-12T07:42:27.033916+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Demi and the Fractured Dream - Release Date Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=0vrnQ-QZ1pY",
+      "video_id": "0vrnQ-QZ1pY"
     },
     "video:0zDPquLAT2I": {
       "created_at": "2026-12-04T07:53:39.621444+00:00",
@@ -176,6 +208,14 @@
       "url": "https://www.youtube.com/watch?v=1oryBjH9iiQ",
       "video_id": "1oryBjH9iiQ"
     },
+    "video:1pM1-WsXtVs": {
+      "created_at": "2026-12-12T07:42:27.914494+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Forza Horizon 6: Racers Paradise \u2013 Official Expansion Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs",
+      "video_id": "1pM1-WsXtVs"
+    },
     "video:1u0hTd86_HU": {
       "created_at": "2026-11-25T02:24:25.860673+00:00",
       "kind": "new_video",
@@ -239,6 +279,14 @@
       "title": "Crazy Taxi: World Tour | Welcome to India",
       "url": "https://www.youtube.com/watch?v=2M9lXIT55lM",
       "video_id": "2M9lXIT55lM"
+    },
+    "video:2R-XrOcKq6E": {
+      "created_at": "2026-12-12T07:42:27.914519+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Lords of the Fallen II: Release Date Gameplay Trailer - Pre-order Now",
+      "url": "https://www.youtube.com/watch?v=2R-XrOcKq6E",
+      "video_id": "2R-XrOcKq6E"
     },
     "video:2RYd5kwwx8A": {
       "created_at": "2026-12-05T07:41:13.985805+00:00",
@@ -392,6 +440,14 @@
       "url": "https://www.youtube.com/watch?v=3ispvI1Cxjs",
       "video_id": "3ispvI1Cxjs"
     },
+    "video:3u_PZp6aUxo": {
+      "created_at": "2026-12-12T07:42:27.914622+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC - Now Available!",
+      "url": "https://www.youtube.com/watch?v=3u_PZp6aUxo",
+      "video_id": "3u_PZp6aUxo"
+    },
     "video:45YGVZc8Rp4": {
       "created_at": "2026-12-04T07:53:39.203279+00:00",
       "kind": "new_video",
@@ -448,6 +504,30 @@
       "url": "https://www.youtube.com/watch?v=4_kpXJJolk4",
       "video_id": "4_kpXJJolk4"
     },
+    "video:4gMeIcHApfg": {
+      "created_at": "2026-12-12T07:42:27.033927+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Hot Wheels Infinite Rush - Monthly Rush Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=4gMeIcHApfg",
+      "video_id": "4gMeIcHApfg"
+    },
+    "video:4ioilpQwK68": {
+      "created_at": "2026-12-12T07:42:27.034648+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "I Am Cat: Vacation - Launch Trailer | PS VR2 Games",
+      "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
+      "video_id": "4ioilpQwK68"
+    },
+    "video:5RSIMqkRWpU": {
+      "created_at": "2026-12-12T07:42:27.914448+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=5RSIMqkRWpU",
+      "video_id": "5RSIMqkRWpU"
+    },
     "video:5RUWvmy01rk": {
       "created_at": "2026-11-12T21:57:23.629945+00:00",
       "kind": "new_video",
@@ -463,6 +543,14 @@
       "title": "Crossout Remastered - Track to the Future Update Trailer | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=5X68Bw2KjIw",
       "video_id": "5X68Bw2KjIw"
+    },
+    "video:5XSC_rLvjHM": {
+      "created_at": "2026-12-12T07:42:27.914488+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Judas - Trailer #3 | Friend or Foe",
+      "url": "https://www.youtube.com/watch?v=5XSC_rLvjHM",
+      "video_id": "5XSC_rLvjHM"
     },
     "video:5YXlrzC_RYE": {
       "created_at": "2026-11-12T21:57:04.667645+00:00",
@@ -504,6 +592,14 @@
       "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
       "video_id": "5dsbNngehvs"
     },
+    "video:5fQFTE-4DBA": {
+      "created_at": "2026-12-12T07:42:26.885154+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "007 First Light - Crown of Aleph Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=5fQFTE-4DBA",
+      "video_id": "5fQFTE-4DBA"
+    },
     "video:5hzd1TDisTw": {
       "created_at": "2026-11-19T20:32:43.990839+00:00",
       "kind": "new_video",
@@ -520,6 +616,14 @@
       "url": "https://www.youtube.com/watch?v=5ibgnmypP8I",
       "video_id": "5ibgnmypP8I"
     },
+    "video:5kLRmp064V8": {
+      "created_at": "2026-12-12T07:42:27.914533+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "CLUTCH - Release Date Trailer | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=5kLRmp064V8",
+      "video_id": "5kLRmp064V8"
+    },
     "video:5p8CdiQGqV4": {
       "created_at": "2026-11-25T02:24:25.860735+00:00",
       "kind": "new_video",
@@ -527,6 +631,14 @@
       "title": "Conhe\u00e7a o nov\u00edssimo ChatGPT Modo Voz.",
       "url": "https://www.youtube.com/watch?v=5p8CdiQGqV4",
       "video_id": "5p8CdiQGqV4"
+    },
+    "video:5rDifLN376E": {
+      "created_at": "2026-12-12T07:42:26.885159+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Armored Core Prisoner's Vigil - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=5rDifLN376E",
+      "video_id": "5rDifLN376E"
     },
     "video:5xGsiOB2nc8": {
       "created_at": "2026-11-17T20:52:57.824114+00:00",
@@ -559,6 +671,14 @@
       "title": "Exterminauts - Gameplay Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=619N217d480",
       "video_id": "619N217d480"
+    },
+    "video:6JNKH7Ai_Xw": {
+      "created_at": "2026-12-12T07:42:26.884984+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Marvel Rivals - Dracula: Lord of Darkness Character Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=6JNKH7Ai_Xw",
+      "video_id": "6JNKH7Ai_Xw"
     },
     "video:6PfsfL50gvg": {
       "created_at": "2026-11-14T00:19:46.041830+00:00",
@@ -672,6 +792,14 @@
       "url": "https://www.youtube.com/watch?v=7kh27KsjoZM",
       "video_id": "7kh27KsjoZM"
     },
+    "video:7lKKQPMHpWQ": {
+      "created_at": "2026-12-12T07:42:27.914612+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Twin Peaks The Game Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=7lKKQPMHpWQ",
+      "video_id": "7lKKQPMHpWQ"
+    },
     "video:7w9-M6GAC5Y": {
       "created_at": "2026-12-05T07:41:13.428445+00:00",
       "kind": "new_video",
@@ -736,6 +864,14 @@
       "url": "https://www.youtube.com/watch?v=8AHYLrvxuSw",
       "video_id": "8AHYLrvxuSw"
     },
+    "video:8GQrxFL3PQ8": {
+      "created_at": "2026-12-12T07:42:26.885164+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8",
+      "video_id": "8GQrxFL3PQ8"
+    },
     "video:8Goad9DKtM0": {
       "created_at": "2026-12-10T06:51:18.055042+00:00",
       "kind": "new_video",
@@ -759,6 +895,22 @@
       "title": "Grand Theft Auto VI - Features Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=8L0CzL2V72c",
       "video_id": "8L0CzL2V72c"
+    },
+    "video:8maZzIaEhlg": {
+      "created_at": "2026-12-12T07:42:27.033894+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "UFL - 26 Supreme Team Pass Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=8maZzIaEhlg",
+      "video_id": "8maZzIaEhlg"
+    },
+    "video:8vbMKBXVxpw": {
+      "created_at": "2026-12-12T07:42:27.914474+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "007 First Light - Crown of Aleph Reveal Trailer | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=8vbMKBXVxpw",
+      "video_id": "8vbMKBXVxpw"
     },
     "video:98md893dVig": {
       "created_at": "2026-12-09T16:36:38.414357+00:00",
@@ -807,6 +959,30 @@
       "title": "Mistfall Hunter Season 2: Fires of the Past - Launch Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=9qOjJaeKTAQ",
       "video_id": "9qOjJaeKTAQ"
+    },
+    "video:9rbUJX_nTLI": {
+      "created_at": "2026-12-12T07:42:26.885195+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Boxing Underdog - Launch Trailer | PS VR2 Games",
+      "url": "https://www.youtube.com/watch?v=9rbUJX_nTLI",
+      "video_id": "9rbUJX_nTLI"
+    },
+    "video:9yy3Q15WVZ8": {
+      "created_at": "2026-12-12T07:42:27.914552+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "METRO 2039 | The Game Awards Trailer",
+      "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8",
+      "video_id": "9yy3Q15WVZ8"
+    },
+    "video:A3R3bxqp798": {
+      "created_at": "2026-12-12T07:42:26.885027+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Dead Rising Wreckoning - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=A3R3bxqp798",
+      "video_id": "A3R3bxqp798"
     },
     "video:A4UNP-axGHU": {
       "created_at": "2026-11-26T23:50:02.270177+00:00",
@@ -936,6 +1112,14 @@
       "url": "https://www.youtube.com/watch?v=BFYX7V0WyGE",
       "video_id": "BFYX7V0WyGE"
     },
+    "video:BRjaPm_MSh8": {
+      "created_at": "2026-12-12T07:42:26.885201+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Halver - Launch Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=BRjaPm_MSh8",
+      "video_id": "BRjaPm_MSh8"
+    },
     "video:BUT-8qn-jtg": {
       "created_at": "2026-11-12T21:57:23.630009+00:00",
       "kind": "new_video",
@@ -951,6 +1135,14 @@
       "title": "MARVEL Cosmic Invasion: The Siege of Castle Doom \u2013 DLC Trailer \u2013 Nintendo Switch 2",
       "url": "https://www.youtube.com/watch?v=B_bw2zq6nEU",
       "video_id": "B_bw2zq6nEU"
+    },
+    "video:BkFUzZSbJ2U": {
+      "created_at": "2026-12-12T07:42:27.033905+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Twin Peaks The Game - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=BkFUzZSbJ2U",
+      "video_id": "BkFUzZSbJ2U"
     },
     "video:BrGiMW6KV7U": {
       "created_at": "2026-12-06T21:51:18.966579+00:00",
@@ -1080,6 +1272,14 @@
       "url": "https://www.youtube.com/watch?v=DSRanlkH38Y",
       "video_id": "DSRanlkH38Y"
     },
+    "video:DY09UQwinOw": {
+      "created_at": "2026-12-12T07:42:27.914578+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Martial Law Our Spring Gameplay Trailer",
+      "url": "https://www.youtube.com/watch?v=DY09UQwinOw",
+      "video_id": "DY09UQwinOw"
+    },
     "video:DdZGx1XN1qI": {
       "created_at": "2026-12-05T07:41:13.428479+00:00",
       "kind": "new_video",
@@ -1095,6 +1295,14 @@
       "title": "Creativity is a team sport | Walter Isaacson & Kent Walker",
       "url": "https://www.youtube.com/watch?v=Di8ntBu1ouY",
       "video_id": "Di8ntBu1ouY"
+    },
+    "video:DoiVmke0Em8": {
+      "created_at": "2026-12-12T07:42:26.885134+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "BioShock - Announce Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=DoiVmke0Em8",
+      "video_id": "DoiVmke0Em8"
     },
     "video:DrmTMGp7O6U": {
       "created_at": "2026-11-17T20:52:57.824083+00:00",
@@ -1224,6 +1432,14 @@
       "url": "https://www.youtube.com/watch?v=Fb1i4C6p0VY",
       "video_id": "Fb1i4C6p0VY"
     },
+    "video:Fe039fXIueY": {
+      "created_at": "2026-12-12T07:42:27.914617+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Demi and the Fractured Dream | Release Date Trailer",
+      "url": "https://www.youtube.com/watch?v=Fe039fXIueY",
+      "video_id": "Fe039fXIueY"
+    },
     "video:Fupb0CeuPoc": {
       "created_at": "2026-11-12T21:57:26.204249+00:00",
       "kind": "new_video",
@@ -1280,6 +1496,22 @@
       "url": "https://www.youtube.com/watch?v=GByr1iCu1_Y",
       "video_id": "GByr1iCu1_Y"
     },
+    "video:GPMuxakXq8U": {
+      "created_at": "2026-12-12T07:42:27.914412+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
+      "url": "https://www.youtube.com/watch?v=GPMuxakXq8U",
+      "video_id": "GPMuxakXq8U"
+    },
+    "video:GVz5GA-Wjm8": {
+      "created_at": "2026-12-12T07:42:26.885169+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Fall of Sil Myrrha - Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=GVz5GA-Wjm8",
+      "video_id": "GVz5GA-Wjm8"
+    },
     "video:GX-hxto7Q0A": {
       "created_at": "2026-11-12T21:57:21.142789+00:00",
       "kind": "new_video",
@@ -1303,6 +1535,22 @@
       "title": "How doctors and developers are using MedGemma",
       "url": "https://www.youtube.com/watch?v=GaPpzKrdoLk",
       "video_id": "GaPpzKrdoLk"
+    },
+    "video:GoHzK6l2Cuc": {
+      "created_at": "2026-12-12T07:42:26.884989+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "ARK: Dragontopia - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=GoHzK6l2Cuc",
+      "video_id": "GoHzK6l2Cuc"
+    },
+    "video:GpwsYZO64JU": {
+      "created_at": "2026-12-12T07:42:26.885005+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Resident Evil Veronica - 2nd Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=GpwsYZO64JU",
+      "video_id": "GpwsYZO64JU"
     },
     "video:Gzk-oWaAgIw": {
       "created_at": "2026-11-12T21:57:21.142769+00:00",
@@ -1408,6 +1656,14 @@
       "url": "https://www.youtube.com/watch?v=IArSmPMHQug",
       "video_id": "IArSmPMHQug"
     },
+    "video:IB3B7MAv15w": {
+      "created_at": "2026-12-12T07:42:27.914459+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "STAR WARS: Knights of the Old Republic Remake\u2122 | Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=IB3B7MAv15w",
+      "video_id": "IB3B7MAv15w"
+    },
     "video:ID3ZZXlpHE4": {
       "created_at": "2026-12-05T07:41:13.428670+00:00",
       "kind": "new_video",
@@ -1416,6 +1672,14 @@
       "url": "https://www.youtube.com/watch?v=ID3ZZXlpHE4",
       "video_id": "ID3ZZXlpHE4"
     },
+    "video:IO93WIFDBSI": {
+      "created_at": "2026-12-12T07:42:26.885174+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Clutch - Release Date Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=IO93WIFDBSI",
+      "video_id": "IO93WIFDBSI"
+    },
     "video:IOcODanTpN0": {
       "created_at": "2026-11-14T19:55:43.408006+00:00",
       "kind": "new_video",
@@ -1423,6 +1687,22 @@
       "title": "Meet GR00T 2, our most advanced, open System One model for robotics research.",
       "url": "https://www.youtube.com/watch?v=IOcODanTpN0",
       "video_id": "IOcODanTpN0"
+    },
+    "video:IebosohgtDk": {
+      "created_at": "2026-12-12T07:42:27.034694+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Talaka - Release Date Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=IebosohgtDk",
+      "video_id": "IebosohgtDk"
+    },
+    "video:IimdjRTDl3c": {
+      "created_at": "2026-12-12T07:42:27.914626+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Hunting Simulator 3 | Free Advanced Dogs Update",
+      "url": "https://www.youtube.com/watch?v=IimdjRTDl3c",
+      "video_id": "IimdjRTDl3c"
     },
     "video:Inf8K0wTALQ": {
       "created_at": "2026-12-10T06:51:18.055055+00:00",
@@ -1447,6 +1727,14 @@
       "title": "Cronos: Lazarus \u2013 Official Launch Trailer | Out Now",
       "url": "https://www.youtube.com/watch?v=J0DjRQu6iRY",
       "video_id": "J0DjRQu6iRY"
+    },
+    "video:J2981jRKk0c": {
+      "created_at": "2026-12-12T07:42:26.885032+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Star War Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=J2981jRKk0c",
+      "video_id": "J2981jRKk0c"
     },
     "video:J2gT7_jI4s4": {
       "created_at": "2026-11-21T01:30:03.340528+00:00",
@@ -1528,6 +1816,14 @@
       "url": "https://www.youtube.com/watch?v=JqtQk3Rt4CM",
       "video_id": "JqtQk3Rt4CM"
     },
+    "video:K7rDWkvSMr0": {
+      "created_at": "2026-12-12T07:42:27.034654+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Playerbase - Gran Turismo 7: Orion's Story | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=K7rDWkvSMr0",
+      "video_id": "K7rDWkvSMr0"
+    },
     "video:K8rdrWQRd20": {
       "created_at": "2026-11-25T12:49:21.093214+00:00",
       "kind": "new_video",
@@ -1575,6 +1871,14 @@
       "title": "Go Slimey Go! - Gameplay Trailer | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ",
       "video_id": "KfU7Wb0UopQ"
+    },
+    "video:KglbzrTRUMU": {
+      "created_at": "2026-12-12T07:42:27.914524+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tomb Raider Legacy of Atlantis Story Trailer",
+      "url": "https://www.youtube.com/watch?v=KglbzrTRUMU",
+      "video_id": "KglbzrTRUMU"
     },
     "video:KhzdJ5ygvYM": {
       "created_at": "2026-12-05T07:41:13.428635+00:00",
@@ -1631,6 +1935,14 @@
       "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
       "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk",
       "video_id": "L9gUT4N1Duk"
+    },
+    "video:LPUICTtQ8ak": {
+      "created_at": "2026-12-12T07:42:26.884999+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "EXD - Extra Dimensional - Launch Trailer | PS VR2 Games",
+      "url": "https://www.youtube.com/watch?v=LPUICTtQ8ak",
+      "video_id": "LPUICTtQ8ak"
     },
     "video:LQnfddO2ICw": {
       "created_at": "2026-11-12T23:07:37.009564+00:00",
@@ -1736,6 +2048,14 @@
       "url": "https://www.youtube.com/watch?v=MiE6-XaL8Hw",
       "video_id": "MiE6-XaL8Hw"
     },
+    "video:MjqigG6leA0": {
+      "created_at": "2026-12-12T07:42:26.885180+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Exodus Who Lives Forever - The Game Awards 2026 Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=MjqigG6leA0",
+      "video_id": "MjqigG6leA0"
+    },
     "video:MnW00Oo7Gs8": {
       "created_at": "2026-11-14T07:36:18.134464+00:00",
       "kind": "new_video",
@@ -1776,6 +2096,14 @@
       "url": "https://www.youtube.com/watch?v=N5YwZjN4_oI",
       "video_id": "N5YwZjN4_oI"
     },
+    "video:NDNaw4MeT6Y": {
+      "created_at": "2026-12-12T07:42:27.914563+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Fall of Sil Myrrha: Reveal Trailer | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=NDNaw4MeT6Y",
+      "video_id": "NDNaw4MeT6Y"
+    },
     "video:NGPADHbhPTE": {
       "created_at": "2026-12-05T07:41:13.428584+00:00",
       "kind": "new_video",
@@ -1783,6 +2111,14 @@
       "title": "Broken Sword - The Smoking Mirror: Reforged - Release Date Reveal Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=NGPADHbhPTE",
       "video_id": "NGPADHbhPTE"
+    },
+    "video:NKi7uBzaaA8": {
+      "created_at": "2026-12-12T07:42:26.885139+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Turok: Origins - The Game Awards 2026 Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=NKi7uBzaaA8",
+      "video_id": "NKi7uBzaaA8"
     },
     "video:NS220dAaRMo": {
       "created_at": "2026-11-12T21:57:04.667495+00:00",
@@ -1800,6 +2136,14 @@
       "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
       "video_id": "NXDwvNO4_HI"
     },
+    "video:NZp1odD3ZlY": {
+      "created_at": "2026-12-12T07:42:27.914607+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Official Sea of Thieves Content Update Video | Season 22",
+      "url": "https://www.youtube.com/watch?v=NZp1odD3ZlY",
+      "video_id": "NZp1odD3ZlY"
+    },
     "video:Np09kWcQXzU": {
       "created_at": "2026-12-11T00:07:17.658029+00:00",
       "kind": "new_video",
@@ -1815,6 +2159,14 @@
       "title": "Unwrap Epic Black Friday Gaming Deals | This Week on XBOX",
       "url": "https://www.youtube.com/watch?v=Nrnypb9OWyc",
       "video_id": "Nrnypb9OWyc"
+    },
+    "video:NyEBIG64vD0": {
+      "created_at": "2026-12-12T07:42:26.885094+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tomb Raider: Legacy of Atlantis - Story Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=NyEBIG64vD0",
+      "video_id": "NyEBIG64vD0"
     },
     "video:O-7XktV16H8": {
       "created_at": "2026-11-12T23:07:37.009607+00:00",
@@ -1976,6 +2328,14 @@
       "url": "https://www.youtube.com/watch?v=Pn0MuiE7YDQ",
       "video_id": "Pn0MuiE7YDQ"
     },
+    "video:Q1xJalWT3iM": {
+      "created_at": "2026-12-12T07:42:27.914583+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Schedule I XBOX Trailer",
+      "url": "https://www.youtube.com/watch?v=Q1xJalWT3iM",
+      "video_id": "Q1xJalWT3iM"
+    },
     "video:Q747LpUuLTA": {
       "created_at": "2026-11-16T01:00:11.753724+00:00",
       "kind": "new_video",
@@ -1983,6 +2343,14 @@
       "title": "Once Human - Season 5: Dissonant Resonance Gameplay Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=Q747LpUuLTA",
       "video_id": "Q747LpUuLTA"
+    },
+    "video:QAbuVZlaBqk": {
+      "created_at": "2026-12-12T07:42:26.885099+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk",
+      "video_id": "QAbuVZlaBqk"
     },
     "video:QBOMbphmJQI": {
       "created_at": "2026-12-08T04:24:19.171557+00:00",
@@ -2015,6 +2383,14 @@
       "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
       "url": "https://www.youtube.com/watch?v=QRm7VNMnurA",
       "video_id": "QRm7VNMnurA"
+    },
+    "video:QUEN5JgG3fs": {
+      "created_at": "2026-12-12T07:42:27.914438+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Winter Resort Simulator 3 | Official Release Trailer",
+      "url": "https://www.youtube.com/watch?v=QUEN5JgG3fs",
+      "video_id": "QUEN5JgG3fs"
     },
     "video:QfFibnvTt2c": {
       "created_at": "2026-12-02T08:58:53.635372+00:00",
@@ -2055,6 +2431,14 @@
       "title": "Stellar Blade Complete Edition \u2013 Launch Trailer \u2013 Nintendo Switch 2",
       "url": "https://www.youtube.com/watch?v=QsIDIiED5kc",
       "video_id": "QsIDIiED5kc"
+    },
+    "video:R18F2B-ApPE": {
+      "created_at": "2026-12-12T07:42:26.885103+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Judas - Friend or Foe #3 Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=R18F2B-ApPE",
+      "video_id": "R18F2B-ApPE"
     },
     "video:R4Ql9j5O858": {
       "created_at": "2026-11-12T21:57:21.142839+00:00",
@@ -2160,6 +2544,22 @@
       "url": "https://www.youtube.com/watch?v=SL23YI_Vw-Q",
       "video_id": "SL23YI_Vw-Q"
     },
+    "video:SUa-ixDWYDw": {
+      "created_at": "2026-12-12T07:42:26.885016+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Ace Attorney: Next Chapter - Teaser Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=SUa-ixDWYDw",
+      "video_id": "SUa-ixDWYDw"
+    },
+    "video:SaY4eLXfUPc": {
+      "created_at": "2026-12-12T07:42:26.885089+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=SaY4eLXfUPc",
+      "video_id": "SaY4eLXfUPc"
+    },
     "video:Sxn7LP2ijrg": {
       "created_at": "2026-12-04T07:53:39.203128+00:00",
       "kind": "new_video",
@@ -2167,6 +2567,22 @@
       "title": "Evaluating GPT-Live",
       "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
       "video_id": "Sxn7LP2ijrg"
+    },
+    "video:T1RlMtOMBek": {
+      "created_at": "2026-12-12T07:42:26.885109+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "BioShock Memento Mori - Reveal Teaser | PlayStation Games",
+      "url": "https://www.youtube.com/watch?v=T1RlMtOMBek",
+      "video_id": "T1RlMtOMBek"
+    },
+    "video:T4Fh6bnPTuQ": {
+      "created_at": "2026-12-12T07:42:26.884977+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "It Takes Another Two - Teaser Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=T4Fh6bnPTuQ",
+      "video_id": "T4Fh6bnPTuQ"
     },
     "video:T4fP7WjByzY": {
       "created_at": "2026-12-05T07:41:13.428573+00:00",
@@ -2215,6 +2631,14 @@
       "title": "Stupid Never Dies - Final Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=TaAUEl4Q1bE",
       "video_id": "TaAUEl4Q1bE"
+    },
+    "video:TmbfUPWsHhk": {
+      "created_at": "2026-12-12T07:42:27.914479+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tales of the Abyss Reprise - Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=TmbfUPWsHhk",
+      "video_id": "TmbfUPWsHhk"
     },
     "video:TnWO6HJwpK4": {
       "created_at": "2026-12-02T08:58:53.635503+00:00",
@@ -2303,6 +2727,14 @@
       "title": "Prison Architect 2 | Announcement Trailer",
       "url": "https://www.youtube.com/watch?v=Ue07Hl5c6tA",
       "video_id": "Ue07Hl5c6tA"
+    },
+    "video:UgXINxVjUQk": {
+      "created_at": "2026-12-12T07:42:27.033921+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Wish Upon A Llama - Launch Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=UgXINxVjUQk",
+      "video_id": "UgXINxVjUQk"
     },
     "video:UsLoVDY4yKA": {
       "created_at": "2026-12-09T02:35:46.392003+00:00",
@@ -2424,6 +2856,14 @@
       "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
       "video_id": "WOCA2A8C854"
     },
+    "video:WOgh4ZUHpNU": {
+      "created_at": "2026-12-12T07:42:27.914421+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Game Awards 2026 & More | This Week on XBOX",
+      "url": "https://www.youtube.com/watch?v=WOgh4ZUHpNU",
+      "video_id": "WOgh4ZUHpNU"
+    },
     "video:WZJYnB_Xme8": {
       "created_at": "2026-12-08T04:24:19.171603+00:00",
       "kind": "new_video",
@@ -2480,6 +2920,14 @@
       "url": "https://www.youtube.com/watch?v=X19Q12hmRjY",
       "video_id": "X19Q12hmRjY"
     },
+    "video:X6zgpHNkKrI": {
+      "created_at": "2026-12-12T07:42:27.033899+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Salt and Sacrilege - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=X6zgpHNkKrI",
+      "video_id": "X6zgpHNkKrI"
+    },
     "video:XGWSgDU9n3k": {
       "created_at": "2026-12-05T07:41:13.985750+00:00",
       "kind": "new_video",
@@ -2519,6 +2967,14 @@
       "title": "\ud83d\udc2a Kingdom Two Crowns: Pharaoh Lands | Release trailer\u2600\ufe0f",
       "url": "https://www.youtube.com/watch?v=XjBoue-uCi0",
       "video_id": "XjBoue-uCi0"
+    },
+    "video:XmqXSk8-h5M": {
+      "created_at": "2026-12-12T07:42:27.034674+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The GT7 Spec IV (Part 2) update is now live. Meet the first winner of The Playerbase and more.",
+      "url": "https://www.youtube.com/watch?v=XmqXSk8-h5M",
+      "video_id": "XmqXSk8-h5M"
     },
     "video:XpP1A9elAGU": {
       "created_at": "2026-12-04T07:53:39.203170+00:00",
@@ -2640,6 +3096,14 @@
       "url": "https://www.youtube.com/watch?v=Yp3obVgBL6o",
       "video_id": "Yp3obVgBL6o"
     },
+    "video:YpzZhYxlr84": {
+      "created_at": "2026-12-12T07:42:26.885114+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Atomic Heart: The Cube - Gameplay Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=YpzZhYxlr84",
+      "video_id": "YpzZhYxlr84"
+    },
     "video:Ys5914f54mY": {
       "created_at": "2026-11-12T21:57:21.142640+00:00",
       "kind": "new_video",
@@ -2743,6 +3207,14 @@
       "title": "Maybe they can take care of the tricky wrapping while they\u2019re at it. \ud83d\ude4f",
       "url": "https://www.youtube.com/watch?v=_LPOZ9KffNY",
       "video_id": "_LPOZ9KffNY"
+    },
+    "video:_Oam2gtRydQ": {
+      "created_at": "2026-12-12T07:42:27.914469+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Dead Rising Wreckoning Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=_Oam2gtRydQ",
+      "video_id": "_Oam2gtRydQ"
     },
     "video:_SgI95vXWag": {
       "created_at": "2026-12-05T07:41:13.428629+00:00",
@@ -2880,6 +3352,22 @@
       "url": "https://www.youtube.com/watch?v=aupPY-1Ir9Q",
       "video_id": "aupPY-1Ir9Q"
     },
+    "video:b1KnVnosMNc": {
+      "created_at": "2026-12-12T07:42:27.914514+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
+      "video_id": "b1KnVnosMNc"
+    },
+    "video:b38NiSW_eRQ": {
+      "created_at": "2026-12-12T07:42:27.914500+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Warframe | Official Tau Launch Trailer - Available Now",
+      "url": "https://www.youtube.com/watch?v=b38NiSW_eRQ",
+      "video_id": "b38NiSW_eRQ"
+    },
     "video:b7l_Dhe1h8M": {
       "created_at": "2026-11-12T21:57:04.667613+00:00",
       "kind": "new_video",
@@ -2895,6 +3383,14 @@
       "title": "School Day | Make A Day Do Anything with ChatGPT",
       "url": "https://www.youtube.com/watch?v=bGiFYYrmnAg",
       "video_id": "bGiFYYrmnAg"
+    },
+    "video:bJIssLMt1LQ": {
+      "created_at": "2026-12-12T07:42:27.033910+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Mr. Records - Release Date Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=bJIssLMt1LQ",
+      "video_id": "bJIssLMt1LQ"
     },
     "video:bOpqPkOlCGA": {
       "created_at": "2026-11-12T23:07:36.462874+00:00",
@@ -2928,6 +3424,22 @@
       "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA",
       "video_id": "bZEEQGVNAdA"
     },
+    "video:bk91Qql_mcU": {
+      "created_at": "2026-12-12T07:42:27.914568+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Long Live DOOMBOX",
+      "url": "https://www.youtube.com/watch?v=bk91Qql_mcU",
+      "video_id": "bk91Qql_mcU"
+    },
+    "video:bkChkHmGjg0": {
+      "created_at": "2026-12-12T07:42:27.914433+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
+      "url": "https://www.youtube.com/watch?v=bkChkHmGjg0",
+      "video_id": "bkChkHmGjg0"
+    },
     "video:c095gB39UKk": {
       "created_at": "2026-12-06T21:51:19.727634+00:00",
       "kind": "new_video",
@@ -2960,6 +3472,22 @@
       "url": "https://www.youtube.com/watch?v=cEoKuN9DtHU",
       "video_id": "cEoKuN9DtHU"
     },
+    "video:cHF7pogWNT8": {
+      "created_at": "2026-12-12T07:42:26.884951+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What does Until Dawn 2\u2019s Akishima Island sound like? \ud83d\udc42",
+      "url": "https://www.youtube.com/watch?v=cHF7pogWNT8",
+      "video_id": "cHF7pogWNT8"
+    },
+    "video:cMwraeSpjTc": {
+      "created_at": "2026-12-12T07:42:27.914464+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "ARMORED CORE PRISONER'S VIGIL - Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=cMwraeSpjTc",
+      "video_id": "cMwraeSpjTc"
+    },
     "video:cONL8kJPmrw": {
       "created_at": "2026-12-09T02:35:47.527403+00:00",
       "kind": "new_video",
@@ -2991,6 +3519,14 @@
       "title": "Who Decides What an Agent Can Do?",
       "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
       "video_id": "c_D02NbFzhk"
+    },
+    "video:dPUg3daIaP4": {
+      "created_at": "2026-12-12T07:42:27.914588+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Aniimo S2 Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=dPUg3daIaP4",
+      "video_id": "dPUg3daIaP4"
     },
     "video:dZ47mLPSqGY": {
       "created_at": "2026-12-11T00:07:18.390432+00:00",
@@ -3120,6 +3656,14 @@
       "url": "https://www.youtube.com/watch?v=f2bpv9mFUeE",
       "video_id": "f2bpv9mFUeE"
     },
+    "video:f8q77thX-kU": {
+      "created_at": "2026-12-12T07:42:27.914427+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Microsoft Flight Simulator | Dune Ornithopter Expansion",
+      "url": "https://www.youtube.com/watch?v=f8q77thX-kU",
+      "video_id": "f8q77thX-kU"
+    },
     "video:fA5BYh1lHOU": {
       "created_at": "2026-12-05T07:41:13.428388+00:00",
       "kind": "new_video",
@@ -3167,6 +3711,14 @@
       "title": "Blacksmith Master - 1.0 Launch Trailer",
       "url": "https://www.youtube.com/watch?v=fOLAqofP-uM",
       "video_id": "fOLAqofP-uM"
+    },
+    "video:fQPzGObO_pY": {
+      "created_at": "2026-12-12T07:42:26.885119+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Simpsons: Hit & Run - Announce Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=fQPzGObO_pY",
+      "video_id": "fQPzGObO_pY"
     },
     "video:fR-GNpammZA": {
       "created_at": "2026-12-09T02:35:47.528213+00:00",
@@ -3248,6 +3800,14 @@
       "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
       "video_id": "gNIYsfPpNNA"
     },
+    "video:gSL6qnptf6U": {
+      "created_at": "2026-12-12T07:42:27.914528+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Simpsons: Hit & Run | Announce Trailer",
+      "url": "https://www.youtube.com/watch?v=gSL6qnptf6U",
+      "video_id": "gSL6qnptf6U"
+    },
     "video:gSMS9m0k_nI": {
       "created_at": "2026-11-12T21:57:23.629685+00:00",
       "kind": "new_video",
@@ -3295,6 +3855,14 @@
       "title": "The AI Podcast is back.",
       "url": "https://www.youtube.com/watch?v=gn_LIY2D2Ag",
       "video_id": "gn_LIY2D2Ag"
+    },
+    "video:h0U7cSS6GaU": {
+      "created_at": "2026-12-12T07:42:26.885124+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Back 4 Blood 2 - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=h0U7cSS6GaU",
+      "video_id": "h0U7cSS6GaU"
     },
     "video:h78a3MUvXsw": {
       "created_at": "2026-11-12T23:07:36.462948+00:00",
@@ -3440,6 +4008,22 @@
       "url": "https://www.youtube.com/watch?v=ia7wpsimWgU",
       "video_id": "ia7wpsimWgU"
     },
+    "video:idAzOMD1PyE": {
+      "created_at": "2026-12-12T07:42:26.885206+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Labyrinthine - Lost in the Sands DLC Out Now | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=idAzOMD1PyE",
+      "video_id": "idAzOMD1PyE"
+    },
+    "video:idauzFPM0fo": {
+      "created_at": "2026-12-12T07:42:26.885083+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=idauzFPM0fo",
+      "video_id": "idauzFPM0fo"
+    },
     "video:ikNf7eW8CHk": {
       "created_at": "2026-11-20T02:18:22.069577+00:00",
       "kind": "new_video",
@@ -3464,6 +4048,14 @@
       "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
       "video_id": "iuVLXY4x9ic"
     },
+    "video:ixlVfiYcFc8": {
+      "created_at": "2026-12-12T07:42:27.914548+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "BioShock - Official Announce Trailer | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=ixlVfiYcFc8",
+      "video_id": "ixlVfiYcFc8"
+    },
     "video:iy0dhn8XQgA": {
       "created_at": "2026-12-04T07:53:39.203233+00:00",
       "kind": "new_video",
@@ -3471,6 +4063,14 @@
       "title": "Meet your dot in ChatGPT | Keith",
       "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
       "video_id": "iy0dhn8XQgA"
+    },
+    "video:iydfigqTwyI": {
+      "created_at": "2026-12-12T07:42:27.033885+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Control Resonant - Update 1.5 Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=iydfigqTwyI",
+      "video_id": "iydfigqTwyI"
     },
     "video:j9zeok7DQjI": {
       "created_at": "2026-11-12T23:07:37.009589+00:00",
@@ -3568,6 +4168,22 @@
       "url": "https://www.youtube.com/watch?v=k1EhsKPpG8c",
       "video_id": "k1EhsKPpG8c"
     },
+    "video:k5u9SbOF1H0": {
+      "created_at": "2026-12-12T07:42:26.885221+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Winter Resort Simulator 3 - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0",
+      "video_id": "k5u9SbOF1H0"
+    },
+    "video:kCn3wJLJR_8": {
+      "created_at": "2026-12-12T07:42:26.885129+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Witcher 4 - \"World on the Brink\" The Game Awards 2026 Cinematic Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=kCn3wJLJR_8",
+      "video_id": "kCn3wJLJR_8"
+    },
     "video:kI9IT2QJX7A": {
       "created_at": "2026-12-02T08:58:53.635508+00:00",
       "kind": "new_video",
@@ -3648,6 +4264,14 @@
       "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
       "video_id": "ku97AgLimJQ"
     },
+    "video:kyawsvqy1rw": {
+      "created_at": "2026-12-12T07:42:26.885038+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Stage Tour - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=kyawsvqy1rw",
+      "video_id": "kyawsvqy1rw"
+    },
     "video:lH5wnQ2S5jA": {
       "created_at": "2026-11-19T11:35:38.691150+00:00",
       "kind": "new_video",
@@ -3695,6 +4319,14 @@
       "title": "City Transport Simulator 2026 - Flexity Graz Release Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=luuLrd-soNA",
       "video_id": "luuLrd-soNA"
+    },
+    "video:lxMd6R0kKqY": {
+      "created_at": "2026-12-12T07:42:27.914443+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "BioShock: Legacy Collection - Official Launch Trailer | Available Now",
+      "url": "https://www.youtube.com/watch?v=lxMd6R0kKqY",
+      "video_id": "lxMd6R0kKqY"
     },
     "video:m0hT9j_tJO8": {
       "created_at": "2026-12-05T17:11:31.945868+00:00",
@@ -3768,6 +4400,14 @@
       "url": "https://www.youtube.com/watch?v=mZBW7hyPd58",
       "video_id": "mZBW7hyPd58"
     },
+    "video:mZeqZcKA-A8": {
+      "created_at": "2026-12-12T07:42:27.034689+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Surviving Mars Relaunched - Machine Utopia Release Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8",
+      "video_id": "mZeqZcKA-A8"
+    },
     "video:m_3NKyC1CFc": {
       "created_at": "2026-12-09T02:35:47.527441+00:00",
       "kind": "new_video",
@@ -3807,6 +4447,14 @@
       "title": "Goat Simulator 3 - Ticket to Dizzyworld Launch Trailer | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=mvfEHW66GyM",
       "video_id": "mvfEHW66GyM"
+    },
+    "video:mzuLJehhojg": {
+      "created_at": "2026-12-12T07:42:26.885010+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=mzuLJehhojg",
+      "video_id": "mzuLJehhojg"
     },
     "video:n0BRuZI6OJE": {
       "created_at": "2026-11-12T23:07:36.462927+00:00",
@@ -3960,6 +4608,22 @@
       "url": "https://www.youtube.com/watch?v=oNbyoznrVe4",
       "video_id": "oNbyoznrVe4"
     },
+    "video:oWtHGZV5BxI": {
+      "created_at": "2026-12-12T07:42:26.885021+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Street Fighter 6 - Tifa Gameplay Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI",
+      "video_id": "oWtHGZV5BxI"
+    },
+    "video:otEZnp3toMU": {
+      "created_at": "2026-12-12T07:42:27.914597+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "MR. RECORDS - Release Day Trailer | XBOX",
+      "url": "https://www.youtube.com/watch?v=otEZnp3toMU",
+      "video_id": "otEZnp3toMU"
+    },
     "video:p-44TsNnK6A": {
       "created_at": "2026-12-04T07:53:39.203272+00:00",
       "kind": "new_video",
@@ -4032,6 +4696,14 @@
       "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
       "video_id": "pVc6KkjeCfU"
     },
+    "video:pYV-BmN7erY": {
+      "created_at": "2026-12-12T07:42:26.885185+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Until Dawn 2 - Yoona's Nightmare | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=pYV-BmN7erY",
+      "video_id": "pYV-BmN7erY"
+    },
     "video:p_pv-U9qMv4": {
       "created_at": "2026-12-09T02:35:47.527434+00:00",
       "kind": "new_video",
@@ -4079,6 +4751,14 @@
       "title": "Dragon Quest Monsters: The Withered World - Launch Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=pmfrYSqRf6s",
       "video_id": "pmfrYSqRf6s"
+    },
+    "video:pmnSKYhV1FI": {
+      "created_at": "2026-12-12T07:42:26.885043+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Injustice 3 - Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI",
+      "video_id": "pmnSKYhV1FI"
     },
     "video:psqFjxfPap0": {
       "created_at": "2026-12-04T07:53:39.203221+00:00",
@@ -4176,6 +4856,14 @@
       "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
       "video_id": "qUZhJS2cYpc"
     },
+    "video:qWvixd-9Ii4": {
+      "created_at": "2026-12-12T07:42:26.885048+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Crossfire - Xenobot Affliction Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=qWvixd-9Ii4",
+      "video_id": "qWvixd-9Ii4"
+    },
     "video:qZKrIWPAMtc": {
       "created_at": "2026-12-08T04:24:19.171574+00:00",
       "kind": "new_video",
@@ -4248,6 +4936,30 @@
       "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
       "video_id": "rS0mS78XcGY"
     },
+    "video:r_KPAvLqEZU": {
+      "created_at": "2026-12-12T07:42:26.885053+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tales of the Abyss Reprise - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=r_KPAvLqEZU",
+      "video_id": "r_KPAvLqEZU"
+    },
+    "video:rcKwl1nxyp8": {
+      "created_at": "2026-12-12T07:42:26.885216+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Arctic Eggs - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=rcKwl1nxyp8",
+      "video_id": "rcKwl1nxyp8"
+    },
+    "video:re9dmFJrWbg": {
+      "created_at": "2026-12-12T07:42:27.914538+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "BioShock Memento Mori - Official Reveal Teaser | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=re9dmFJrWbg",
+      "video_id": "re9dmFJrWbg"
+    },
     "video:rjs6HzIq_xc": {
       "created_at": "2026-12-04T07:53:39.203096+00:00",
       "kind": "new_video",
@@ -4312,6 +5024,14 @@
       "url": "https://www.youtube.com/watch?v=sIqVNeYvJuE",
       "video_id": "sIqVNeYvJuE"
     },
+    "video:sN7pVeuOX70": {
+      "created_at": "2026-12-12T07:42:27.914509+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Witcher 4 \u2014 World on the Brink | The Game Awards 2026 Cinematic Trailer",
+      "url": "https://www.youtube.com/watch?v=sN7pVeuOX70",
+      "video_id": "sN7pVeuOX70"
+    },
     "video:sOdmxvqhBq0": {
       "created_at": "2026-11-21T01:30:03.340534+00:00",
       "kind": "new_video",
@@ -4360,6 +5080,14 @@
       "url": "https://www.youtube.com/watch?v=s_OX1M-6iLE",
       "video_id": "s_OX1M-6iLE"
     },
+    "video:s_YzD4S-fwY": {
+      "created_at": "2026-12-12T07:42:26.885058+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Lufona: Lior's Nocturne - Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=s_YzD4S-fwY",
+      "video_id": "s_YzD4S-fwY"
+    },
     "video:sewdiX-dvKY": {
       "created_at": "2026-12-06T21:51:18.966546+00:00",
       "kind": "new_video",
@@ -4383,6 +5111,14 @@
       "title": "Hollow Knight: Silksong - Sea of Sorrow Trailer",
       "url": "https://www.youtube.com/watch?v=srZGGEyJQ9Q",
       "video_id": "srZGGEyJQ9Q"
+    },
+    "video:ssuI5cfWY94": {
+      "created_at": "2026-12-12T07:42:26.885062+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Monster Hunter Wilds: Ascendance - Open Beta Test Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=ssuI5cfWY94",
+      "video_id": "ssuI5cfWY94"
     },
     "video:su-RTb1GGlY": {
       "created_at": "2026-12-05T07:41:13.428557+00:00",
@@ -4463,6 +5199,14 @@
       "title": "Grand Theft Auto VI: Launch Trailer",
       "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo",
       "video_id": "tNf8kZJeqQo"
+    },
+    "video:tT3X7bmGdpk": {
+      "created_at": "2026-12-12T07:42:27.914573+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Attack on Titan 3 - Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=tT3X7bmGdpk",
+      "video_id": "tT3X7bmGdpk"
     },
     "video:thJ2rg5WbzI": {
       "created_at": "2026-12-05T17:11:31.945911+00:00",
@@ -4576,6 +5320,14 @@
       "url": "https://www.youtube.com/watch?v=umQBBI0374A",
       "video_id": "umQBBI0374A"
     },
+    "video:uovCuQaV6Xo": {
+      "created_at": "2026-12-12T07:42:27.914557+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "LUFONA: Lior's Nocturne - Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
+      "video_id": "uovCuQaV6Xo"
+    },
     "video:uzAGtzL0-5Y": {
       "created_at": "2026-11-17T20:52:57.824102+00:00",
       "kind": "new_video",
@@ -4656,6 +5408,14 @@
       "url": "https://www.youtube.com/watch?v=viF_AHt8uDs",
       "video_id": "viF_AHt8uDs"
     },
+    "video:vjt67gEaC_k": {
+      "created_at": "2026-12-12T07:42:26.885068+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Lords of the Fallen II - Release Date Gameplay Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=vjt67gEaC_k",
+      "video_id": "vjt67gEaC_k"
+    },
     "video:vnhtFvDHznY": {
       "created_at": "2026-12-05T07:41:13.985841+00:00",
       "kind": "new_video",
@@ -4663,6 +5423,14 @@
       "title": "The Talos Principle 3 | Release Date Trailer",
       "url": "https://www.youtube.com/watch?v=vnhtFvDHznY",
       "video_id": "vnhtFvDHznY"
+    },
+    "video:vpal2plNfeU": {
+      "created_at": "2026-12-12T07:42:27.914592+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Stage Tour - Next Big Thing Trailer | XBOX Series X|S & XBOX on PC",
+      "url": "https://www.youtube.com/watch?v=vpal2plNfeU",
+      "video_id": "vpal2plNfeU"
     },
     "video:vrIuiy_90-Y": {
       "created_at": "2026-11-24T05:59:33.716605+00:00",
@@ -4720,6 +5488,14 @@
       "url": "https://www.youtube.com/watch?v=wBzU2krhFFY",
       "video_id": "wBzU2krhFFY"
     },
+    "video:wKzkKHInhHM": {
+      "created_at": "2026-12-12T07:42:27.914543+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "EXODUS - Who Lives Forever | The Game Awards Trailer",
+      "url": "https://www.youtube.com/watch?v=wKzkKHInhHM",
+      "video_id": "wKzkKHInhHM"
+    },
     "video:wNFuid4drrA": {
       "created_at": "2026-11-17T20:52:58.268426+00:00",
       "kind": "new_video",
@@ -4752,6 +5528,14 @@
       "url": "https://www.youtube.com/watch?v=wr_RP850CIY",
       "video_id": "wr_RP850CIY"
     },
+    "video:wtjGNj3tBtg": {
+      "created_at": "2026-12-12T07:42:26.885190+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "God of War Laufey - Story Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
+      "video_id": "wtjGNj3tBtg"
+    },
     "video:wuFZicS5nRs": {
       "created_at": "2026-12-04T16:58:24.756333+00:00",
       "kind": "new_video",
@@ -4767,6 +5551,14 @@
       "title": "Marvel's Guardians of the Galaxy: Encore Edition \u2013 Launch Trailer \u2013 Nintendo Switch 2",
       "url": "https://www.youtube.com/watch?v=wvs2M144Y5g",
       "video_id": "wvs2M144Y5g"
+    },
+    "video:x4JCbv9ZT-w": {
+      "created_at": "2026-12-12T07:42:26.885072+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Dawnfire - Announcement Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=x4JCbv9ZT-w",
+      "video_id": "x4JCbv9ZT-w"
     },
     "video:xAwJX_H6l8Q": {
       "created_at": "2026-12-02T08:58:53.635356+00:00",
@@ -4832,6 +5624,14 @@
       "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
       "video_id": "xs5EmF0Wg_g"
     },
+    "video:xvdpS7_07Oc": {
+      "created_at": "2026-12-12T07:42:27.914602+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Guns of Eschaton \u2013 Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc",
+      "video_id": "xvdpS7_07Oc"
+    },
     "video:xw9iVpSTjAU": {
       "created_at": "2026-12-08T16:40:33.996352+00:00",
       "kind": "new_video",
@@ -4847,6 +5647,14 @@
       "title": "Hitman World of Assassination - Bawma Elusive Target Launch Trailer | PS5 & PS VR2 Games",
       "url": "https://www.youtube.com/watch?v=y3E0aK1-C2Y",
       "video_id": "y3E0aK1-C2Y"
+    },
+    "video:y5RG0Cg9Xvg": {
+      "created_at": "2026-12-12T07:42:26.885210+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Attack on Titan 3 - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=y5RG0Cg9Xvg",
+      "video_id": "y5RG0Cg9Xvg"
     },
     "video:y8Z3oEYOD-o": {
       "created_at": "2026-11-21T01:30:03.340559+00:00",
@@ -4871,6 +5679,14 @@
       "title": "Create a static page template",
       "url": "https://www.youtube.com/watch?v=y9jP_T-BO8g",
       "video_id": "y9jP_T-BO8g"
+    },
+    "video:yHQSz_wNQTQ": {
+      "created_at": "2026-12-12T07:42:27.914484+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Back 4 Blood 2 - Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ",
+      "video_id": "yHQSz_wNQTQ"
     },
     "video:yLHvj0XM2yQ": {
       "created_at": "2026-12-02T08:58:53.635365+00:00",
@@ -4912,6 +5728,14 @@
       "url": "https://www.youtube.com/watch?v=ykjNhM5tR4I",
       "video_id": "ykjNhM5tR4I"
     },
+    "video:ymPpmX33zuk": {
+      "created_at": "2026-12-12T07:42:27.914505+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Dawnfire Announce Trailer",
+      "url": "https://www.youtube.com/watch?v=ymPpmX33zuk",
+      "video_id": "ymPpmX33zuk"
+    },
     "video:z0ZJqdrI7q8": {
       "created_at": "2026-11-26T05:00:05.435395+00:00",
       "kind": "new_video",
@@ -4944,6 +5768,14 @@
       "url": "https://www.youtube.com/watch?v=zO43OCrxtNM",
       "video_id": "zO43OCrxtNM"
     },
+    "video:zRqiVNZrWKY": {
+      "created_at": "2026-12-12T07:42:27.914454+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "ARK: Dragontopia Launch Trailer | XBOX",
+      "url": "https://www.youtube.com/watch?v=zRqiVNZrWKY",
+      "video_id": "zRqiVNZrWKY"
+    },
     "video:zWJG0_u9ClU": {
       "created_at": "2026-12-11T00:07:18.390408+00:00",
       "kind": "new_video",
@@ -4959,6 +5791,14 @@
       "title": "UFC 6 - Pride FC Reveal Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=z_GHEY9n2mg",
       "video_id": "z_GHEY9n2mg"
+    },
+    "video:zaju5ZsBAWk": {
+      "created_at": "2026-12-12T07:42:26.885078+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Forza Horizon 6 - Racers Paradise Expansion Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=zaju5ZsBAWk",
+      "video_id": "zaju5ZsBAWk"
     },
     "video:zi6kClQG76w": {
       "created_at": "2026-12-04T07:53:39.203143+00:00",
@@ -5250,8 +6090,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-09T02:35:46.571348+00:00",
-      "last_monitored_at": "2026-12-09T02:35:46.571215+00:00",
+      "last_attempt_at": "2026-12-12T07:42:27.034940+00:00",
+      "last_monitored_at": "2026-12-12T07:42:27.034816+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -5505,8 +6345,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-09T02:35:47.653626+00:00",
-      "last_monitored_at": "2026-12-09T02:35:47.653468+00:00",
+      "last_attempt_at": "2026-12-12T07:42:28.033692+00:00",
+      "last_monitored_at": "2026-12-12T07:42:28.033530+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -11437,6 +12277,26 @@
       }
     },
     "FRESH_UPLOAD": {
+      "-8STvr0068I": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884992+00:00",
+        "id": "-8STvr0068I",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T16:00:15Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer | PS5 & PS4 Games",
+        "url": "https://www.youtube.com/watch?v=-8STvr0068I",
+        "video_id": "-8STvr0068I"
+      },
       "-9ffzWW-jhg": {
         "api_verification": "verified",
         "attempts": 0,
@@ -11520,6 +12380,26 @@
         "url": "https://www.youtube.com/watch?v=-myejXOjk7k",
         "video_id": "-myejXOjk7k"
       },
+      "-o-1ls6D-UY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885141+00:00",
+        "id": "-o-1ls6D-UY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Warrants: A Ready or Not Story - Global Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=-o-1ls6D-UY",
+        "video_id": "-o-1ls6D-UY"
+      },
       "-wJapkOeArE": {
         "api_verification": "verified",
         "attempts": 0,
@@ -11580,6 +12460,26 @@
         "url": "https://www.youtube.com/watch?v=05Os8Cqr7Ic",
         "video_id": "05Os8Cqr7Ic"
       },
+      "0PgQ82XHrRQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885147+00:00",
+        "id": "0PgQ82XHrRQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Vindictus: Defying Fate - TGA Gameplay Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=0PgQ82XHrRQ",
+        "video_id": "0PgQ82XHrRQ"
+      },
       "0WyL5nwqwBA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -11639,6 +12539,26 @@
         "title": "Helldivers 2 - Premonition | PS5 & PC Games",
         "url": "https://www.youtube.com/watch?v=0kVzAOSV8kw",
         "video_id": "0kVzAOSV8kw"
+      },
+      "0vrnQ-QZ1pY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033914+00:00",
+        "id": "0vrnQ-QZ1pY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:00:20Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Demi and the Fractured Dream - Release Date Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=0vrnQ-QZ1pY",
+        "video_id": "0vrnQ-QZ1pY"
       },
       "0zDPquLAT2I": {
         "api_verification": "verified",
@@ -11882,6 +12802,26 @@
         "url": "https://www.youtube.com/watch?v=1oryBjH9iiQ",
         "video_id": "1oryBjH9iiQ"
       },
+      "1pM1-WsXtVs": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914492+00:00",
+        "id": "1pM1-WsXtVs",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:02:50Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Forza Horizon 6: Racers Paradise \u2013 Official Expansion Reveal Trailer",
+        "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs",
+        "video_id": "1pM1-WsXtVs"
+      },
       "1u0hTd86_HU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12045,6 +12985,26 @@
         "title": "Crazy Taxi: World Tour | Welcome to India",
         "url": "https://www.youtube.com/watch?v=2M9lXIT55lM",
         "video_id": "2M9lXIT55lM"
+      },
+      "2R-XrOcKq6E": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914517+00:00",
+        "id": "2R-XrOcKq6E",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:47:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Lords of the Fallen II: Release Date Gameplay Trailer - Pre-order Now",
+        "url": "https://www.youtube.com/watch?v=2R-XrOcKq6E",
+        "video_id": "2R-XrOcKq6E"
       },
       "2RYd5kwwx8A": {
         "api_verification": "verified",
@@ -12431,6 +13391,26 @@
         "url": "https://www.youtube.com/watch?v=3ispvI1Cxjs",
         "video_id": "3ispvI1Cxjs"
       },
+      "3u_PZp6aUxo": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914620+00:00",
+        "id": "3u_PZp6aUxo",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T16:00:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC - Now Available!",
+        "url": "https://www.youtube.com/watch?v=3u_PZp6aUxo",
+        "video_id": "3u_PZp6aUxo"
+      },
       "45YGVZc8Rp4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12577,6 +13557,66 @@
         "url": "https://www.youtube.com/watch?v=4_kpXJJolk4",
         "video_id": "4_kpXJJolk4"
       },
+      "4gMeIcHApfg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033924+00:00",
+        "id": "4gMeIcHApfg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T16:15:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Hot Wheels Infinite Rush - Monthly Rush Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=4gMeIcHApfg",
+        "video_id": "4gMeIcHApfg"
+      },
+      "4ioilpQwK68": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.034644+00:00",
+        "id": "4ioilpQwK68",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T16:00:03Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "I Am Cat: Vacation - Launch Trailer | PS VR2 Games",
+        "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
+        "video_id": "4ioilpQwK68"
+      },
+      "5RSIMqkRWpU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914446+00:00",
+        "id": "5RSIMqkRWpU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T16:28:05Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+        "url": "https://www.youtube.com/watch?v=5RSIMqkRWpU",
+        "video_id": "5RSIMqkRWpU"
+      },
       "5RUWvmy01rk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12617,6 +13657,26 @@
         "title": "Crossout Remastered - Track to the Future Update Trailer | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=5X68Bw2KjIw",
         "video_id": "5X68Bw2KjIw"
+      },
+      "5XSC_rLvjHM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914487+00:00",
+        "id": "5XSC_rLvjHM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:03:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Judas - Trailer #3 | Friend or Foe",
+        "url": "https://www.youtube.com/watch?v=5XSC_rLvjHM",
+        "video_id": "5XSC_rLvjHM"
       },
       "5YXlrzC_RYE": {
         "api_verification": "verified",
@@ -12723,6 +13783,26 @@
         "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
         "video_id": "5dsbNngehvs"
       },
+      "5fQFTE-4DBA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885152+00:00",
+        "id": "5fQFTE-4DBA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "007 First Light - Crown of Aleph Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=5fQFTE-4DBA",
+        "video_id": "5fQFTE-4DBA"
+      },
       "5hzd1TDisTw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12763,6 +13843,26 @@
         "url": "https://www.youtube.com/watch?v=5ibgnmypP8I",
         "video_id": "5ibgnmypP8I"
       },
+      "5kLRmp064V8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914531+00:00",
+        "id": "5kLRmp064V8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:13:08Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "CLUTCH - Release Date Trailer | The Game Awards 2026",
+        "url": "https://www.youtube.com/watch?v=5kLRmp064V8",
+        "video_id": "5kLRmp064V8"
+      },
       "5p8CdiQGqV4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -12784,6 +13884,26 @@
         "title": "Conhe\u00e7a o nov\u00edssimo ChatGPT Modo Voz.",
         "url": "https://www.youtube.com/watch?v=5p8CdiQGqV4",
         "video_id": "5p8CdiQGqV4"
+      },
+      "5rDifLN376E": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885157+00:00",
+        "id": "5rDifLN376E",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Armored Core Prisoner's Vigil - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=5rDifLN376E",
+        "video_id": "5rDifLN376E"
       },
       "5xGsiOB2nc8": {
         "api_verification": "verified",
@@ -12864,6 +13984,26 @@
         "title": "Exterminauts - Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=619N217d480",
         "video_id": "619N217d480"
+      },
+      "6JNKH7Ai_Xw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884981+00:00",
+        "id": "6JNKH7Ai_Xw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-12T01:17:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Marvel Rivals - Dracula: Lord of Darkness Character Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=6JNKH7Ai_Xw",
+        "video_id": "6JNKH7Ai_Xw"
       },
       "6PfsfL50gvg": {
         "api_verification": "verified",
@@ -13148,6 +14288,26 @@
         "url": "https://www.youtube.com/watch?v=7kh27KsjoZM",
         "video_id": "7kh27KsjoZM"
       },
+      "7lKKQPMHpWQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914610+00:00",
+        "id": "7lKKQPMHpWQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:00:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Twin Peaks The Game Reveal Trailer",
+        "url": "https://www.youtube.com/watch?v=7lKKQPMHpWQ",
+        "video_id": "7lKKQPMHpWQ"
+      },
       "7w9-M6GAC5Y": {
         "api_verification": "verified",
         "attempts": 0,
@@ -13312,6 +14472,26 @@
         "url": "https://www.youtube.com/watch?v=8AHYLrvxuSw",
         "video_id": "8AHYLrvxuSw"
       },
+      "8GQrxFL3PQ8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885162+00:00",
+        "id": "8GQrxFL3PQ8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8",
+        "video_id": "8GQrxFL3PQ8"
+      },
       "8Goad9DKtM0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -13344,12 +14524,12 @@
         "channel_name": "PlayStation",
         "discovered_at": "2026-12-09T02:35:46.392089+00:00",
         "id": "8HalYu8rDNo",
-        "live_state": "upcoming",
+        "live_state": "none",
         "metadata_source": "youtube_data_api",
         "primary_sources": [],
-        "published_at": "2026-12-07T22:42:05Z",
+        "published_at": "2026-12-12T04:14:04Z",
         "rights_path": "original_required",
-        "status": "wait_for_completed_video",
+        "status": "needs_editorial_review",
         "title": "Until Dawn 2 LIVE : Cast and Game Preview :  Alamo Drafthouse Los Angeles",
         "url": "https://www.youtube.com/watch?v=8HalYu8rDNo",
         "video_id": "8HalYu8rDNo"
@@ -13373,6 +14553,46 @@
         "title": "Grand Theft Auto VI - Features Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=8L0CzL2V72c",
         "video_id": "8L0CzL2V72c"
+      },
+      "8maZzIaEhlg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033890+00:00",
+        "id": "8maZzIaEhlg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T10:30:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "UFL - 26 Supreme Team Pass Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=8maZzIaEhlg",
+        "video_id": "8maZzIaEhlg"
+      },
+      "8vbMKBXVxpw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914472+00:00",
+        "id": "8vbMKBXVxpw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T14:12:12Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "007 First Light - Crown of Aleph Reveal Trailer | The Game Awards 2026",
+        "url": "https://www.youtube.com/watch?v=8vbMKBXVxpw",
+        "video_id": "8vbMKBXVxpw"
       },
       "98md893dVig": {
         "api_verification": "verified",
@@ -13494,6 +14714,66 @@
         "title": "Mistfall Hunter Season 2: Fires of the Past - Launch Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=9qOjJaeKTAQ",
         "video_id": "9qOjJaeKTAQ"
+      },
+      "9rbUJX_nTLI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885193+00:00",
+        "id": "9rbUJX_nTLI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T17:15:31Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Boxing Underdog - Launch Trailer | PS VR2 Games",
+        "url": "https://www.youtube.com/watch?v=9rbUJX_nTLI",
+        "video_id": "9rbUJX_nTLI"
+      },
+      "9yy3Q15WVZ8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914550+00:00",
+        "id": "9yy3Q15WVZ8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T01:59:16Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8",
+        "video_id": "9yy3Q15WVZ8"
+      },
+      "A3R3bxqp798": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885024+00:00",
+        "id": "A3R3bxqp798",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T05:07:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Dead Rising Wreckoning - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=A3R3bxqp798",
+        "video_id": "A3R3bxqp798"
       },
       "A4UNP-axGHU": {
         "api_verification": "verified",
@@ -13822,6 +15102,26 @@
         "url": "https://www.youtube.com/watch?v=BFYX7V0WyGE",
         "video_id": "BFYX7V0WyGE"
       },
+      "BRjaPm_MSh8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885198+00:00",
+        "id": "BRjaPm_MSh8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T17:00:39Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Halver - Launch Trailer | PS5 & PS4 Games",
+        "url": "https://www.youtube.com/watch?v=BRjaPm_MSh8",
+        "video_id": "BRjaPm_MSh8"
+      },
       "BUT-8qn-jtg": {
         "api_verification": "verified",
         "attempts": 0,
@@ -13863,6 +15163,26 @@
         "title": "MARVEL Cosmic Invasion: The Siege of Castle Doom \u2013 DLC Trailer \u2013 Nintendo Switch 2",
         "url": "https://www.youtube.com/watch?v=B_bw2zq6nEU",
         "video_id": "B_bw2zq6nEU"
+      },
+      "BkFUzZSbJ2U": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033903+00:00",
+        "id": "BkFUzZSbJ2U",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:55:15Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Twin Peaks The Game - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=BkFUzZSbJ2U",
+        "video_id": "BkFUzZSbJ2U"
       },
       "BrGiMW6KV7U": {
         "api_verification": "verified",
@@ -14193,6 +15513,26 @@
         "url": "https://www.youtube.com/watch?v=DSRanlkH38Y",
         "video_id": "DSRanlkH38Y"
       },
+      "DY09UQwinOw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914576+00:00",
+        "id": "DY09UQwinOw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T14:00:13Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Martial Law Our Spring Gameplay Trailer",
+        "url": "https://www.youtube.com/watch?v=DY09UQwinOw",
+        "video_id": "DY09UQwinOw"
+      },
       "DdZGx1XN1qI": {
         "api_verification": "verified",
         "attempts": 0,
@@ -14232,6 +15572,26 @@
         "title": "Creativity is a team sport | Walter Isaacson & Kent Walker",
         "url": "https://www.youtube.com/watch?v=Di8ntBu1ouY",
         "video_id": "Di8ntBu1ouY"
+      },
+      "DoiVmke0Em8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885132+00:00",
+        "id": "DoiVmke0Em8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "BioShock - Announce Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=DoiVmke0Em8",
+        "video_id": "DoiVmke0Em8"
       },
       "DrmTMGp7O6U": {
         "api_verification": "verified",
@@ -14562,6 +15922,26 @@
         "url": "https://www.youtube.com/watch?v=Fb1i4C6p0VY",
         "video_id": "Fb1i4C6p0VY"
       },
+      "Fe039fXIueY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914615+00:00",
+        "id": "Fe039fXIueY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:00:29Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Demi and the Fractured Dream | Release Date Trailer",
+        "url": "https://www.youtube.com/watch?v=Fe039fXIueY",
+        "video_id": "Fe039fXIueY"
+      },
       "Fupb0CeuPoc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -14704,6 +16084,46 @@
         "url": "https://www.youtube.com/watch?v=GByr1iCu1_Y",
         "video_id": "GByr1iCu1_Y"
       },
+      "GPMuxakXq8U": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914392+00:00",
+        "id": "GPMuxakXq8U",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-12T02:24:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
+        "url": "https://www.youtube.com/watch?v=GPMuxakXq8U",
+        "video_id": "GPMuxakXq8U"
+      },
+      "GVz5GA-Wjm8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885167+00:00",
+        "id": "GVz5GA-Wjm8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Fall of Sil Myrrha - Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=GVz5GA-Wjm8",
+        "video_id": "GVz5GA-Wjm8"
+      },
       "GX-hxto7Q0A": {
         "api_verification": "verified",
         "attempts": 0,
@@ -14764,6 +16184,46 @@
         "title": "How doctors and developers are using MedGemma",
         "url": "https://www.youtube.com/watch?v=GaPpzKrdoLk",
         "video_id": "GaPpzKrdoLk"
+      },
+      "GoHzK6l2Cuc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884987+00:00",
+        "id": "GoHzK6l2Cuc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T21:45:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "ARK: Dragontopia - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=GoHzK6l2Cuc",
+        "video_id": "GoHzK6l2Cuc"
+      },
+      "GpwsYZO64JU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885003+00:00",
+        "id": "GpwsYZO64JU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T11:45:29Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Resident Evil Veronica - 2nd Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=GpwsYZO64JU",
+        "video_id": "GpwsYZO64JU"
       },
       "Gzk-oWaAgIw": {
         "api_verification": "verified",
@@ -15028,6 +16488,26 @@
         "url": "https://www.youtube.com/watch?v=IArSmPMHQug",
         "video_id": "IArSmPMHQug"
       },
+      "IB3B7MAv15w": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914457+00:00",
+        "id": "IB3B7MAv15w",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T15:50:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "STAR WARS: Knights of the Old Republic Remake\u2122 | Announcement Trailer",
+        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w",
+        "video_id": "IB3B7MAv15w"
+      },
       "ID3ZZXlpHE4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15048,6 +16528,26 @@
         "url": "https://www.youtube.com/watch?v=ID3ZZXlpHE4",
         "video_id": "ID3ZZXlpHE4"
       },
+      "IO93WIFDBSI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885172+00:00",
+        "id": "IO93WIFDBSI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Clutch - Release Date Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=IO93WIFDBSI",
+        "video_id": "IO93WIFDBSI"
+      },
       "IOcODanTpN0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15067,6 +16567,46 @@
         "title": "Meet GR00T 2, our most advanced, open System One model for robotics research.",
         "url": "https://www.youtube.com/watch?v=IOcODanTpN0",
         "video_id": "IOcODanTpN0"
+      },
+      "IebosohgtDk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.034692+00:00",
+        "id": "IebosohgtDk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T04:00:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Talaka - Release Date Trailer | PS5 & PS4 Games",
+        "url": "https://www.youtube.com/watch?v=IebosohgtDk",
+        "video_id": "IebosohgtDk"
+      },
+      "IimdjRTDl3c": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914624+00:00",
+        "id": "IimdjRTDl3c",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T15:43:45Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Hunting Simulator 3 | Free Advanced Dogs Update",
+        "url": "https://www.youtube.com/watch?v=IimdjRTDl3c",
+        "video_id": "IimdjRTDl3c"
       },
       "Inf8K0wTALQ": {
         "api_verification": "verified",
@@ -15129,6 +16669,26 @@
         "title": "Cronos: Lazarus \u2013 Official Launch Trailer | Out Now",
         "url": "https://www.youtube.com/watch?v=J0DjRQu6iRY",
         "video_id": "J0DjRQu6iRY"
+      },
+      "J2981jRKk0c": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885030+00:00",
+        "id": "J2981jRKk0c",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T05:04:48Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Star War Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=J2981jRKk0c",
+        "video_id": "J2981jRKk0c"
       },
       "J2gT7_jI4s4": {
         "api_verification": "verified",
@@ -15334,6 +16894,26 @@
         "url": "https://www.youtube.com/watch?v=JqtQk3Rt4CM",
         "video_id": "JqtQk3Rt4CM"
       },
+      "K7rDWkvSMr0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.034652+00:00",
+        "id": "K7rDWkvSMr0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T14:00:29Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Playerbase - Gran Turismo 7: Orion's Story | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=K7rDWkvSMr0",
+        "video_id": "K7rDWkvSMr0"
+      },
       "K8rdrWQRd20": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15458,6 +17038,26 @@
         "title": "Go Slimey Go! - Gameplay Trailer | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ",
         "video_id": "KfU7Wb0UopQ"
+      },
+      "KglbzrTRUMU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914522+00:00",
+        "id": "KglbzrTRUMU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:41:59Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tomb Raider Legacy of Atlantis Story Trailer",
+        "url": "https://www.youtube.com/watch?v=KglbzrTRUMU",
+        "video_id": "KglbzrTRUMU"
       },
       "KhzdJ5ygvYM": {
         "api_verification": "verified",
@@ -15600,6 +17200,26 @@
         "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
         "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk",
         "video_id": "L9gUT4N1Duk"
+      },
+      "LPUICTtQ8ak": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884997+00:00",
+        "id": "LPUICTtQ8ak",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T13:00:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "EXD - Extra Dimensional - Launch Trailer | PS VR2 Games",
+        "url": "https://www.youtube.com/watch?v=LPUICTtQ8ak",
+        "video_id": "LPUICTtQ8ak"
       },
       "LQnfddO2ICw": {
         "api_verification": "verified",
@@ -15864,6 +17484,26 @@
         "url": "https://www.youtube.com/watch?v=MiE6-XaL8Hw",
         "video_id": "MiE6-XaL8Hw"
       },
+      "MjqigG6leA0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885178+00:00",
+        "id": "MjqigG6leA0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:06Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Exodus Who Lives Forever - The Game Awards 2026 Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=MjqigG6leA0",
+        "video_id": "MjqigG6leA0"
+      },
       "MnW00Oo7Gs8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15967,6 +17607,26 @@
         "url": "https://www.youtube.com/watch?v=N5YwZjN4_oI",
         "video_id": "N5YwZjN4_oI"
       },
+      "NDNaw4MeT6Y": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914561+00:00",
+        "id": "NDNaw4MeT6Y",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T01:05:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Fall of Sil Myrrha: Reveal Trailer | The Game Awards 2026",
+        "url": "https://www.youtube.com/watch?v=NDNaw4MeT6Y",
+        "video_id": "NDNaw4MeT6Y"
+      },
       "NGPADHbhPTE": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15986,6 +17646,26 @@
         "title": "Broken Sword - The Smoking Mirror: Reforged - Release Date Reveal Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=NGPADHbhPTE",
         "video_id": "NGPADHbhPTE"
+      },
+      "NKi7uBzaaA8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885137+00:00",
+        "id": "NKi7uBzaaA8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Turok: Origins - The Game Awards 2026 Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=NKi7uBzaaA8",
+        "video_id": "NKi7uBzaaA8"
       },
       "NS220dAaRMo": {
         "api_verification": "verified",
@@ -16032,6 +17712,26 @@
         "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
         "video_id": "NXDwvNO4_HI"
       },
+      "NZp1odD3ZlY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914605+00:00",
+        "id": "NZp1odD3ZlY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T22:39:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Official Sea of Thieves Content Update Video | Season 22",
+        "url": "https://www.youtube.com/watch?v=NZp1odD3ZlY",
+        "video_id": "NZp1odD3ZlY"
+      },
       "Np09kWcQXzU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -16072,6 +17772,26 @@
         "title": "Unwrap Epic Black Friday Gaming Deals | This Week on XBOX",
         "url": "https://www.youtube.com/watch?v=Nrnypb9OWyc",
         "video_id": "Nrnypb9OWyc"
+      },
+      "NyEBIG64vD0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885091+00:00",
+        "id": "NyEBIG64vD0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tomb Raider: Legacy of Atlantis - Story Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=NyEBIG64vD0",
+        "video_id": "NyEBIG64vD0"
       },
       "O-7XktV16H8": {
         "api_verification": "verified",
@@ -16482,6 +18202,26 @@
         "url": "https://www.youtube.com/watch?v=Pn0MuiE7YDQ",
         "video_id": "Pn0MuiE7YDQ"
       },
+      "Q1xJalWT3iM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914581+00:00",
+        "id": "Q1xJalWT3iM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T08:00:31Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Schedule I XBOX Trailer",
+        "url": "https://www.youtube.com/watch?v=Q1xJalWT3iM",
+        "video_id": "Q1xJalWT3iM"
+      },
       "Q747LpUuLTA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -16501,6 +18241,26 @@
         "title": "Once Human - Season 5: Dissonant Resonance Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=Q747LpUuLTA",
         "video_id": "Q747LpUuLTA"
+      },
+      "QAbuVZlaBqk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885097+00:00",
+        "id": "QAbuVZlaBqk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk",
+        "video_id": "QAbuVZlaBqk"
       },
       "QBOMbphmJQI": {
         "api_verification": "verified",
@@ -16586,6 +18346,26 @@
         "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
         "url": "https://www.youtube.com/watch?v=QRm7VNMnurA",
         "video_id": "QRm7VNMnurA"
+      },
+      "QUEN5JgG3fs": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914436+00:00",
+        "id": "QUEN5JgG3fs",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T19:45:55Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Winter Resort Simulator 3 | Official Release Trailer",
+        "url": "https://www.youtube.com/watch?v=QUEN5JgG3fs",
+        "video_id": "QUEN5JgG3fs"
       },
       "QfFibnvTt2c": {
         "api_verification": "verified",
@@ -16688,6 +18468,26 @@
         "title": "Stellar Blade Complete Edition \u2013 Launch Trailer \u2013 Nintendo Switch 2",
         "url": "https://www.youtube.com/watch?v=QsIDIiED5kc",
         "video_id": "QsIDIiED5kc"
+      },
+      "R18F2B-ApPE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885102+00:00",
+        "id": "R18F2B-ApPE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Judas - Friend or Foe #3 Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=R18F2B-ApPE",
+        "video_id": "R18F2B-ApPE"
       },
       "R4Ql9j5O858": {
         "api_verification": "verified",
@@ -16958,6 +18758,46 @@
         "url": "https://www.youtube.com/watch?v=SL23YI_Vw-Q",
         "video_id": "SL23YI_Vw-Q"
       },
+      "SUa-ixDWYDw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885014+00:00",
+        "id": "SUa-ixDWYDw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T05:22:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Ace Attorney: Next Chapter - Teaser Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=SUa-ixDWYDw",
+        "video_id": "SUa-ixDWYDw"
+      },
+      "SaY4eLXfUPc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885086+00:00",
+        "id": "SaY4eLXfUPc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=SaY4eLXfUPc",
+        "video_id": "SaY4eLXfUPc"
+      },
       "Sxn7LP2ijrg": {
         "api_verification": "verified",
         "attempts": 0,
@@ -16979,6 +18819,46 @@
         "title": "Evaluating GPT-Live",
         "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
         "video_id": "Sxn7LP2ijrg"
+      },
+      "T1RlMtOMBek": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885106+00:00",
+        "id": "T1RlMtOMBek",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "BioShock Memento Mori - Reveal Teaser | PlayStation Games",
+        "url": "https://www.youtube.com/watch?v=T1RlMtOMBek",
+        "video_id": "T1RlMtOMBek"
+      },
+      "T4Fh6bnPTuQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884972+00:00",
+        "id": "T4Fh6bnPTuQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-12T02:15:16Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "It Takes Another Two - Teaser Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=T4Fh6bnPTuQ",
+        "video_id": "T4Fh6bnPTuQ"
       },
       "T4fP7WjByzY": {
         "api_verification": "verified",
@@ -17099,6 +18979,26 @@
         "title": "Stupid Never Dies - Final Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=TaAUEl4Q1bE",
         "video_id": "TaAUEl4Q1bE"
+      },
+      "TmbfUPWsHhk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914477+00:00",
+        "id": "TmbfUPWsHhk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T14:08:58Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tales of the Abyss Reprise - Announcement Trailer",
+        "url": "https://www.youtube.com/watch?v=TmbfUPWsHhk",
+        "video_id": "TmbfUPWsHhk"
       },
       "TnWO6HJwpK4": {
         "api_verification": "verified",
@@ -17324,6 +19224,26 @@
         "title": "Prison Architect 2 | Announcement Trailer",
         "url": "https://www.youtube.com/watch?v=Ue07Hl5c6tA",
         "video_id": "Ue07Hl5c6tA"
+      },
+      "UgXINxVjUQk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033919+00:00",
+        "id": "UgXINxVjUQk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T18:15:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Wish Upon A Llama - Launch Trailer | PS5 & PS4 Games",
+        "url": "https://www.youtube.com/watch?v=UgXINxVjUQk",
+        "video_id": "UgXINxVjUQk"
       },
       "UsLoVDY4yKA": {
         "api_verification": "verified",
@@ -17629,6 +19549,26 @@
         "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
         "video_id": "WOCA2A8C854"
       },
+      "WOgh4ZUHpNU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914418+00:00",
+        "id": "WOgh4ZUHpNU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-12T00:18:13Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Game Awards 2026 & More | This Week on XBOX",
+        "url": "https://www.youtube.com/watch?v=WOgh4ZUHpNU",
+        "video_id": "WOgh4ZUHpNU"
+      },
       "WZJYnB_Xme8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -17772,6 +19712,26 @@
         "url": "https://www.youtube.com/watch?v=X19Q12hmRjY",
         "video_id": "X19Q12hmRjY"
       },
+      "X6zgpHNkKrI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033898+00:00",
+        "id": "X6zgpHNkKrI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:55:35Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Salt and Sacrilege - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=X6zgpHNkKrI",
+        "video_id": "X6zgpHNkKrI"
+      },
       "XGWSgDU9n3k": {
         "api_verification": "verified",
         "attempts": 0,
@@ -17872,6 +19832,26 @@
         "title": "\ud83d\udc2a Kingdom Two Crowns: Pharaoh Lands | Release trailer\u2600\ufe0f",
         "url": "https://www.youtube.com/watch?v=XjBoue-uCi0",
         "video_id": "XjBoue-uCi0"
+      },
+      "XmqXSk8-h5M": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.034657+00:00",
+        "id": "XmqXSk8-h5M",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T14:00:25Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The GT7 Spec IV (Part 2) update is now live. Meet the first winner of The Playerbase and more.",
+        "url": "https://www.youtube.com/watch?v=XmqXSk8-h5M",
+        "video_id": "XmqXSk8-h5M"
       },
       "XpP1A9elAGU": {
         "api_verification": "verified",
@@ -18181,6 +20161,26 @@
         "url": "https://www.youtube.com/watch?v=Yp3obVgBL6o",
         "video_id": "Yp3obVgBL6o"
       },
+      "YpzZhYxlr84": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885112+00:00",
+        "id": "YpzZhYxlr84",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Atomic Heart: The Cube - Gameplay Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=YpzZhYxlr84",
+        "video_id": "YpzZhYxlr84"
+      },
       "Ys5914f54mY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -18451,6 +20451,26 @@
         "title": "Maybe they can take care of the tricky wrapping while they\u2019re at it. \ud83d\ude4f",
         "url": "https://www.youtube.com/watch?v=_LPOZ9KffNY",
         "video_id": "_LPOZ9KffNY"
+      },
+      "_Oam2gtRydQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914467+00:00",
+        "id": "_Oam2gtRydQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T14:53:59Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Dead Rising Wreckoning Announcement Trailer",
+        "url": "https://www.youtube.com/watch?v=_Oam2gtRydQ",
+        "video_id": "_Oam2gtRydQ"
       },
       "_SgI95vXWag": {
         "api_verification": "verified",
@@ -18799,6 +20819,46 @@
         "url": "https://www.youtube.com/watch?v=aupPY-1Ir9Q",
         "video_id": "aupPY-1Ir9Q"
       },
+      "b1KnVnosMNc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914512+00:00",
+        "id": "b1KnVnosMNc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:56:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
+        "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
+        "video_id": "b1KnVnosMNc"
+      },
+      "b38NiSW_eRQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914497+00:00",
+        "id": "b38NiSW_eRQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T03:47:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Warframe | Official Tau Launch Trailer - Available Now",
+        "url": "https://www.youtube.com/watch?v=b38NiSW_eRQ",
+        "video_id": "b38NiSW_eRQ"
+      },
       "b7l_Dhe1h8M": {
         "api_verification": "verified",
         "attempts": 0,
@@ -18843,6 +20903,26 @@
         "title": "School Day | Make A Day Do Anything with ChatGPT",
         "url": "https://www.youtube.com/watch?v=bGiFYYrmnAg",
         "video_id": "bGiFYYrmnAg"
+      },
+      "bJIssLMt1LQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033908+00:00",
+        "id": "bJIssLMt1LQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T19:00:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Mr. Records - Release Date Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=bJIssLMt1LQ",
+        "video_id": "bJIssLMt1LQ"
       },
       "bOpqPkOlCGA": {
         "api_verification": "verified",
@@ -18926,6 +21006,46 @@
         "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA",
         "video_id": "bZEEQGVNAdA"
       },
+      "bk91Qql_mcU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914566+00:00",
+        "id": "bk91Qql_mcU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T15:00:40Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Long Live DOOMBOX",
+        "url": "https://www.youtube.com/watch?v=bk91Qql_mcU",
+        "video_id": "bk91Qql_mcU"
+      },
+      "bkChkHmGjg0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914430+00:00",
+        "id": "bkChkHmGjg0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T20:13:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
+        "url": "https://www.youtube.com/watch?v=bkChkHmGjg0",
+        "video_id": "bkChkHmGjg0"
+      },
       "c095gB39UKk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19006,6 +21126,46 @@
         "url": "https://www.youtube.com/watch?v=cEoKuN9DtHU",
         "video_id": "cEoKuN9DtHU"
       },
+      "cHF7pogWNT8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.884929+00:00",
+        "id": "cHF7pogWNT8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-12T04:26:28Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What does Until Dawn 2\u2019s Akishima Island sound like? \ud83d\udc42",
+        "url": "https://www.youtube.com/watch?v=cHF7pogWNT8",
+        "video_id": "cHF7pogWNT8"
+      },
+      "cMwraeSpjTc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914462+00:00",
+        "id": "cMwraeSpjTc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T15:31:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "ARMORED CORE PRISONER'S VIGIL - Announcement Trailer",
+        "url": "https://www.youtube.com/watch?v=cMwraeSpjTc",
+        "video_id": "cMwraeSpjTc"
+      },
       "cONL8kJPmrw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19085,6 +21245,26 @@
         "title": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
         "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
         "video_id": "c_D02NbFzhk"
+      },
+      "dPUg3daIaP4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914586+00:00",
+        "id": "dPUg3daIaP4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T08:00:29Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Aniimo S2 Launch Trailer",
+        "url": "https://www.youtube.com/watch?v=dPUg3daIaP4",
+        "video_id": "dPUg3daIaP4"
       },
       "dZ47mLPSqGY": {
         "api_verification": "verified",
@@ -19409,6 +21589,26 @@
         "url": "https://www.youtube.com/watch?v=f2bpv9mFUeE",
         "video_id": "f2bpv9mFUeE"
       },
+      "f8q77thX-kU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914424+00:00",
+        "id": "f8q77thX-kU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T22:53:00Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Microsoft Flight Simulator | Dune Ornithopter Expansion",
+        "url": "https://www.youtube.com/watch?v=f8q77thX-kU",
+        "video_id": "f8q77thX-kU"
+      },
       "fA5BYh1lHOU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19528,6 +21728,26 @@
         "title": "Blacksmith Master - 1.0 Launch Trailer",
         "url": "https://www.youtube.com/watch?v=fOLAqofP-uM",
         "video_id": "fOLAqofP-uM"
+      },
+      "fQPzGObO_pY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885117+00:00",
+        "id": "fQPzGObO_pY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Simpsons: Hit & Run - Announce Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=fQPzGObO_pY",
+        "video_id": "fQPzGObO_pY"
       },
       "fR-GNpammZA": {
         "api_verification": "verified",
@@ -19733,6 +21953,26 @@
         "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
         "video_id": "gNIYsfPpNNA"
       },
+      "gSL6qnptf6U": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914526+00:00",
+        "id": "gSL6qnptf6U",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:31:26Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Simpsons: Hit & Run | Announce Trailer",
+        "url": "https://www.youtube.com/watch?v=gSL6qnptf6U",
+        "video_id": "gSL6qnptf6U"
+      },
       "gSMS9m0k_nI": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19857,6 +22097,26 @@
         "title": "The AI Podcast is back.",
         "url": "https://www.youtube.com/watch?v=gn_LIY2D2Ag",
         "video_id": "gn_LIY2D2Ag"
+      },
+      "h0U7cSS6GaU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885121+00:00",
+        "id": "h0U7cSS6GaU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Back 4 Blood 2 - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=h0U7cSS6GaU",
+        "video_id": "h0U7cSS6GaU"
       },
       "h78a3MUvXsw": {
         "api_verification": "verified",
@@ -20230,6 +22490,46 @@
         "url": "https://www.youtube.com/watch?v=ia7wpsimWgU",
         "video_id": "ia7wpsimWgU"
       },
+      "idAzOMD1PyE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885204+00:00",
+        "id": "idAzOMD1PyE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T15:00:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Labyrinthine - Lost in the Sands DLC Out Now | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=idAzOMD1PyE",
+        "video_id": "idAzOMD1PyE"
+      },
+      "idauzFPM0fo": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885081+00:00",
+        "id": "idauzFPM0fo",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=idauzFPM0fo",
+        "video_id": "idauzFPM0fo"
+      },
       "ikNf7eW8CHk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20294,6 +22594,26 @@
         "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
         "video_id": "iuVLXY4x9ic"
       },
+      "ixlVfiYcFc8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914546+00:00",
+        "id": "ixlVfiYcFc8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:07:40Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "BioShock - Official Announce Trailer | The Game Awards 2026",
+        "url": "https://www.youtube.com/watch?v=ixlVfiYcFc8",
+        "video_id": "ixlVfiYcFc8"
+      },
       "iy0dhn8XQgA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20315,6 +22635,26 @@
         "title": "Meet your dot in ChatGPT | Keith",
         "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
         "video_id": "iy0dhn8XQgA"
+      },
+      "iydfigqTwyI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.033866+00:00",
+        "id": "iydfigqTwyI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T12:00:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Control Resonant - Update 1.5 Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=iydfigqTwyI",
+        "video_id": "iydfigqTwyI"
       },
       "j9zeok7DQjI": {
         "api_verification": "verified",
@@ -20562,6 +22902,46 @@
         "url": "https://www.youtube.com/watch?v=k1EhsKPpG8c",
         "video_id": "k1EhsKPpG8c"
       },
+      "k5u9SbOF1H0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885218+00:00",
+        "id": "k5u9SbOF1H0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T13:00:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Winter Resort Simulator 3 - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0",
+        "video_id": "k5u9SbOF1H0"
+      },
+      "kCn3wJLJR_8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885127+00:00",
+        "id": "kCn3wJLJR_8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Witcher 4 - \"World on the Brink\" The Game Awards 2026 Cinematic Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=kCn3wJLJR_8",
+        "video_id": "kCn3wJLJR_8"
+      },
       "kI9IT2QJX7A": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20618,7 +22998,7 @@
         "published_at": "2026-12-09T02:00:30Z",
         "rights_path": "original_required",
         "status": "needs_editorial_review",
-        "title": "HYPERyuki: Snowboard Syndicate - Release Date Trailer",
+        "title": "HYPERyuki: Snowboard Syndicate - Gameplay Trailer",
         "url": "https://www.youtube.com/watch?v=kQ7dLR5o1ms",
         "video_id": "kQ7dLR5o1ms"
       },
@@ -20765,6 +23145,26 @@
         "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
         "video_id": "ku97AgLimJQ"
       },
+      "kyawsvqy1rw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885036+00:00",
+        "id": "kyawsvqy1rw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Stage Tour - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=kyawsvqy1rw",
+        "video_id": "kyawsvqy1rw"
+      },
       "lH5wnQ2S5jA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20887,6 +23287,26 @@
         "title": "City Transport Simulator 2026 - Flexity Graz Release Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=luuLrd-soNA",
         "video_id": "luuLrd-soNA"
+      },
+      "lxMd6R0kKqY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914441+00:00",
+        "id": "lxMd6R0kKqY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T18:00:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "BioShock: Legacy Collection - Official Launch Trailer | Available Now",
+        "url": "https://www.youtube.com/watch?v=lxMd6R0kKqY",
+        "video_id": "lxMd6R0kKqY"
       },
       "m0hT9j_tJO8": {
         "api_verification": "verified",
@@ -21070,6 +23490,26 @@
         "url": "https://www.youtube.com/watch?v=mZBW7hyPd58",
         "video_id": "mZBW7hyPd58"
       },
+      "mZeqZcKA-A8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:27.034687+00:00",
+        "id": "mZeqZcKA-A8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-09T09:30:28Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Surviving Mars Relaunched - Machine Utopia Release Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8",
+        "video_id": "mZeqZcKA-A8"
+      },
       "m_3NKyC1CFc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21170,6 +23610,26 @@
         "title": "Goat Simulator 3 - Ticket to Dizzyworld Launch Trailer | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=mvfEHW66GyM",
         "video_id": "mvfEHW66GyM"
+      },
+      "mzuLJehhojg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885008+00:00",
+        "id": "mzuLJehhojg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T11:30:36Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=mzuLJehhojg",
+        "video_id": "mzuLJehhojg"
       },
       "n0BRuZI6OJE": {
         "api_verification": "verified",
@@ -21558,6 +24018,46 @@
         "url": "https://www.youtube.com/watch?v=oNbyoznrVe4",
         "video_id": "oNbyoznrVe4"
       },
+      "oWtHGZV5BxI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885019+00:00",
+        "id": "oWtHGZV5BxI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T05:14:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Street Fighter 6 - Tifa Gameplay Trailer | PS5 & PS4 Games",
+        "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI",
+        "video_id": "oWtHGZV5BxI"
+      },
+      "otEZnp3toMU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914595+00:00",
+        "id": "otEZnp3toMU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T03:00:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "MR. RECORDS - Release Day Trailer | XBOX",
+        "url": "https://www.youtube.com/watch?v=otEZnp3toMU",
+        "video_id": "otEZnp3toMU"
+      },
       "p-44TsNnK6A": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21746,6 +24246,26 @@
         "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
         "video_id": "pVc6KkjeCfU"
       },
+      "pYV-BmN7erY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885183+00:00",
+        "id": "pYV-BmN7erY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T03:02:41Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Until Dawn 2 - Yoona's Nightmare | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=pYV-BmN7erY",
+        "video_id": "pYV-BmN7erY"
+      },
       "p_pv-U9qMv4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21869,6 +24389,26 @@
         "title": "Dragon Quest Monsters: The Withered World - Launch Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=pmfrYSqRf6s",
         "video_id": "pmfrYSqRf6s"
+      },
+      "pmnSKYhV1FI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885041+00:00",
+        "id": "pmnSKYhV1FI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI",
+        "video_id": "pmnSKYhV1FI"
       },
       "psqFjxfPap0": {
         "api_verification": "verified",
@@ -22119,6 +24659,26 @@
         "url": "https://www.youtube.com/watch?v=qUZhJS2cYpc",
         "video_id": "qUZhJS2cYpc"
       },
+      "qWvixd-9Ii4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885046+00:00",
+        "id": "qWvixd-9Ii4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Crossfire - Xenobot Affliction Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=qWvixd-9Ii4",
+        "video_id": "qWvixd-9Ii4"
+      },
       "qZKrIWPAMtc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22304,6 +24864,66 @@
         "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
         "video_id": "rS0mS78XcGY"
       },
+      "r_KPAvLqEZU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885051+00:00",
+        "id": "r_KPAvLqEZU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tales of the Abyss Reprise - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=r_KPAvLqEZU",
+        "video_id": "r_KPAvLqEZU"
+      },
+      "rcKwl1nxyp8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885213+00:00",
+        "id": "rcKwl1nxyp8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T14:00:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Arctic Eggs - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=rcKwl1nxyp8",
+        "video_id": "rcKwl1nxyp8"
+      },
+      "re9dmFJrWbg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914536+00:00",
+        "id": "re9dmFJrWbg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:09:39Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "BioShock Memento Mori - Official Reveal Teaser | The Game Awards 2026",
+        "url": "https://www.youtube.com/watch?v=re9dmFJrWbg",
+        "video_id": "re9dmFJrWbg"
+      },
       "rjs6HzIq_xc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22468,6 +25088,26 @@
         "url": "https://www.youtube.com/watch?v=sIqVNeYvJuE",
         "video_id": "sIqVNeYvJuE"
       },
+      "sN7pVeuOX70": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914507+00:00",
+        "id": "sN7pVeuOX70",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T03:28:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Witcher 4 \u2014 World on the Brink | The Game Awards 2026 Cinematic Trailer",
+        "url": "https://www.youtube.com/watch?v=sN7pVeuOX70",
+        "video_id": "sN7pVeuOX70"
+      },
       "sOdmxvqhBq0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22593,6 +25233,26 @@
         "url": "https://www.youtube.com/watch?v=s_OX1M-6iLE",
         "video_id": "s_OX1M-6iLE"
       },
+      "s_YzD4S-fwY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885056+00:00",
+        "id": "s_YzD4S-fwY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Lufona: Lior's Nocturne - Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=s_YzD4S-fwY",
+        "video_id": "s_YzD4S-fwY"
+      },
       "sewdiX-dvKY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22654,6 +25314,26 @@
         "title": "Hollow Knight: Silksong - Sea of Sorrow Trailer",
         "url": "https://www.youtube.com/watch?v=srZGGEyJQ9Q",
         "video_id": "srZGGEyJQ9Q"
+      },
+      "ssuI5cfWY94": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885060+00:00",
+        "id": "ssuI5cfWY94",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Monster Hunter Wilds: Ascendance - Open Beta Test Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=ssuI5cfWY94",
+        "video_id": "ssuI5cfWY94"
       },
       "su-RTb1GGlY": {
         "api_verification": "verified",
@@ -22857,6 +25537,26 @@
         "title": "Grand Theft Auto VI: Launch Trailer",
         "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo",
         "video_id": "tNf8kZJeqQo"
+      },
+      "tT3X7bmGdpk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914571+00:00",
+        "id": "tT3X7bmGdpk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T14:00:33Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Attack on Titan 3 - Launch Trailer",
+        "url": "https://www.youtube.com/watch?v=tT3X7bmGdpk",
+        "video_id": "tT3X7bmGdpk"
       },
       "thJ2rg5WbzI": {
         "api_verification": "verified",
@@ -23144,6 +25844,26 @@
         "url": "https://www.youtube.com/watch?v=umQBBI0374A",
         "video_id": "umQBBI0374A"
       },
+      "uovCuQaV6Xo": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914555+00:00",
+        "id": "uovCuQaV6Xo",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T01:56:50Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "LUFONA: Lior's Nocturne - Reveal Trailer",
+        "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
+        "video_id": "uovCuQaV6Xo"
+      },
       "uzAGtzL0-5Y": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23354,6 +26074,26 @@
         "url": "https://www.youtube.com/watch?v=viF_AHt8uDs",
         "video_id": "viF_AHt8uDs"
       },
+      "vjt67gEaC_k": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885065+00:00",
+        "id": "vjt67gEaC_k",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Lords of the Fallen II - Release Date Gameplay Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=vjt67gEaC_k",
+        "video_id": "vjt67gEaC_k"
+      },
       "vnhtFvDHznY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23373,6 +26113,26 @@
         "title": "The Talos Principle 3 | Release Date Trailer",
         "url": "https://www.youtube.com/watch?v=vnhtFvDHznY",
         "video_id": "vnhtFvDHznY"
+      },
+      "vpal2plNfeU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914590+00:00",
+        "id": "vpal2plNfeU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T05:00:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Stage Tour - Next Big Thing Trailer | XBOX Series X|S & XBOX on PC",
+        "url": "https://www.youtube.com/watch?v=vpal2plNfeU",
+        "video_id": "vpal2plNfeU"
       },
       "vrIuiy_90-Y": {
         "api_verification": "verified",
@@ -23519,6 +26279,26 @@
         "url": "https://www.youtube.com/watch?v=wBzU2krhFFY",
         "video_id": "wBzU2krhFFY"
       },
+      "wKzkKHInhHM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914541+00:00",
+        "id": "wKzkKHInhHM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:08:44Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "EXODUS - Who Lives Forever | The Game Awards Trailer",
+        "url": "https://www.youtube.com/watch?v=wKzkKHInhHM",
+        "video_id": "wKzkKHInhHM"
+      },
       "wNFuid4drrA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23600,6 +26380,26 @@
         "url": "https://www.youtube.com/watch?v=wr_RP850CIY",
         "video_id": "wr_RP850CIY"
       },
+      "wtjGNj3tBtg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885188+00:00",
+        "id": "wtjGNj3tBtg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T02:19:48Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "God of War Laufey - Story Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
+        "video_id": "wtjGNj3tBtg"
+      },
       "wuFZicS5nRs": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23640,6 +26440,26 @@
         "title": "Marvel's Guardians of the Galaxy: Encore Edition \u2013 Launch Trailer \u2013 Nintendo Switch 2",
         "url": "https://www.youtube.com/watch?v=wvs2M144Y5g",
         "video_id": "wvs2M144Y5g"
+      },
+      "x4JCbv9ZT-w": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885071+00:00",
+        "id": "x4JCbv9ZT-w",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Dawnfire - Announcement Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=x4JCbv9ZT-w",
+        "video_id": "x4JCbv9ZT-w"
       },
       "xAwJX_H6l8Q": {
         "api_verification": "verified",
@@ -23805,6 +26625,26 @@
         "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
         "video_id": "xs5EmF0Wg_g"
       },
+      "xvdpS7_07Oc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914600+00:00",
+        "id": "xvdpS7_07Oc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T01:23:26Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Guns of Eschaton \u2013 Launch Trailer",
+        "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc",
+        "video_id": "xvdpS7_07Oc"
+      },
       "xw9iVpSTjAU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23844,6 +26684,26 @@
         "title": "Hitman World of Assassination - Bawma Elusive Target Launch Trailer | PS5 & PS VR2 Games",
         "url": "https://www.youtube.com/watch?v=y3E0aK1-C2Y",
         "video_id": "y3E0aK1-C2Y"
+      },
+      "y5RG0Cg9Xvg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885208+00:00",
+        "id": "y5RG0Cg9Xvg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-10T14:15:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Attack on Titan 3 - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=y5RG0Cg9Xvg",
+        "video_id": "y5RG0Cg9Xvg"
       },
       "y8Z3oEYOD-o": {
         "api_verification": "verified",
@@ -23905,6 +26765,26 @@
         "title": "Create a static page template",
         "url": "https://www.youtube.com/watch?v=y9jP_T-BO8g",
         "video_id": "y9jP_T-BO8g"
+      },
+      "yHQSz_wNQTQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914482+00:00",
+        "id": "yHQSz_wNQTQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:10:03Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Back 4 Blood 2 - Announcement Trailer",
+        "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ",
+        "video_id": "yHQSz_wNQTQ"
       },
       "yLHvj0XM2yQ": {
         "api_verification": "verified",
@@ -24006,6 +26886,26 @@
         "url": "https://www.youtube.com/watch?v=ykjNhM5tR4I",
         "video_id": "ykjNhM5tR4I"
       },
+      "ymPpmX33zuk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914502+00:00",
+        "id": "ymPpmX33zuk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T03:43:16Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Dawnfire Announce Trailer",
+        "url": "https://www.youtube.com/watch?v=ymPpmX33zuk",
+        "video_id": "ymPpmX33zuk"
+      },
       "z0ZJqdrI7q8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -24086,6 +26986,26 @@
         "url": "https://www.youtube.com/watch?v=zO43OCrxtNM",
         "video_id": "zO43OCrxtNM"
       },
+      "zRqiVNZrWKY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-12T07:42:27.914451+00:00",
+        "id": "zRqiVNZrWKY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T16:00:26Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "ARK: Dragontopia Launch Trailer | XBOX",
+        "url": "https://www.youtube.com/watch?v=zRqiVNZrWKY",
+        "video_id": "zRqiVNZrWKY"
+      },
       "zWJG0_u9ClU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -24125,6 +27045,26 @@
         "title": "UFC 6 - Pride FC Reveal Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=z_GHEY9n2mg",
         "video_id": "z_GHEY9n2mg"
+      },
+      "zaju5ZsBAWk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-12T07:42:26.885076+00:00",
+        "id": "zaju5ZsBAWk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T04:18:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Forza Horizon 6 - Racers Paradise Expansion Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=zaju5ZsBAWk",
+        "video_id": "zaju5ZsBAWk"
       },
       "zi6kClQG76w": {
         "api_verification": "verified",
@@ -24339,7 +27279,7 @@
       "upload": 0
     },
     "2026-12-11": {
-      "general": 5,
+      "general": 16,
       "search": 0,
       "upload": 0
     }
@@ -24795,7 +27735,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1075,
+  "revision": 1089,
   "rights_ledger": {},
   "runs": [
     {
@@ -27194,6 +30134,21 @@
         "new_leads": 0
       },
       "run_id": "48808406603-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-12T07:42:25.877295+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 105
+      },
+      "run_id": "48948352094-1",
       "status": "BLOCKED"
     }
   ],
