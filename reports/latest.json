@@ -1,10 +1,10 @@
 {
-  "command": "recap",
-  "run_id": "49043620341-1",
-  "checked_at": "2026-12-13T00:04:40.625985+00:00",
-  "status": "BLOCKED",
-  "details": {},
-  "blockers": [
-    "Editorial lineup, original script and approved narration/render required; no filler generated"
-  ]
+  "command": "blog-sync",
+  "run_id": "49115071214-1",
+  "checked_at": "2026-12-13T13:24:29.803723+00:00",
+  "status": "PASS",
+  "details": {
+    "new_versions": 15
+  },
+  "blockers": []
 }
