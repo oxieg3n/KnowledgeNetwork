@@ -3688,6 +3688,14 @@
       "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
       "video_id": "c_D02NbFzhk"
     },
+    "video:cl7KmYdOzrg": {
+      "created_at": "2026-12-14T22:33:00.701995+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "View Source: Code, craft and the making of Source",
+      "url": "https://www.youtube.com/watch?v=cl7KmYdOzrg",
+      "video_id": "cl7KmYdOzrg"
+    },
     "video:dPUg3daIaP4": {
       "created_at": "2026-12-12T07:42:27.914588+00:00",
       "kind": "new_video",
@@ -6366,8 +6374,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-11T14:59:43.286920+00:00",
-      "last_monitored_at": "2026-12-11T14:59:43.286777+00:00",
+      "last_attempt_at": "2026-12-14T22:33:00.702139+00:00",
+      "last_monitored_at": "2026-12-14T22:33:00.702010+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -6507,8 +6515,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-11T14:59:43.897263+00:00",
-      "last_monitored_at": "2026-12-11T14:59:43.897198+00:00",
+      "last_attempt_at": "2026-12-14T22:33:01.335742+00:00",
+      "last_monitored_at": "2026-12-14T22:33:01.335686+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -22142,6 +22150,26 @@
         "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
         "video_id": "c_D02NbFzhk"
       },
+      "cl7KmYdOzrg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-14T22:33:00.701974+00:00",
+        "id": "cl7KmYdOzrg",
+        "live_state": "upcoming",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-14T18:48:50Z",
+        "rights_path": "original_required",
+        "status": "wait_for_completed_video",
+        "title": "View Source: Code, craft and the making of Source",
+        "url": "https://www.youtube.com/watch?v=cl7KmYdOzrg",
+        "video_id": "cl7KmYdOzrg"
+      },
       "dPUg3daIaP4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -28356,6 +28384,11 @@
       "general": 12,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-14": {
+      "general": 5,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -28809,7 +28842,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1119,
+  "revision": 1127,
   "rights_ledger": {},
   "runs": [
     {
@@ -31299,6 +31332,21 @@
       },
       "run_id": "49216460247-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-14T22:33:00.098470+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "49409779366-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
