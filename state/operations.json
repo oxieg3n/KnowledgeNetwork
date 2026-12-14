@@ -704,6 +704,14 @@
       "url": "https://www.youtube.com/watch?v=619N217d480",
       "video_id": "619N217d480"
     },
+    "video:660frlJUsBM": {
+      "created_at": "2026-12-14T05:02:30.238934+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
+      "video_id": "660frlJUsBM"
+    },
     "video:6JNKH7Ai_Xw": {
       "created_at": "2026-12-12T07:42:26.884984+00:00",
       "kind": "new_video",
@@ -2823,6 +2831,14 @@
       "title": "It\u2019s what heroes do.\u00a0Watch the trailer for Spider-Man: Beyond the #SpiderVerse",
       "url": "https://www.youtube.com/watch?v=U_E4-TvneI8",
       "video_id": "U_E4-TvneI8"
+    },
+    "video:UbFxwXOqi9Y": {
+      "created_at": "2026-12-14T05:02:30.763275+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "video_id": "UbFxwXOqi9Y"
     },
     "video:Ue07Hl5c6tA": {
       "created_at": "2026-12-05T07:41:13.985726+00:00",
@@ -6122,6 +6138,7 @@
     "https://poweredby.oxieg3n.com/blog/canva-app-migration-two-deadlines/": "56ecc3f2691a9e67a129f549417338d278a060b823d8e38b7f8410b7a8a6647a",
     "https://poweredby.oxieg3n.com/blog/canva-video-editable-end-card/": "2484b2f41bce4e73221ea5d09481dbc4f0af77a536d1f81f3f574d73a3efd8b7",
     "https://poweredby.oxieg3n.com/blog/choose-your-website-visual-direction/": "8ae8b21d77fdfe8392938c4808dfcf14e9e27596f5575e317af79981e3b84ac5",
+    "https://poweredby.oxieg3n.com/blog/claude-code-gateway-entrypoint/": "ce21c179bc07d633b31da62af83c7533f4a40d7e3775024a728e60b96bbe03d1",
     "https://poweredby.oxieg3n.com/blog/claude-duet-calendar-only-pilot/": "2ffa6a61e7edc75d26a463187b2b0db89188cbec9c2a01e5639118d60f09ce56",
     "https://poweredby.oxieg3n.com/blog/claude-explore-artifact-copy-files-saved-data/": "3fe3dcda2293f28a9a2a98b5680b586612999452c170461f063856032b0e27dd",
     "https://poweredby.oxieg3n.com/blog/claude-personal-finance-beta/": "98ce38a23c903c89fff3001112083a87c8895455482eda407b3a12fef232b83a",
@@ -6405,8 +6422,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-11T00:07:18.390527+00:00",
-      "last_monitored_at": "2026-12-11T00:07:18.390465+00:00",
+      "last_attempt_at": "2026-12-14T05:02:30.763504+00:00",
+      "last_monitored_at": "2026-12-14T05:02:30.763394+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -6462,8 +6479,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-11T00:07:17.658163+00:00",
-      "last_monitored_at": "2026-12-11T00:07:17.658041+00:00",
+      "last_attempt_at": "2026-12-14T05:02:30.239056+00:00",
+      "last_monitored_at": "2026-12-14T05:02:30.238947+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -9616,6 +9633,19 @@
         "source_version": "1787469b1a6bc6e0d164e89ebf046c25db1ad5669c917f337fc841df99f8a832",
         "status": "needs_editorial_review",
         "title": "Bloomreach buys AthenaHQ: existing accounts stay put"
+      },
+      "a089ca0358e753cd20b138dc8647fb6bf29c4383fb64dc79c0c3b61241d07e7f": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/claude-code-gateway-entrypoint/",
+        "discovered_at": "2026-12-14T05:02:31.110589+00:00",
+        "id": "a089ca0358e753cd20b138dc8647fb6bf29c4383fb64dc79c0c3b61241d07e7f",
+        "live_verified_at": "2026-12-14T05:02:31.110567+00:00",
+        "original_published_at": "Sun, 13 Dec 2026 21:05:47 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "ce21c179bc07d633b31da62af83c7533f4a40d7e3775024a728e60b96bbe03d1",
+        "status": "needs_editorial_review",
+        "title": "Claude Code\u2019s Gateway App Label Is for Reporting, Not Access"
       },
       "a21b5cc1ae3ccc131be2ae77d11a611e90bb9624d74b77fa3867ab9aa96999d1": {
         "attempts": 0,
@@ -14503,6 +14533,27 @@
         "title": "Exterminauts - Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=619N217d480",
         "video_id": "619N217d480"
+      },
+      "660frlJUsBM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-14T05:02:30.238911+00:00",
+        "id": "660frlJUsBM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T12:24:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Why a messy table is harder for a robot than a backflip",
+        "url": "https://www.youtube.com/watch?v=660frlJUsBM",
+        "video_id": "660frlJUsBM"
       },
       "6JNKH7Ai_Xw": {
         "api_verification": "verified",
@@ -19907,6 +19958,26 @@
         "title": "It\u2019s what heroes do.\u00a0Watch the trailer for Spider-Man: Beyond the #SpiderVerse",
         "url": "https://www.youtube.com/watch?v=U_E4-TvneI8",
         "video_id": "U_E4-TvneI8"
+      },
+      "UbFxwXOqi9Y": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-14T05:02:30.763255+00:00",
+        "id": "UbFxwXOqi9Y",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-11T20:30:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+        "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+        "video_id": "UbFxwXOqi9Y"
       },
       "Ue07Hl5c6tA": {
         "api_verification": "verified",
@@ -28282,7 +28353,7 @@
       "upload": 0
     },
     "2026-12-13": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -28738,7 +28809,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1109,
+  "revision": 1119,
   "rights_ledger": {},
   "runs": [
     {
@@ -31202,6 +31273,31 @@
         "new_versions": 15
       },
       "run_id": "49115071214-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-14T05:02:29.688596+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "49216460247-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-14T05:02:30.816192+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 1
+      },
+      "run_id": "49216460247-1",
       "status": "PASS"
     }
   ],
