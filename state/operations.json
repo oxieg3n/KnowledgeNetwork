@@ -4176,6 +4176,14 @@
       "url": "https://www.youtube.com/watch?v=exJAEfMG_Is",
       "video_id": "exJAEfMG_Is"
     },
+    "video:f0RaR0OVCwU": {
+      "created_at": "2026-12-17T07:15:56.712653+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer MCP: Build with Claude & Claude Code",
+      "url": "https://www.youtube.com/watch?v=f0RaR0OVCwU",
+      "video_id": "f0RaR0OVCwU"
+    },
     "video:f0eA9zfwrRA": {
       "created_at": "2026-12-05T07:41:13.985901+00:00",
       "kind": "new_video",
@@ -6910,8 +6918,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-14T22:33:00.702139+00:00",
-      "last_monitored_at": "2026-12-14T22:33:00.702010+00:00",
+      "last_attempt_at": "2026-12-17T07:15:56.110454+00:00",
+      "last_monitored_at": "2026-12-17T07:15:56.110326+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -7051,8 +7059,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-14T22:33:01.335742+00:00",
-      "last_monitored_at": "2026-12-14T22:33:01.335686+00:00",
+      "last_attempt_at": "2026-12-17T07:15:56.712752+00:00",
+      "last_monitored_at": "2026-12-17T07:15:56.712657+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -23951,6 +23959,26 @@
         "url": "https://www.youtube.com/watch?v=exJAEfMG_Is",
         "video_id": "exJAEfMG_Is"
       },
+      "f0RaR0OVCwU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-17T07:15:56.712637+00:00",
+        "id": "f0RaR0OVCwU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-15T17:00:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer MCP: Build with Claude & Claude Code",
+        "url": "https://www.youtube.com/watch?v=f0RaR0OVCwU",
+        "video_id": "f0RaR0OVCwU"
+      },
       "f0eA9zfwrRA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -30334,7 +30362,7 @@
       "upload": 0
     },
     "2026-12-16": {
-      "general": 18,
+      "general": 24,
       "search": 0,
       "upload": 0
     }
@@ -30790,7 +30818,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1168,
+  "revision": 1177,
   "rights_ledger": {},
   "runs": [
     {
@@ -33364,6 +33392,21 @@
       "command": "recap",
       "details": {},
       "run_id": "49945903375-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-17T07:15:55.363500+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "49999120131-1",
       "status": "BLOCKED"
     }
   ],
