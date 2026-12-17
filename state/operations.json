@@ -880,6 +880,14 @@
       "url": "https://www.youtube.com/watch?v=7w9-M6GAC5Y",
       "video_id": "7w9-M6GAC5Y"
     },
+    "video:7xRooahzm-8": {
+      "created_at": "2026-12-17T00:55:41.951916+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Making a track with Mathame and Lyria 4",
+      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+      "video_id": "7xRooahzm-8"
+    },
     "video:7xYxKxKR_C0": {
       "created_at": "2026-12-09T02:35:46.392133+00:00",
       "kind": "new_video",
@@ -2552,6 +2560,14 @@
       "url": "https://www.youtube.com/watch?v=P-FxXvDfKsI",
       "video_id": "P-FxXvDfKsI"
     },
+    "video:PG61RxSb-Sk": {
+      "created_at": "2026-12-17T00:55:41.951920+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "video_id": "PG61RxSb-Sk"
+    },
     "video:PGrboy9AscU": {
       "created_at": "2026-12-04T16:58:24.756320+00:00",
       "kind": "new_video",
@@ -3688,6 +3704,14 @@
       "url": "https://www.youtube.com/watch?v=_n7VMP7gzGM",
       "video_id": "_n7VMP7gzGM"
     },
+    "video:a22ukUDFHgY": {
+      "created_at": "2026-12-17T00:55:41.951897+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "video_id": "a22ukUDFHgY"
+    },
     "video:aAbtjH0-oQQ": {
       "created_at": "2026-11-25T12:49:21.540077+00:00",
       "kind": "new_video",
@@ -4296,6 +4320,14 @@
       "url": "https://www.youtube.com/watch?v=gAmjBqXNoFI",
       "video_id": "gAmjBqXNoFI"
     },
+    "video:gDcIGyv1BKI": {
+      "created_at": "2026-12-17T00:55:41.951912+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "video_id": "gDcIGyv1BKI"
+    },
     "video:gIiT8A2j4gA": {
       "created_at": "2026-12-05T07:41:13.985756+00:00",
       "kind": "new_video",
@@ -4807,6 +4839,14 @@
       "title": "Rachmaninoff \u2013 Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
       "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
       "video_id": "kqCv05HrLrU"
+    },
+    "video:kqsnjxIbCTg": {
+      "created_at": "2026-12-17T00:55:41.951907+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "video_id": "kqsnjxIbCTg"
     },
     "video:ku97AgLimJQ": {
       "created_at": "2026-12-09T02:35:46.392097+00:00",
@@ -6926,8 +6966,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-14T05:02:30.763504+00:00",
-      "last_monitored_at": "2026-12-14T05:02:30.763394+00:00",
+      "last_attempt_at": "2026-12-17T00:55:42.371142+00:00",
+      "last_monitored_at": "2026-12-17T00:55:42.371006+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -6983,8 +7023,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-14T05:02:30.239056+00:00",
-      "last_monitored_at": "2026-12-14T05:02:30.238947+00:00",
+      "last_attempt_at": "2026-12-17T00:55:41.952034+00:00",
+      "last_monitored_at": "2026-12-17T00:55:41.951930+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -11180,6 +11220,15 @@
         "discovered_at": "2026-12-13T00:04:40.626141+00:00",
         "id": "2026-12-12",
         "local_date": "2026-12-12",
+        "rights_path": "original_required",
+        "status": "needs_verified_story_lineup",
+        "story_ids": []
+      },
+      "2026-12-16": {
+        "attempts": 0,
+        "discovered_at": "2026-12-17T00:55:42.404310+00:00",
+        "id": "2026-12-16",
+        "local_date": "2026-12-16",
         "rights_path": "original_required",
         "status": "needs_verified_story_lineup",
         "story_ids": []
@@ -15482,6 +15531,27 @@
         "url": "https://www.youtube.com/watch?v=7w9-M6GAC5Y",
         "video_id": "7w9-M6GAC5Y"
       },
+      "7xRooahzm-8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-17T00:55:41.951914+00:00",
+        "id": "7xRooahzm-8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-15T17:57:04Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Making a track with Mathame and Lyria 4",
+        "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+        "video_id": "7xRooahzm-8"
+      },
       "7xYxKxKR_C0": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19752,6 +19822,27 @@
         "url": "https://www.youtube.com/watch?v=P-FxXvDfKsI",
         "video_id": "P-FxXvDfKsI"
       },
+      "PG61RxSb-Sk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-17T00:55:41.951919+00:00",
+        "id": "PG61RxSb-Sk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-14T21:03:59Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Behind the scenes of Dear Upstairs Neighbors",
+        "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+        "video_id": "PG61RxSb-Sk"
+      },
       "PGrboy9AscU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22661,6 +22752,27 @@
         "url": "https://www.youtube.com/watch?v=_n7VMP7gzGM",
         "video_id": "_n7VMP7gzGM"
       },
+      "a22ukUDFHgY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-17T00:55:41.951875+00:00",
+        "id": "a22ukUDFHgY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-16T18:15:50Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+        "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+        "video_id": "a22ukUDFHgY"
+      },
       "aAbtjH0-oQQ": {
         "api_verification": "verified",
         "attempts": 0,
@@ -24201,6 +24313,27 @@
         "url": "https://www.youtube.com/watch?v=gAmjBqXNoFI",
         "video_id": "gAmjBqXNoFI"
       },
+      "gDcIGyv1BKI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-17T00:55:41.951910+00:00",
+        "id": "gDcIGyv1BKI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-16T10:28:33Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+        "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+        "video_id": "gDcIGyv1BKI"
+      },
       "gIiT8A2j4gA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -25520,6 +25653,27 @@
         "title": "Rachmaninoff \u2013 Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
         "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
         "video_id": "kqCv05HrLrU"
+      },
+      "kqsnjxIbCTg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-17T00:55:41.951903+00:00",
+        "id": "kqsnjxIbCTg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-16T12:05:24Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+        "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+        "video_id": "kqsnjxIbCTg"
       },
       "ku97AgLimJQ": {
         "api_verification": "verified",
@@ -30180,7 +30334,7 @@
       "upload": 0
     },
     "2026-12-16": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -30636,7 +30790,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1158,
+  "revision": 1168,
   "rights_ledger": {},
   "runs": [
     {
@@ -33185,6 +33339,31 @@
         "new_leads": 29
       },
       "run_id": "49877837080-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-17T00:55:41.470759+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 5
+      },
+      "run_id": "49945903375-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Editorial lineup, original script and approved narration/render required; no filler generated"
+      ],
+      "checked_at": "2026-12-17T00:55:42.404172+00:00",
+      "command": "recap",
+      "details": {},
+      "run_id": "49945903375-1",
       "status": "BLOCKED"
     }
   ],
