@@ -2280,6 +2280,14 @@
       "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc",
       "video_id": "KkJ7-I_JqGc"
     },
+    "video:KopRwfR2RJg": {
+      "created_at": "2026-12-18T05:16:43.920932+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+      "video_id": "KopRwfR2RJg"
+    },
     "video:KrlfehIapEA": {
       "created_at": "2026-11-21T17:29:31.495071+00:00",
       "kind": "new_video",
@@ -2655,6 +2663,14 @@
       "title": "Jaden Industries - Official Release XBOX Trailer",
       "url": "https://www.youtube.com/watch?v=OPASlFGPdW0",
       "video_id": "OPASlFGPdW0"
+    },
+    "video:OQqZc8jLkHg": {
+      "created_at": "2026-12-18T05:16:43.920925+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Build it before you build it. \u2708\ufe0f",
+      "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg",
+      "video_id": "OQqZc8jLkHg"
     },
     "video:OSHSopaYjTw": {
       "created_at": "2026-11-21T17:29:31.495060+00:00",
@@ -3912,6 +3928,14 @@
       "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ",
       "video_id": "aAbtjH0-oQQ"
     },
+    "video:aCTQE97erXo": {
+      "created_at": "2026-12-18T05:16:43.392459+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "video_id": "aCTQE97erXo"
+    },
     "video:aFaxW1-bnnA": {
       "created_at": "2026-12-05T07:41:13.428562+00:00",
       "kind": "new_video",
@@ -5135,6 +5159,14 @@
       "title": "Stage Tour - Launch Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=kyawsvqy1rw",
       "video_id": "kyawsvqy1rw"
+    },
+    "video:l3FJZzTTXl0": {
+      "created_at": "2026-12-18T05:16:43.392450+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "video_id": "l3FJZzTTXl0"
     },
     "video:lG6vXgiv1ok": {
       "created_at": "2026-12-15T16:47:18.383652+00:00",
@@ -7007,6 +7039,7 @@
     "https://poweredby.oxieg3n.com/blog/alphasignal-ai-news-feed-account-links/": "4955d24e06760a82d35a0b28f2d88c4fc426b25a5bb8f39c5e85843b0aa4542d",
     "https://poweredby.oxieg3n.com/blog/amazon-ergo-open-weights-bedrock-coding/": "03afc58d5fd621494ae7329815873b2d3d8ec7f7379408f18fdaa1890533f2c4",
     "https://poweredby.oxieg3n.com/blog/android-developer-verification-github-apk/": "de4f10ae2108d14d5c585510fb929415bc57b258222ccd1c6f5e0b5e211eda11",
+    "https://poweredby.oxieg3n.com/blog/android-webview-graphics-fallback/": "9376ce0885896eb5b1d4b5baaf70bcb480581fd6092f6ebf1a1c9a960c687a9a",
     "https://poweredby.oxieg3n.com/blog/anthropic-rust-api-migration-parity-checks/": "21c820782831a0fe5787870d7be432b107126028b6f135bdfe8374f6dd73bd96",
     "https://poweredby.oxieg3n.com/blog/apple-health-ai-study-consent-evidence/": "3cfd8bf5b88f8545874095f331e3bad3ea143479adea837ba30c33daacaf0dc5",
     "https://poweredby.oxieg3n.com/blog/arknights-endfield-november-25-progression-patch/": "5d5939dee7a19a2de273a191b0ebdc161c0886ef2ae987288ea32652719d4d24",
@@ -7017,6 +7050,7 @@
     "https://poweredby.oxieg3n.com/blog/automattic-agent-ux-copy-claims/": "0641264f1422fe2f2597ef1e9e909ee5862f1dbc4eecbefb1a16fa4351ddf851",
     "https://poweredby.oxieg3n.com/blog/aws-emulator-local-testing/": "d39c278549b5c9945a9fed511bf180da2e8b22dde3bc618b8b5df3faf83eba55",
     "https://poweredby.oxieg3n.com/blog/aws-quick-docs-preview-traceable-edits/": "0483c50e9572b2962a2477bca065b4b828fa71fb858d6e8161bfeb24322a167e",
+    "https://poweredby.oxieg3n.com/blog/azure-storage-outage-recovery-checklist/": "5b4f56f3b27342eca9ae7135436ef9ec774c3a1506e1d93d55845e1178eac637",
     "https://poweredby.oxieg3n.com/blog/benchproofer-tests-proof-boundaries/": "615763297d6c9a1bc6e7da175bf7bfe11a38e8fb2af49f32efb7c7128a6a7628",
     "https://poweredby.oxieg3n.com/blog/bloomreach-athenahq-account-roadmap/": "1787469b1a6bc6e0d164e89ebf046c25db1ad5669c917f337fc841df99f8a832",
     "https://poweredby.oxieg3n.com/blog/bonsai-2-5-local-coding-agent-memory/": "ce4f14c5829cafa2105c02ff33d1891bdbbd35e61a19946fde0440502e41eb13",
@@ -7027,6 +7061,7 @@
     "https://poweredby.oxieg3n.com/blog/canva-video-editable-end-card/": "2484b2f41bce4e73221ea5d09481dbc4f0af77a536d1f81f3f574d73a3efd8b7",
     "https://poweredby.oxieg3n.com/blog/choose-your-website-visual-direction/": "8ae8b21d77fdfe8392938c4808dfcf14e9e27596f5575e317af79981e3b84ac5",
     "https://poweredby.oxieg3n.com/blog/claude-code-gateway-entrypoint/": "ce21c179bc07d633b31da62af83c7533f4a40d7e3775024a728e60b96bbe03d1",
+    "https://poweredby.oxieg3n.com/blog/claude-design-standalone-migration/": "1e3fe324149ffb17f15a26004c9f19e178205f296e3c2f9be54416a317df0e4f",
     "https://poweredby.oxieg3n.com/blog/claude-duet-calendar-only-pilot/": "2ffa6a61e7edc75d26a463187b2b0db89188cbec9c2a01e5639118d60f09ce56",
     "https://poweredby.oxieg3n.com/blog/claude-explore-artifact-copy-files-saved-data/": "3fe3dcda2293f28a9a2a98b5680b586612999452c170461f063856032b0e27dd",
     "https://poweredby.oxieg3n.com/blog/claude-personal-finance-beta/": "98ce38a23c903c89fff3001112083a87c8895455482eda407b3a12fef232b83a",
@@ -7035,6 +7070,7 @@
     "https://poweredby.oxieg3n.com/blog/clipstral-search-photos-video-with-text/": "8ff1da32041d707eb0162797043949a13c2c2262173ac1ba4b3f14f8bcf9921e",
     "https://poweredby.oxieg3n.com/blog/cloudflare-agent-markdown-review/": "efdee40550d26ee03acd53de0149b52f35546dee47f7ae471fcda8d9643653b6",
     "https://poweredby.oxieg3n.com/blog/cloudflare-agents-sdk-0351-state-migration/": "57b5be7e00e496e5e71d72c5e6761c34c017b20a203e52019b7f8fbaa69f51d8",
+    "https://poweredby.oxieg3n.com/blog/cloudflare-artifacts-review-diff/": "e8b94aed8f34fdc7d2881074ec5ab14f99d676958bfa39b7945a97c5847d43a2",
     "https://poweredby.oxieg3n.com/blog/cloudflare-artifacts-workers-free-git/": "1fbc5133bef5fa57b8a49f627d4e0b2714e3580ad38d042822bf17dd122c8d09",
     "https://poweredby.oxieg3n.com/blog/cloudflare-foundation-dns-boolean-removal/": "7fe2fba55ea4ae182525891e035b71748e8d17dc4263ebe0aa65dd90d1bd88f1",
     "https://poweredby.oxieg3n.com/blog/cloudflare-nov17-compatibility-date-checks/": "d879bbc2cd9b58a2d29b73dc3dbe05366e1fb6a624265eeab94beec3ab7ec53d",
@@ -7049,6 +7085,7 @@
     "https://poweredby.oxieg3n.com/blog/cohere-compass-video-evidence-preview/": "8c75c48ba494498cbde67beaab6482cf9716bc57e2784f86a612cc85d7384d91",
     "https://poweredby.oxieg3n.com/blog/cohere-transcribe-2-caption-timing/": "0fca749c3b27feb508eb662d1cb3d761b2df012601fdab3162f2fd6e69a4a8c8",
     "https://poweredby.oxieg3n.com/blog/comfyui-frontend-unreadable-workflow-warning/": "db970d569af13b0438c57780ef9413547f267115b979be13f335abc2182b408d",
+    "https://poweredby.oxieg3n.com/blog/copilot-automation-share-link-snapshot/": "eee180af7ffd0d1166f7d04edbdd6673ef19314948b423a0b69d558d5d6aad4e",
     "https://poweredby.oxieg3n.com/blog/copilot-cloud-sandbox-shared-compute-billing/": "22998a44fa4e473b35dbdf6a6ba2a643dfa099f0f98a1ab0cdb39e2c14cb36ba",
     "https://poweredby.oxieg3n.com/blog/copilot-december-model-retirement-plan/": "ae212ea5b68a5e61f724ac05819aa7ba4915559d0ea616b7133c6cf2da24cf04",
     "https://poweredby.oxieg3n.com/blog/copilot-evals-run-cost-review/": "8c27309f01a78e0361623f40cbff62293d7ee8a5495a8f40ba73a4edd92dfe29",
@@ -7071,6 +7108,7 @@
     "https://poweredby.oxieg3n.com/blog/ffxiv-return-campaign-login-clock/": "654f432db52867b4c1b78695f950f1bd2384ea8ec40058583c93d45fbe0ec239",
     "https://poweredby.oxieg3n.com/blog/figma-3d-transforms-design-handoff/": "9f675953d24312789b189335ca272bcf8cc3c247b6db950143990e19450e6014",
     "https://poweredby.oxieg3n.com/blog/figma-object-selection-product-photos/": "a1bf81c79d029a3466be1e14e962ee76b44600561525ab9d355ac46e81a8352b",
+    "https://poweredby.oxieg3n.com/blog/figma-slack-agent-review-thread/": "610d0a4a9e6950879b6bad93ddc704ae81bdc91378b3eafe4e7e33f7e9ade290",
     "https://poweredby.oxieg3n.com/blog/figma-wired-prototypes-design-handoff/": "5bc6473a4c43c483938d9c35ebb7e7f7ca14ec80548955fde4b6ec8c392a07b3",
     "https://poweredby.oxieg3n.com/blog/framer-image-shader-generation/": "a47c9998f6b71c45c185fc19d8df14bdb7cb3c7f0d07c6ace1c42f55845069c9",
     "https://poweredby.oxieg3n.com/blog/framer-template-quote-form-check/": "f0a2e6e6cf60f96707435a1400a3e8be3b80b403cd92a344b0996f4a2e9b2a61",
@@ -7168,12 +7206,14 @@
     "https://poweredby.oxieg3n.com/blog/replit-agent-commerce-ad-spending-approval/": "6e8e02fff6ef56152d8f6baa02107e28c1880cdd7b4d0e33d7f03561a18cfd12",
     "https://poweredby.oxieg3n.com/blog/riemann-lean-independent-proof-checks/": "384dd3a87891f49af9cafac7eed2540d054769de57f9da9469da960138c8bc2e",
     "https://poweredby.oxieg3n.com/blog/ruby-httpx-oj-json-disclosure/": "0bd9bbebeb9147223af015da4d0046cf88c7a6c82381e2ad2b5cfdce875fd668",
+    "https://poweredby.oxieg3n.com/blog/safari-mobile-keyboard-interactive-widget/": "ee5a9a735ee29e1e06fab74aec8398926f2c86da70698b7b50700ea49985fce1",
     "https://poweredby.oxieg3n.com/blog/search-console-ai-clicks-impressions-baseline/": "1d50caf6b94e280260f70a1858f8461fce87868163752fae394dc4e44964e642",
     "https://poweredby.oxieg3n.com/blog/secure-enterprise-ai-chat-case-study-analysis/": "c989b33502f0c0ab21540bf9fb0ba10a42478e097606a68ead0c15952fd93b6b",
     "https://poweredby.oxieg3n.com/blog/sema4-vscode-3-package-compatibility/": "f141853e64a89941ad19efd68ab1cf3e1385d597d0ad5b171dc6e7023b2c34f4",
     "https://poweredby.oxieg3n.com/blog/shared-kiro-crew-team-access/": "e4266f559055d8de8072967ffc0e8232c9692e39a5dc5880a8eea8db90491ed4",
     "https://poweredby.oxieg3n.com/blog/shopify-admin-api-ip-allowlist-deadline/": "9cd55b25aef652ecac1fa00aad57f3a91ce31ad377d40f4d7bdd57282959ff3f",
     "https://poweredby.oxieg3n.com/blog/shopify-chatgpt-agentic-checkout-toggle/": "0d52700426d9e5bf8ad433db5f0a1d03c0a0f79ebe940e2bdb605411e261a9c2",
+    "https://poweredby.oxieg3n.com/blog/shopify-flow-article-updated-publish-alert/": "6e26b52f08d6a71d9041c8fe615e506d43f8171f3696a3e01b659c2eefd457ef",
     "https://poweredby.oxieg3n.com/blog/slay-the-spire-2-beta-fool-blitz-dread/": "6f10d9b3fb5658a0e581ed77de9733aef358637999b145c6af857e622fd273dd",
     "https://poweredby.oxieg3n.com/blog/sneg-classic-strategy-pc-rereleases/": "5fae562d4a4af7e134c1fa294ee856c234765a6b0766eb07285cd91947256d9e",
     "https://poweredby.oxieg3n.com/blog/sons-sparta-ps4-hermes-erebus/": "c158b7a1cfd708568f73eee6d21d7bdedc2199d644f3aa402dd5d8cf72f73c93",
@@ -7310,8 +7350,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-17T00:55:42.371142+00:00",
-      "last_monitored_at": "2026-12-17T00:55:42.371006+00:00",
+      "last_attempt_at": "2026-12-18T05:16:43.920985+00:00",
+      "last_monitored_at": "2026-12-18T05:16:43.920939+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -7367,8 +7407,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-17T00:55:41.952034+00:00",
-      "last_monitored_at": "2026-12-17T00:55:41.951930+00:00",
+      "last_attempt_at": "2026-12-18T05:16:43.392561+00:00",
+      "last_monitored_at": "2026-12-18T05:16:43.392477+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -9027,6 +9067,19 @@
         "status": "needs_editorial_review",
         "title": "Cloudflare Artifacts is on Workers Free. What fits in 32 MB?"
       },
+      "11aca78a189d6b51d9469be4bc49cfcba2ddd2cd08cbe8f1ffa582e1e85071e6": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/claude-design-standalone-migration/",
+        "discovered_at": "2026-12-18T05:16:44.985026+00:00",
+        "id": "11aca78a189d6b51d9469be4bc49cfcba2ddd2cd08cbe8f1ffa582e1e85071e6",
+        "live_verified_at": "2026-12-18T05:16:44.985018+00:00",
+        "original_published_at": "Tue, 15 Dec 2026 14:10:31 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "1e3fe324149ffb17f15a26004c9f19e178205f296e3c2f9be54416a317df0e4f",
+        "status": "needs_editorial_review",
+        "title": "Claude Design Moved. Check What Made the Trip."
+      },
       "11e11b33b680e948b33c9a4a4d6da9ff068f44b93233ce12147e96538e603a8f": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/nuxt-pwa-205-ssr-safe-prompts/",
@@ -9117,6 +9170,19 @@
         "source_version": "6c938c362aa38d2b8f284f8f037e2e2f876f02e0c8b6e68a2ceaa88d895a08f3",
         "status": "needs_editorial_review",
         "title": "PageIndex 0.7.1 splits search and extraction into separate clients"
+      },
+      "187fab010469ddf568763ceeeee8e8c19d3f930607019c89c20f7b2ebb70709a": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/figma-slack-agent-review-thread/",
+        "discovered_at": "2026-12-18T05:16:44.238577+00:00",
+        "id": "187fab010469ddf568763ceeeee8e8c19d3f930607019c89c20f7b2ebb70709a",
+        "live_verified_at": "2026-12-18T05:16:44.238569+00:00",
+        "original_published_at": "Fri, 18 Dec 2026 02:22:02 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "610d0a4a9e6950879b6bad93ddc704ae81bdc91378b3eafe4e7e33f7e9ade290",
+        "status": "needs_editorial_review",
+        "title": "Before You Let Figma Edit From Slack, Test One Review Thread"
       },
       "1a9329702d401499ffb623f81a3462668102d1f843922ccfbbc0bf28aa3b1436": {
         "attempts": 0,
@@ -9481,6 +9547,19 @@
         "source_version": "1480e1522087fe7c85a269451d4fbe73f0b4cd0c3669888dfb38aae8e3cec76b",
         "status": "needs_editorial_review",
         "title": "The Game Awards 2026 nominees: the GOTY six and where to vote"
+      },
+      "2fba03cb8913d2719248fdfde2a8bb4458ecc5df10b91ceee8befb5deb801e93": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/copilot-automation-share-link-snapshot/",
+        "discovered_at": "2026-12-18T05:16:44.770111+00:00",
+        "id": "2fba03cb8913d2719248fdfde2a8bb4458ecc5df10b91ceee8befb5deb801e93",
+        "live_verified_at": "2026-12-18T05:16:44.770103+00:00",
+        "original_published_at": "Wed, 16 Dec 2026 02:25:06 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "eee180af7ffd0d1166f7d04edbdd6673ef19314948b423a0b69d558d5d6aad4e",
+        "status": "needs_editorial_review",
+        "title": "A Copilot Automation Share Link Is a Snapshot"
       },
       "305d0f358a9480ad9ec4e62ab30f8aa2a69c02e9724cddd1f6f35bd36d712a15": {
         "attempts": 0,
@@ -10210,6 +10289,19 @@
         "status": "needs_editorial_review",
         "title": "Part 4: How Gabe Newell Turned Steam Into More Than a Store"
       },
+      "7d3f9484e1028b37c2c422c7a00d46d537dac852a6138f64e6dc746c1ccc1e59": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/azure-storage-outage-recovery-checklist/",
+        "discovered_at": "2026-12-18T05:16:45.102991+00:00",
+        "id": "7d3f9484e1028b37c2c422c7a00d46d537dac852a6138f64e6dc746c1ccc1e59",
+        "live_verified_at": "2026-12-18T05:16:45.102983+00:00",
+        "original_published_at": "Mon, 14 Dec 2026 16:00:41 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "5b4f56f3b27342eca9ae7135436ef9ec774c3a1506e1d93d55845e1178eac637",
+        "status": "needs_editorial_review",
+        "title": "Azure Storage Is Back. Is Your App?"
+      },
       "815a4e7c1c60127eda3a55778ae642f474c4cfe7a1fd488af7978d2b0ba6c502": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/astro-cloudflare-beta-six-rebuild-output/",
@@ -10703,6 +10795,19 @@
         "source_version": "67dd974deb5dd6176c62e1410c75138f592c9685044504236a5363288fe69dc8",
         "status": "needs_editorial_review",
         "title": "PS5 QSSR rollout: Spider-Man 2 is live, other games follow"
+      },
+      "b1d76d81fcf24c6f2d2e4fd825946b0586a0e8e0b77955fca8e937881d724fd3": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/cloudflare-artifacts-review-diff/",
+        "discovered_at": "2026-12-18T05:16:44.465933+00:00",
+        "id": "b1d76d81fcf24c6f2d2e4fd825946b0586a0e8e0b77955fca8e937881d724fd3",
+        "live_verified_at": "2026-12-18T05:16:44.465925+00:00",
+        "original_published_at": "Thu, 17 Dec 2026 23:06:22 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "e8b94aed8f34fdc7d2881074ec5ab14f99d676958bfa39b7945a97c5847d43a2",
+        "status": "needs_editorial_review",
+        "title": "Show the Diff, Not the Whole Repo"
       },
       "b3ab0dbe1d1ee1ab5d446d12fc294ec0f70a4cd8aa0857aff721fc00d2668eba": {
         "attempts": 0,
@@ -11237,6 +11342,19 @@
         "status": "needs_editorial_review",
         "title": "Make updates lead fields, Shopify starting points and HubSpot retry guidance"
       },
+      "e225ecffdfc9c21fc65674ed1385aa99ee12bbd77846c559b1fb0e63448fd159": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/safari-mobile-keyboard-interactive-widget/",
+        "discovered_at": "2026-12-18T05:16:44.899723+00:00",
+        "id": "e225ecffdfc9c21fc65674ed1385aa99ee12bbd77846c559b1fb0e63448fd159",
+        "live_verified_at": "2026-12-18T05:16:44.899715+00:00",
+        "original_published_at": "Tue, 15 Dec 2026 17:17:14 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "ee5a9a735ee29e1e06fab74aec8398926f2c86da70698b7b50700ea49985fce1",
+        "status": "needs_editorial_review",
+        "title": "Safari 27.3 Can Lift Your Send Button Above the Keyboard"
+      },
       "e25f199da563e8f53026158ecd3cd2c22284220a1b7bee3ff664398c192af97f": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/clay-workflows-crm-pilot/",
@@ -11393,6 +11511,19 @@
         "status": "needs_editorial_review",
         "title": "FFXIV's return campaign: check before starting the login clock"
       },
+      "f43f45527748987974f21fb8bfd704d8b0996ffe51c3f1757d512ffed733a7d7": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/shopify-flow-article-updated-publish-alert/",
+        "discovered_at": "2026-12-18T05:16:44.369302+00:00",
+        "id": "f43f45527748987974f21fb8bfd704d8b0996ffe51c3f1757d512ffed733a7d7",
+        "live_verified_at": "2026-12-18T05:16:44.369294+00:00",
+        "original_published_at": "Thu, 17 Dec 2026 16:11:24 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "6e26b52f08d6a71d9041c8fe615e506d43f8171f3696a3e01b659c2eefd457ef",
+        "status": "needs_editorial_review",
+        "title": "Make Shopify Flow Alert You When a Blog Post Goes Live"
+      },
       "f4b35b3eee47f70e4b725c468126ec1344761a7403f9f4d77c9b85792891772c": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/framer-template-quote-form-check/",
@@ -11431,6 +11562,19 @@
         "source_version": "9f45ab8000a4feae6699826c4678ad8d223ed1c013d199d83d2b2f5b8c0b37fa",
         "status": "needs_editorial_review",
         "title": "Hex.pm was breached. What should Elixir teams reset?"
+      },
+      "fa64dfac4b57ac8705824e299d94a346e763144f52cfa5ecb2a4e791023cf1db": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/android-webview-graphics-fallback/",
+        "discovered_at": "2026-12-18T05:16:44.655205+00:00",
+        "id": "fa64dfac4b57ac8705824e299d94a346e763144f52cfa5ecb2a4e791023cf1db",
+        "live_verified_at": "2026-12-18T05:16:44.655197+00:00",
+        "original_published_at": "Thu, 17 Dec 2026 02:06:36 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "9376ce0885896eb5b1d4b5baaf70bcb480581fd6092f6ebf1a1c9a960c687a9a",
+        "status": "needs_editorial_review",
+        "title": "Your Android WebView can turn off WebGPU. Test what happens next"
       },
       "fadb09cbb6aa4835d6e24a9d0bf6ee8195e129fef6389b40784447a314512c36": {
         "attempts": 0,
@@ -19451,6 +19595,26 @@
         "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc",
         "video_id": "KkJ7-I_JqGc"
       },
+      "KopRwfR2RJg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-18T05:16:43.920929+00:00",
+        "id": "KopRwfR2RJg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T11:00:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Building More Efficient AI Factories from Design to Production",
+        "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+        "video_id": "KopRwfR2RJg"
+      },
       "KrlfehIapEA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20408,6 +20572,26 @@
         "title": "Jaden Industries - Official Release XBOX Trailer",
         "url": "https://www.youtube.com/watch?v=OPASlFGPdW0",
         "video_id": "OPASlFGPdW0"
+      },
+      "OQqZc8jLkHg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-18T05:16:43.920913+00:00",
+        "id": "OQqZc8jLkHg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T14:00:04Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Build it before you build it. \u2708\ufe0f",
+        "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg",
+        "video_id": "OQqZc8jLkHg"
       },
       "OSHSopaYjTw": {
         "api_verification": "verified",
@@ -23627,6 +23811,27 @@
         "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ",
         "video_id": "aAbtjH0-oQQ"
       },
+      "aCTQE97erXo": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-18T05:16:43.392456+00:00",
+        "id": "aCTQE97erXo",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T12:10:42Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+        "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+        "video_id": "aCTQE97erXo"
+      },
       "aFaxW1-bnnA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -26750,6 +26955,27 @@
         "title": "Stage Tour - Launch Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=kyawsvqy1rw",
         "video_id": "kyawsvqy1rw"
+      },
+      "l3FJZzTTXl0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "channel_name": "Google DeepMind",
+        "discovered_at": "2026-12-18T05:16:43.392437+00:00",
+        "id": "l3FJZzTTXl0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T18:00:28Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "A look back at AI in 2026 with Hannah Fry",
+        "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+        "video_id": "l3FJZzTTXl0"
       },
       "lG6vXgiv1ok": {
         "api_verification": "verified",
@@ -31559,7 +31785,7 @@
       "upload": 0
     },
     "2026-12-17": {
-      "general": 20,
+      "general": 26,
       "search": 0,
       "upload": 0
     }
@@ -32015,7 +32241,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1206,
+  "revision": 1216,
   "rights_ledger": {},
   "runs": [
     {
@@ -34650,6 +34876,31 @@
       },
       "run_id": "50184729280-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-18T05:16:42.865997+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 4
+      },
+      "run_id": "50230982078-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-18T05:16:43.952534+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 8
+      },
+      "run_id": "50230982078-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
