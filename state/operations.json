@@ -1120,6 +1120,14 @@
       "url": "https://www.youtube.com/watch?v=98md893dVig",
       "video_id": "98md893dVig"
     },
+    "video:9R32SLUqUyM": {
+      "created_at": "2026-12-18T21:56:25.999741+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Injustice 3 \u2013 Pre-order Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
+      "video_id": "9R32SLUqUyM"
+    },
     "video:9YLbugt3RxE": {
       "created_at": "2026-11-12T21:57:16.149708+00:00",
       "kind": "new_video",
@@ -3000,6 +3008,14 @@
       "url": "https://www.youtube.com/watch?v=QfFibnvTt2c",
       "video_id": "QfFibnvTt2c"
     },
+    "video:Qk0JZ5ca6oU": {
+      "created_at": "2026-12-18T21:56:26.426695+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How to make better 3D apps with Gemini and Nano Banana",
+      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+      "video_id": "Qk0JZ5ca6oU"
+    },
     "video:Qk4R02ZS1BQ": {
       "created_at": "2026-11-12T21:57:23.629846+00:00",
       "kind": "new_video",
@@ -3095,6 +3111,14 @@
       "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=RgVdTCcz6ME",
       "video_id": "RgVdTCcz6ME"
+    },
+    "video:Rna-aIqOpd4": {
+      "created_at": "2026-12-18T21:56:25.999756+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tiny Bookshop: Arts & Crafts Expansion \u2013 Launch Trailer \u2013 Nintendo Switch",
+      "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
+      "video_id": "Rna-aIqOpd4"
     },
     "video:RoIL8hDHF9A": {
       "created_at": "2026-11-14T00:19:46.879040+00:00",
@@ -3423,6 +3447,14 @@
       "title": "Guns of Eschaton Most Wanted Trailer",
       "url": "https://www.youtube.com/watch?v=UtJt2Xo1rss",
       "video_id": "UtJt2Xo1rss"
+    },
+    "video:Uw2Dcw76JQY": {
+      "created_at": "2026-12-18T21:56:25.999751+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Adventure as the hero, Link, and his trusty fairy, Navi.",
+      "url": "https://www.youtube.com/watch?v=Uw2Dcw76JQY",
+      "video_id": "Uw2Dcw76JQY"
     },
     "video:UwRcePRxAZg": {
       "created_at": "2026-11-12T23:07:37.009552+00:00",
@@ -6600,6 +6632,14 @@
       "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
       "video_id": "v7i4x1S1PqQ"
     },
+    "video:vCSXGgZgC1g": {
+      "created_at": "2026-12-18T21:56:25.999762+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+      "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
+      "video_id": "vCSXGgZgC1g"
+    },
     "video:vLAegkGGWrM": {
       "created_at": "2026-11-12T21:57:28.675268+00:00",
       "kind": "new_video",
@@ -7538,8 +7578,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-17T19:43:54.074326+00:00",
-      "last_monitored_at": "2026-12-17T19:43:54.074228+00:00",
+      "last_attempt_at": "2026-12-18T21:56:25.999940+00:00",
+      "last_monitored_at": "2026-12-18T21:56:25.999809+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -7709,8 +7749,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-17T19:43:54.651190+00:00",
-      "last_monitored_at": "2026-12-17T19:43:54.651079+00:00",
+      "last_attempt_at": "2026-12-18T21:56:26.426846+00:00",
+      "last_monitored_at": "2026-12-18T21:56:26.426715+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -16901,6 +16941,26 @@
         "url": "https://www.youtube.com/watch?v=98md893dVig",
         "video_id": "98md893dVig"
       },
+      "9R32SLUqUyM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-18T21:56:25.999721+00:00",
+        "id": "9R32SLUqUyM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T17:00:26Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Injustice 3 \u2013 Pre-order Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
+        "video_id": "9R32SLUqUyM"
+      },
       "9YLbugt3RxE": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21703,6 +21763,26 @@
         "url": "https://www.youtube.com/watch?v=QfFibnvTt2c",
         "video_id": "QfFibnvTt2c"
       },
+      "Qk0JZ5ca6oU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-18T21:56:26.426657+00:00",
+        "id": "Qk0JZ5ca6oU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T20:00:13Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How to make better 3D apps with Gemini and Nano Banana",
+        "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+        "video_id": "Qk0JZ5ca6oU"
+      },
       "Qk4R02ZS1BQ": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21951,6 +22031,26 @@
         "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=RgVdTCcz6ME",
         "video_id": "RgVdTCcz6ME"
+      },
+      "Rna-aIqOpd4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-18T21:56:25.999754+00:00",
+        "id": "Rna-aIqOpd4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T20:00:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tiny Bookshop: Arts & Crafts Expansion \u2013 Launch Trailer \u2013 Nintendo Switch",
+        "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
+        "video_id": "Rna-aIqOpd4"
       },
       "RoIL8hDHF9A": {
         "api_verification": "verified",
@@ -22782,6 +22882,26 @@
         "title": "Guns of Eschaton Most Wanted Trailer",
         "url": "https://www.youtube.com/watch?v=UtJt2Xo1rss",
         "video_id": "UtJt2Xo1rss"
+      },
+      "Uw2Dcw76JQY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-18T21:56:25.999747+00:00",
+        "id": "Uw2Dcw76JQY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T23:00:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Adventure as the hero, Link, and his trusty fairy, Navi.",
+        "url": "https://www.youtube.com/watch?v=Uw2Dcw76JQY",
+        "video_id": "Uw2Dcw76JQY"
       },
       "UwRcePRxAZg": {
         "api_verification": "verified",
@@ -30901,6 +31021,26 @@
         "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
         "video_id": "v7i4x1S1PqQ"
       },
+      "vCSXGgZgC1g": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-18T21:56:25.999759+00:00",
+        "id": "vCSXGgZgC1g",
+        "live_state": "upcoming",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-16T18:09:25Z",
+        "rights_path": "original_required",
+        "status": "wait_for_completed_video",
+        "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+        "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
+        "video_id": "vCSXGgZgC1g"
+      },
       "vLAegkGGWrM": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32601,7 +32741,7 @@
       "upload": 0
     },
     "2026-12-18": {
-      "general": 17,
+      "general": 23,
       "search": 3,
       "upload": 0
     }
@@ -33057,7 +33197,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1244,
+  "revision": 1254,
   "rights_ledger": {},
   "runs": [
     {
@@ -35766,6 +35906,31 @@
         "new_versions": 0
       },
       "run_id": "50352242345-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-18T21:56:25.563557+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 5
+      },
+      "run_id": "50396611053-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-18T21:56:26.464202+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "50396611053-1",
       "status": "PASS"
     }
   ],
