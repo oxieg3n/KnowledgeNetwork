@@ -1,10 +1,10 @@
 {
-  "command": "blog-sync",
-  "run_id": "50230982078-1",
-  "checked_at": "2026-12-18T05:16:43.952534+00:00",
+  "command": "archive",
+  "run_id": "50285186784-1",
+  "checked_at": "2026-12-18T11:24:19.600728+00:00",
   "status": "PASS",
   "details": {
-    "new_versions": 8
+    "candidates": 30
   },
   "blockers": []
 }

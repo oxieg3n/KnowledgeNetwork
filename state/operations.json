@@ -664,6 +664,14 @@
       "url": "https://www.youtube.com/watch?v=5_peDo1mukg",
       "video_id": "5_peDo1mukg"
     },
+    "video:5b556TXTY6A": {
+      "created_at": "2026-12-18T11:24:19.018873+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What's new in the Webflow MCP: audits, component slots, backups and more",
+      "url": "https://www.youtube.com/watch?v=5b556TXTY6A",
+      "video_id": "5b556TXTY6A"
+    },
     "video:5c21oaFNRW8": {
       "created_at": "2026-11-12T23:07:37.009618+00:00",
       "kind": "new_video",
@@ -1343,6 +1351,14 @@
       "title": "MARVEL Cosmic Invasion: The Siege of Castle Doom \u2013 DLC Trailer \u2013 Nintendo Switch 2",
       "url": "https://www.youtube.com/watch?v=B_bw2zq6nEU",
       "video_id": "B_bw2zq6nEU"
+    },
+    "video:BcrWDH5ujDg": {
+      "created_at": "2026-12-18T11:24:19.530026+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer MCP: Build with Grok Build",
+      "url": "https://www.youtube.com/watch?v=BcrWDH5ujDg",
+      "video_id": "BcrWDH5ujDg"
     },
     "video:BkFUzZSbJ2U": {
       "created_at": "2026-12-12T07:42:27.033905+00:00",
@@ -5152,6 +5168,14 @@
       "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
       "video_id": "ku97AgLimJQ"
     },
+    "video:kvDQ2-Sx14c": {
+      "created_at": "2026-12-18T11:24:19.018849+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Make your agent check its own work",
+      "url": "https://www.youtube.com/watch?v=kvDQ2-Sx14c",
+      "video_id": "kvDQ2-Sx14c"
+    },
     "video:kyawsvqy1rw": {
       "created_at": "2026-12-12T07:42:26.885038+00:00",
       "kind": "new_video",
@@ -6994,17 +7018,17 @@
       "ranking": "best_available"
     },
     "UCHuiy8bXnmK5nisYHUd1J5g": {
-      "checked_at": "2026-11-20T11:34:00.556230+00:00",
+      "checked_at": "2026-12-18T11:24:20.784673+00:00",
       "count": 10,
       "ranking": "best_available"
     },
     "UCK8sQmJBp8GCxrOtXWBpyEA": {
-      "checked_at": "2026-11-19T11:35:39.635505+00:00",
+      "checked_at": "2026-12-18T11:24:19.968240+00:00",
       "count": 10,
       "ranking": "best_available"
     },
     "UCP7jMXSY2xbc3KCAE0MHQ-A": {
-      "checked_at": "2026-11-20T11:34:00.231616+00:00",
+      "checked_at": "2026-12-18T11:24:20.363023+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -7294,8 +7318,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-17T07:15:56.110454+00:00",
-      "last_monitored_at": "2026-12-17T07:15:56.110326+00:00",
+      "last_attempt_at": "2026-12-18T11:24:19.018981+00:00",
+      "last_monitored_at": "2026-12-18T11:24:19.018887+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -7435,8 +7459,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-17T07:15:56.712752+00:00",
-      "last_monitored_at": "2026-12-17T07:15:56.712657+00:00",
+      "last_attempt_at": "2026-12-18T11:24:19.530170+00:00",
+      "last_monitored_at": "2026-12-18T11:24:19.530043+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -12200,6 +12224,25 @@
         "video_id": "E5WGzdnR2Gw",
         "view_count": 1573853
       },
+      "EDp4IoAUsXY": {
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Google Gemini"
+        ],
+        "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "collected_at": "2026-12-18T11:24:20.363010+00:00",
+        "discovered_at": "2026-12-18T11:24:20.363013+00:00",
+        "id": "EDp4IoAUsXY",
+        "rank": 8,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Introducing the new Project Genie, powered by Genie 4",
+        "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
+        "video_id": "EDp4IoAUsXY",
+        "view_count": 5692647
+      },
       "EMZuKqr69Y8": {
         "attempts": 0,
         "categories": [
@@ -12691,6 +12734,24 @@
         "url": "https://www.youtube.com/watch?v=Rh_NXwqFvHc",
         "video_id": "Rh_NXwqFvHc",
         "view_count": 9225509
+      },
+      "RqZM1E16sDc": {
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "collected_at": "2026-12-18T11:24:20.784647+00:00",
+        "discovered_at": "2026-12-18T11:24:20.784650+00:00",
+        "id": "RqZM1E16sDc",
+        "rank": 4,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+        "url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+        "video_id": "RqZM1E16sDc",
+        "view_count": 23720942
       },
       "RuLci-lSeCo": {
         "attempts": 0,
@@ -13296,6 +13357,24 @@
         "url": "https://www.youtube.com/watch?v=i3X7Fv0Z3Uc",
         "video_id": "i3X7Fv0Z3Uc",
         "view_count": 13230101
+      },
+      "iBSXzLx78f4": {
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
+        "collected_at": "2026-12-18T11:24:19.968218+00:00",
+        "discovered_at": "2026-12-18T11:24:19.968220+00:00",
+        "id": "iBSXzLx78f4",
+        "rank": 4,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "2026 \u2014 Year in Search",
+        "url": "https://www.youtube.com/watch?v=iBSXzLx78f4",
+        "video_id": "iBSXzLx78f4",
+        "view_count": 289321840
       },
       "iNX8QCeymFM": {
         "attempts": 0,
@@ -15471,6 +15550,26 @@
         "url": "https://www.youtube.com/watch?v=5_peDo1mukg",
         "video_id": "5_peDo1mukg"
       },
+      "5b556TXTY6A": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-18T11:24:19.018868+00:00",
+        "id": "5b556TXTY6A",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T19:02:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What's new in the Webflow MCP: audits, component slots, backups and more",
+        "url": "https://www.youtube.com/watch?v=5b556TXTY6A",
+        "video_id": "5b556TXTY6A"
+      },
       "5c21oaFNRW8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -17203,6 +17302,26 @@
         "title": "MARVEL Cosmic Invasion: The Siege of Castle Doom \u2013 DLC Trailer \u2013 Nintendo Switch 2",
         "url": "https://www.youtube.com/watch?v=B_bw2zq6nEU",
         "video_id": "B_bw2zq6nEU"
+      },
+      "BcrWDH5ujDg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-18T11:24:19.530003+00:00",
+        "id": "BcrWDH5ujDg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T17:00:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer MCP: Build with Grok Build",
+        "url": "https://www.youtube.com/watch?v=BcrWDH5ujDg",
+        "video_id": "BcrWDH5ujDg"
       },
       "BkFUzZSbJ2U": {
         "api_verification": "verified",
@@ -26936,6 +27055,26 @@
         "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
         "video_id": "ku97AgLimJQ"
       },
+      "kvDQ2-Sx14c": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-18T11:24:19.018831+00:00",
+        "id": "kvDQ2-Sx14c",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-17T20:41:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Make your agent check its own work",
+        "url": "https://www.youtube.com/watch?v=kvDQ2-Sx14c",
+        "video_id": "kvDQ2-Sx14c"
+      },
       "kyawsvqy1rw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -31788,6 +31927,11 @@
       "general": 26,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-18": {
+      "general": 9,
+      "search": 3,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -32241,7 +32385,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1216,
+  "revision": 1232,
   "rights_ledger": {},
   "runs": [
     {
@@ -34900,6 +35044,31 @@
         "new_versions": 8
       },
       "run_id": "50230982078-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-18T11:24:18.375166+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "50285186784-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-18T11:24:19.600728+00:00",
+      "command": "archive",
+      "details": {
+        "candidates": 30
+      },
+      "run_id": "50285186784-1",
       "status": "PASS"
     }
   ],
