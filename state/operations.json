@@ -2264,6 +2264,14 @@
       "url": "https://www.youtube.com/watch?v=JU4s9cM0Dag",
       "video_id": "JU4s9cM0Dag"
     },
+    "video:JZxHB3lwU2g": {
+      "created_at": "2026-12-19T12:20:26.610280+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Your Year in Framer Is Here - Published \u201926",
+      "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
+      "video_id": "JZxHB3lwU2g"
+    },
     "video:Jc46W--7qZ8": {
       "created_at": "2026-12-08T04:24:19.171567+00:00",
       "kind": "new_video",
@@ -2879,6 +2887,14 @@
       "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
       "video_id": "PMbtvGhwkXw"
+    },
+    "video:PPvy7vt1kik": {
+      "created_at": "2026-12-19T12:20:26.610291+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer Awards 2026",
+      "url": "https://www.youtube.com/watch?v=PPvy7vt1kik",
+      "video_id": "PPvy7vt1kik"
     },
     "video:PQQDar9go9g": {
       "created_at": "2026-11-26T05:00:05.435371+00:00",
@@ -7663,8 +7679,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-18T11:24:19.018981+00:00",
-      "last_monitored_at": "2026-12-18T11:24:19.018887+00:00",
+      "last_attempt_at": "2026-12-19T12:20:26.044461+00:00",
+      "last_monitored_at": "2026-12-19T12:20:26.044323+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -7804,8 +7820,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-18T11:24:19.530170+00:00",
-      "last_monitored_at": "2026-12-18T11:24:19.530043+00:00",
+      "last_attempt_at": "2026-12-19T12:20:26.610425+00:00",
+      "last_monitored_at": "2026-12-19T12:20:26.610305+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -19991,6 +20007,26 @@
         "url": "https://www.youtube.com/watch?v=JU4s9cM0Dag",
         "video_id": "JU4s9cM0Dag"
       },
+      "JZxHB3lwU2g": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-19T12:20:26.610261+00:00",
+        "id": "JZxHB3lwU2g",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T18:23:24Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Your Year in Framer Is Here - Published \u201926",
+        "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
+        "video_id": "JZxHB3lwU2g"
+      },
       "Jc46W--7qZ8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21563,6 +21599,26 @@
         "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
         "video_id": "PMbtvGhwkXw"
+      },
+      "PPvy7vt1kik": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-19T12:20:26.610287+00:00",
+        "id": "PPvy7vt1kik",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T12:14:20Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer Awards 2026",
+        "url": "https://www.youtube.com/watch?v=PPvy7vt1kik",
+        "video_id": "PPvy7vt1kik"
       },
       "PQQDar9go9g": {
         "api_verification": "verified",
@@ -33170,6 +33226,11 @@
       "general": 35,
       "search": 3,
       "upload": 0
+    },
+    "2026-12-19": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -33623,7 +33684,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1274,
+  "revision": 1283,
   "rights_ledger": {},
   "runs": [
     {
@@ -36423,6 +36484,21 @@
         "new_leads": 1
       },
       "run_id": "50453366150-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-19T12:20:25.380310+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "50486610450-1",
       "status": "BLOCKED"
     }
   ],
