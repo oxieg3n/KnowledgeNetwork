@@ -1752,6 +1752,14 @@
       "url": "https://www.youtube.com/watch?v=ErOVIC-MGVA",
       "video_id": "ErOVIC-MGVA"
     },
+    "video:EwzbLgHGjj8": {
+      "created_at": "2026-12-19T23:52:38.188264+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What would you build inside ChatGPT in one day?",
+      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+      "video_id": "EwzbLgHGjj8"
+    },
     "video:F0Dq9X8X9TY": {
       "created_at": "2026-12-16T18:55:33.646863+00:00",
       "kind": "new_video",
@@ -6352,6 +6360,14 @@
       "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
       "video_id": "rS0mS78XcGY"
     },
+    "video:rULRmRt6UT0": {
+      "created_at": "2026-12-19T23:52:38.188254+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "GPT-6.3 Astra for Developers",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "video_id": "rULRmRt6UT0"
+    },
     "video:r_KPAvLqEZU": {
       "created_at": "2026-12-12T07:42:26.885053+00:00",
       "kind": "new_video",
@@ -7813,8 +7829,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-19T01:15:50.244532+00:00",
-      "last_monitored_at": "2026-12-19T01:15:50.244401+00:00",
+      "last_attempt_at": "2026-12-19T23:52:38.646175+00:00",
+      "last_monitored_at": "2026-12-19T23:52:38.646088+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -7900,8 +7916,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-19T01:15:49.756990+00:00",
-      "last_monitored_at": "2026-12-19T01:15:49.756864+00:00",
+      "last_attempt_at": "2026-12-19T23:52:38.188498+00:00",
+      "last_monitored_at": "2026-12-19T23:52:38.188407+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -18776,6 +18792,28 @@
         "title": "6 Underrated Ways to Use ChatGPT",
         "url": "https://www.youtube.com/watch?v=ErOVIC-MGVA",
         "video_id": "ErOVIC-MGVA"
+      },
+      "EwzbLgHGjj8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-19T23:52:38.188260+00:00",
+        "id": "EwzbLgHGjj8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-19T15:00:35Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What would you build inside ChatGPT in one day?",
+        "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+        "video_id": "EwzbLgHGjj8"
       },
       "F0Dq9X8X9TY": {
         "api_verification": "verified",
@@ -30535,6 +30573,28 @@
         "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
         "video_id": "rS0mS78XcGY"
       },
+      "rULRmRt6UT0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-19T23:52:38.188232+00:00",
+        "id": "rULRmRt6UT0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-19T17:04:35Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "GPT-6.3 Astra for Developers",
+        "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+        "video_id": "rULRmRt6UT0"
+      },
       "r_KPAvLqEZU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33424,7 +33484,7 @@
       "upload": 0
     },
     "2026-12-19": {
-      "general": 20,
+      "general": 26,
       "search": 0,
       "upload": 0
     }
@@ -33880,7 +33940,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1305,
+  "revision": 1314,
   "rights_ledger": {},
   "runs": [
     {
@@ -36746,6 +36806,21 @@
       },
       "run_id": "50540499979-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-19T23:52:37.658491+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "50556069204-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
