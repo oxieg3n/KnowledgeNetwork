@@ -40,6 +40,14 @@
       "url": "https://www.youtube.com/watch?v=-TdPrW_yVek",
       "video_id": "-TdPrW_yVek"
     },
+    "video:-VO6OIuBHzA": {
+      "created_at": "2026-12-19T17:37:10.558459+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "XBOX's Favorite Moments of 2026 | This Week on XBOX",
+      "url": "https://www.youtube.com/watch?v=-VO6OIuBHzA",
+      "video_id": "-VO6OIuBHzA"
+    },
     "video:-bVgfKB3t-g": {
       "created_at": "2026-12-11T00:07:18.390417+00:00",
       "kind": "new_video",
@@ -415,6 +423,14 @@
       "title": "Every choice has a consequence in Until Dawn 2 \ud83e\udd8b",
       "url": "https://www.youtube.com/watch?v=2eVPrGJPy30",
       "video_id": "2eVPrGJPy30"
+    },
+    "video:2nMrW5KEVQ0": {
+      "created_at": "2026-12-19T17:37:10.558451+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Palworld: Side by Side - Update Release Trailer",
+      "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0",
+      "video_id": "2nMrW5KEVQ0"
     },
     "video:2ohfoM2k4dI": {
       "created_at": "2026-11-26T15:10:35.347554+00:00",
@@ -1567,6 +1583,14 @@
       "title": "MX vs ATV Legends - ClubMX Pack Trailer | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=DSRanlkH38Y",
       "video_id": "DSRanlkH38Y"
+    },
+    "video:DSXsK8rLpRA": {
+      "created_at": "2026-12-19T17:37:09.606383+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Dimensionals - Launch Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=DSXsK8rLpRA",
+      "video_id": "DSXsK8rLpRA"
     },
     "video:DXnXSsRCc08": {
       "created_at": "2026-12-18T17:42:12.573441+00:00",
@@ -3975,6 +3999,14 @@
       "title": "Edge of Memories - Animated Opening | PS5 Games",
       "url": "https://www.youtube.com/watch?v=YsdViJ1v1fc",
       "video_id": "YsdViJ1v1fc"
+    },
+    "video:YuSQ1P_imwE": {
+      "created_at": "2026-12-19T17:37:09.606364+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+      "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE",
+      "video_id": "YuSQ1P_imwE"
     },
     "video:Yx2D2nubGrE": {
       "created_at": "2026-12-18T17:42:11.947911+00:00",
@@ -6392,6 +6424,14 @@
       "url": "https://www.youtube.com/watch?v=sEQOI49VJlA",
       "video_id": "sEQOI49VJlA"
     },
+    "video:sFRg29Oj6p0": {
+      "created_at": "2026-12-19T17:37:10.558440+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Light Up The Town \u2013 Launch Trailer | XBOX Series X|S",
+      "url": "https://www.youtube.com/watch?v=sFRg29Oj6p0",
+      "video_id": "sFRg29Oj6p0"
+    },
     "video:sHWEMk0l2iU": {
       "created_at": "2026-11-29T00:36:02.588572+00:00",
       "kind": "new_video",
@@ -7532,6 +7572,7 @@
     "https://poweredby.oxieg3n.com/blog/highlevel-email-sync-disclosure/": "1436cce00df07296a37ee881f7f5605004f0af724309b76bc6a8e50334094f41",
     "https://poweredby.oxieg3n.com/blog/hugging-face-openrouter-routing-provider-keys/": "2a9fb7dc0fc3ef77bec3ddea73a50913a6cbdfb26b6bfe008e485a943716d7c2",
     "https://poweredby.oxieg3n.com/blog/inkling-2-mini-local-memory/": "67f4babe893eb2b19921814f65203e762d5c5b6aa4fdba79f492a02ba1ef85de",
+    "https://poweredby.oxieg3n.com/blog/jira-cloud-archive-status-rest-api/": "9f8865519ed03bb55a2c25494d8648327be2e0db6edb0369b8498840bd7060a8",
     "https://poweredby.oxieg3n.com/blog/kanal-opening-variable-type-wayfinding/": "1cbd84128fe8e049efdec0cacce5a8d55c4cfbdfd2260d699f4e46cf9ca4e6e9",
     "https://poweredby.oxieg3n.com/blog/katalon-ai-test-runner-evidence-review/": "95d77966e906ac3b90a089b43236371a3cf134a9cfd1ba313963d120997b5d00",
     "https://poweredby.oxieg3n.com/blog/langchain-mistral-reasoning-streams-python-floor/": "fac6550185671875d3d41125c56d96c71616c6d9f91eb80c886785e8c3f75775",
@@ -7612,6 +7653,7 @@
     "https://poweredby.oxieg3n.com/blog/teamviewer-critical-update-check-hosts/": "2d90e8cd932602c16435e8310dab402eb4e21e4f1fe89df923cb33d8f43dfd2d",
     "https://poweredby.oxieg3n.com/blog/the-spotter-dig-or-die-console-launch/": "43c3f328dcafd1e2338a087836d06809bbb6b38cee4359909d650619563f2e82",
     "https://poweredby.oxieg3n.com/blog/todays-gaming-recap-2026-11-14/": "8d387b745abb0312e03c6ae8cc04c5f9be650e6739b0d4da8c822a089cafb9ab",
+    "https://poweredby.oxieg3n.com/blog/typescript-71-css-import-attributes/": "3c0d705dadee29db54a6cac667668581341f2f0c892064fc0aa824fe7804f725",
     "https://poweredby.oxieg3n.com/blog/vercel-agent-compute-budget-controls/": "e95c3ef3062f80d3310399e7e7163caa6a672f9c5b8f3495268823f3cd681001",
     "https://poweredby.oxieg3n.com/blog/vercel-daemon-traces-export-path/": "919fa5605fca0f20f7a4fb8111b5d57547d8899facfa427e23fd5c964a695000",
     "https://poweredby.oxieg3n.com/blog/vercel-five-gb-build-cache/": "e04bbfe7a72f6f14670094968c242a7f9e2018c784affc64627388b1b4639c45",
@@ -7651,8 +7693,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-18T17:42:12.057217+00:00",
-      "last_monitored_at": "2026-12-18T17:42:12.057055+00:00",
+      "last_attempt_at": "2026-12-19T17:37:09.863691+00:00",
+      "last_monitored_at": "2026-12-19T17:37:09.863546+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -7906,8 +7948,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-18T17:42:12.573668+00:00",
-      "last_monitored_at": "2026-12-18T17:42:12.573523+00:00",
+      "last_attempt_at": "2026-12-19T17:37:10.558708+00:00",
+      "last_monitored_at": "2026-12-19T17:37:10.558561+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -10921,6 +10963,19 @@
         "status": "needs_editorial_review",
         "title": "Windows Remote Lock preview: separate delivery from response"
       },
+      "9add0bbc782a7467fab4b5d5cf30465ce513ec6f9db30411726e556a7d147843": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/typescript-71-css-import-attributes/",
+        "discovered_at": "2026-12-19T17:37:10.960486+00:00",
+        "id": "9add0bbc782a7467fab4b5d5cf30465ce513ec6f9db30411726e556a7d147843",
+        "live_verified_at": "2026-12-19T17:37:10.960467+00:00",
+        "original_published_at": "Sat, 19 Dec 2026 14:11:11 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "3c0d705dadee29db54a6cac667668581341f2f0c892064fc0aa824fe7804f725",
+        "status": "needs_editorial_review",
+        "title": "TypeScript 7.1 Can Check What Your CSS Import Returns"
+      },
       "9ae2bd67edb91d321f64971c3c3d2d51bdbfdca9ef6de7ee4fd56eda3e428e72": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/cursor-voice-chat-coding-agents/",
@@ -11063,6 +11118,19 @@
         "source_version": "90aeca037b48ebd069516ff1350dc99a042ab99f68227afc8de28eeb0f93e0fa",
         "status": "needs_editorial_review",
         "title": "WoW Forever changes dungeon XP for mixed-level parties"
+      },
+      "a60d82f196415a47c0ef6977d881a17807650f37d39774aacb22dc4d5f2f132f": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/jira-cloud-archive-status-rest-api/",
+        "discovered_at": "2026-12-19T17:37:11.117169+00:00",
+        "id": "a60d82f196415a47c0ef6977d881a17807650f37d39774aacb22dc4d5f2f132f",
+        "live_verified_at": "2026-12-19T17:37:11.117148+00:00",
+        "original_published_at": "Sat, 19 Dec 2026 17:03:44 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "9f8865519ed03bb55a2c25494d8648327be2e0db6edb0369b8498840bd7060a8",
+        "status": "needs_editorial_review",
+        "title": "Jira Can Tell Your Sync When an Issue Is Archived"
       },
       "a6287806ab93d0270eec36e71efdb58d7989620960a1921a91a16db015e487da": {
         "attempts": 0,
@@ -14341,6 +14409,26 @@
         "url": "https://www.youtube.com/watch?v=-TdPrW_yVek",
         "video_id": "-TdPrW_yVek"
       },
+      "-VO6OIuBHzA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-19T17:37:10.558456+00:00",
+        "id": "-VO6OIuBHzA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T19:28:47Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "XBOX's Favorite Moments of 2026 | This Week on XBOX",
+        "url": "https://www.youtube.com/watch?v=-VO6OIuBHzA",
+        "video_id": "-VO6OIuBHzA"
+      },
       "-bVgfKB3t-g": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15292,6 +15380,26 @@
         "title": "Every choice has a consequence in Until Dawn 2 \ud83e\udd8b",
         "url": "https://www.youtube.com/watch?v=2eVPrGJPy30",
         "video_id": "2eVPrGJPy30"
+      },
+      "2nMrW5KEVQ0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-19T17:37:10.558447+00:00",
+        "id": "2nMrW5KEVQ0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T20:03:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Palworld: Side by Side - Update Release Trailer",
+        "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0",
+        "video_id": "2nMrW5KEVQ0"
       },
       "2ohfoM2k4dI": {
         "api_verification": "verified",
@@ -18235,6 +18343,26 @@
         "title": "MX vs ATV Legends - ClubMX Pack Trailer | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=DSRanlkH38Y",
         "video_id": "DSRanlkH38Y"
+      },
+      "DSXsK8rLpRA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-19T17:37:09.606376+00:00",
+        "id": "DSXsK8rLpRA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T23:00:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Dimensionals - Launch Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=DSXsK8rLpRA",
+        "video_id": "DSXsK8rLpRA"
       },
       "DXnXSsRCc08": {
         "api_verification": "verified",
@@ -24378,6 +24506,26 @@
         "title": "Edge of Memories - Animated Opening | PS5 Games",
         "url": "https://www.youtube.com/watch?v=YsdViJ1v1fc",
         "video_id": "YsdViJ1v1fc"
+      },
+      "YuSQ1P_imwE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-19T17:37:09.606338+00:00",
+        "id": "YuSQ1P_imwE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-19T15:00:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+        "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE",
+        "video_id": "YuSQ1P_imwE"
       },
       "Yx2D2nubGrE": {
         "api_verification": "verified",
@@ -30563,6 +30711,26 @@
         "url": "https://www.youtube.com/watch?v=sEQOI49VJlA",
         "video_id": "sEQOI49VJlA"
       },
+      "sFRg29Oj6p0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-19T17:37:10.558420+00:00",
+        "id": "sFRg29Oj6p0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T21:56:00Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Light Up The Town \u2013 Launch Trailer | XBOX Series X|S",
+        "url": "https://www.youtube.com/watch?v=sFRg29Oj6p0",
+        "video_id": "sFRg29Oj6p0"
+      },
       "sHWEMk0l2iU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33228,7 +33396,7 @@
       "upload": 0
     },
     "2026-12-19": {
-      "general": 6,
+      "general": 14,
       "search": 0,
       "upload": 0
     }
@@ -33684,7 +33852,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1283,
+  "revision": 1295,
   "rights_ledger": {},
   "runs": [
     {
@@ -36500,6 +36668,31 @@
       },
       "run_id": "50486610450-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-19T17:37:08.621362+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 5
+      },
+      "run_id": "50518296654-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-19T17:37:10.621096+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 2
+      },
+      "run_id": "50518296654-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
