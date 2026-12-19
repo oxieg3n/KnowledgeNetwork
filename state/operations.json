@@ -2832,6 +2832,14 @@
       "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
       "video_id": "OdtnEOckO10"
     },
+    "video:Ot1dzVRdrNA": {
+      "created_at": "2026-12-19T06:16:43.987380+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Happy holidays from all of us at NVIDIA.",
+      "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA",
+      "video_id": "Ot1dzVRdrNA"
+    },
     "video:OuklilOy5hk": {
       "created_at": "2026-11-12T23:07:36.462965+00:00",
       "kind": "new_video",
@@ -7711,8 +7719,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-18T05:16:43.920985+00:00",
-      "last_monitored_at": "2026-12-18T05:16:43.920939+00:00",
+      "last_attempt_at": "2026-12-19T06:16:43.987558+00:00",
+      "last_monitored_at": "2026-12-19T06:16:43.987404+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -7768,8 +7776,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-18T05:16:43.392561+00:00",
-      "last_monitored_at": "2026-12-18T05:16:43.392477+00:00",
+      "last_attempt_at": "2026-12-19T06:16:43.376503+00:00",
+      "last_monitored_at": "2026-12-19T06:16:43.376324+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -21435,6 +21443,26 @@
         "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
         "video_id": "OdtnEOckO10"
       },
+      "Ot1dzVRdrNA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-19T06:16:43.987358+00:00",
+        "id": "Ot1dzVRdrNA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-18T15:08:00Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Happy holidays from all of us at NVIDIA.",
+        "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA",
+        "video_id": "Ot1dzVRdrNA"
+      },
       "OuklilOy5hk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33139,7 +33167,7 @@
       "upload": 0
     },
     "2026-12-18": {
-      "general": 29,
+      "general": 35,
       "search": 3,
       "upload": 0
     }
@@ -33595,7 +33623,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1265,
+  "revision": 1274,
   "rights_ledger": {},
   "runs": [
     {
@@ -36380,6 +36408,21 @@
         "verified_sources": 10
       },
       "run_id": "50423986441-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-19T06:16:42.868224+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "50453366150-1",
       "status": "BLOCKED"
     }
   ],
