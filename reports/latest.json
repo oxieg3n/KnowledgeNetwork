@@ -1,10 +1,26 @@
 {
-  "command": "blog-sync",
-  "run_id": "50396611053-1",
-  "checked_at": "2026-12-18T21:56:26.464202+00:00",
-  "status": "PASS",
+  "command": "report",
+  "run_id": "50423986441-1",
+  "checked_at": "2026-12-19T01:16:15.906214+00:00",
+  "status": "BLOCKED",
   "details": {
-    "new_versions": 0
+    "queues": {
+      "BLOG_VIDEO": 220,
+      "DAILY_TECH_RECAP": 8,
+      "EVERGREEN_TOP10": 121,
+      "FRESH_UPLOAD": 917
+    },
+    "verified_sources": 10,
+    "publication_count": 0,
+    "pending_alerts": 917,
+    "control": {
+      "production_host_verified": false,
+      "publication_paused": true
+    }
   },
-  "blockers": []
+  "blockers": [
+    "YouTube uploader OAuth not configured",
+    "Operational email destination/route unconfirmed",
+    "Persistent production runner not verified"
+  ]
 }
