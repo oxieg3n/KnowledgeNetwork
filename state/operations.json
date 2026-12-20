@@ -7801,8 +7801,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-19T06:16:43.987558+00:00",
-      "last_monitored_at": "2026-12-19T06:16:43.987404+00:00",
+      "last_attempt_at": "2026-12-20T04:55:43.401106+00:00",
+      "last_monitored_at": "2026-12-20T04:55:43.400982+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -7858,8 +7858,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-19T06:16:43.376503+00:00",
-      "last_monitored_at": "2026-12-19T06:16:43.376324+00:00",
+      "last_attempt_at": "2026-12-20T04:55:42.904484+00:00",
+      "last_monitored_at": "2026-12-20T04:55:42.904373+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -33484,7 +33484,7 @@
       "upload": 0
     },
     "2026-12-19": {
-      "general": 26,
+      "general": 32,
       "search": 0,
       "upload": 0
     }
@@ -33940,7 +33940,7 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1314,
+  "revision": 1323,
   "rights_ledger": {},
   "runs": [
     {
@@ -36820,6 +36820,21 @@
         "new_leads": 2
       },
       "run_id": "50556069204-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-20T04:55:42.318094+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "50583199443-1",
       "status": "BLOCKED"
     }
   ],
