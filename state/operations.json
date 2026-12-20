@@ -968,6 +968,14 @@
       "url": "https://www.youtube.com/watch?v=7fc-ENn3Js4",
       "video_id": "7fc-ENn3Js4"
     },
+    "video:7hFJpLbZnl4": {
+      "created_at": "2026-12-20T16:07:17.221206+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=7hFJpLbZnl4",
+      "video_id": "7hFJpLbZnl4"
+    },
     "video:7iblWufbAPI": {
       "created_at": "2026-12-17T14:24:49.732167+00:00",
       "kind": "new_video",
@@ -3071,6 +3079,14 @@
       "title": "5 ChatGPT plugins from OpenAI\u2019s one-day hackathon",
       "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
       "video_id": "QPYTYjiotXQ"
+    },
+    "video:QPcCdK9FyCc": {
+      "created_at": "2026-12-20T16:07:17.221193+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "NTE - V1.6 \"Nitsa\" Character Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=QPcCdK9FyCc",
+      "video_id": "QPcCdK9FyCc"
     },
     "video:QQZ_dX5oFe4": {
       "created_at": "2026-12-15T16:47:18.383606+00:00",
@@ -7725,8 +7741,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-19T17:37:09.863691+00:00",
-      "last_monitored_at": "2026-12-19T17:37:09.863546+00:00",
+      "last_attempt_at": "2026-12-20T16:07:17.331586+00:00",
+      "last_monitored_at": "2026-12-20T16:07:17.331421+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -7980,8 +7996,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-19T17:37:10.558708+00:00",
-      "last_monitored_at": "2026-12-19T17:37:10.558561+00:00",
+      "last_attempt_at": "2026-12-20T16:07:18.343722+00:00",
+      "last_monitored_at": "2026-12-20T16:07:18.343556+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -16802,6 +16818,26 @@
         "url": "https://www.youtube.com/watch?v=7fc-ENn3Js4",
         "video_id": "7fc-ENn3Js4"
       },
+      "7hFJpLbZnl4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-20T16:07:17.221203+00:00",
+        "id": "7hFJpLbZnl4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-20T00:30:23Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=7hFJpLbZnl4",
+        "video_id": "7hFJpLbZnl4"
+      },
       "7iblWufbAPI": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22171,6 +22207,26 @@
         "title": "5 ChatGPT plugins from OpenAI\u2019s one-day hackathon",
         "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
         "video_id": "QPYTYjiotXQ"
+      },
+      "QPcCdK9FyCc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-20T16:07:17.221167+00:00",
+        "id": "QPcCdK9FyCc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-20T03:00:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "NTE - V1.6 \"Nitsa\" Character Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=QPcCdK9FyCc",
+        "video_id": "QPcCdK9FyCc"
       },
       "QQZ_dX5oFe4": {
         "api_verification": "verified",
@@ -33517,7 +33573,7 @@
       "upload": 0
     },
     "2026-12-20": {
-      "general": 6,
+      "general": 14,
       "search": 0,
       "upload": 0
     }
@@ -33973,19 +34029,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1332,
+  "revision": 1343,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YOUTUBE_API_KEY missing; ranking not run"
-      ],
-      "checked_at": "2026-11-12T21:53:19.007073+00:00",
-      "command": "archive",
-      "details": {},
-      "run_id": "local",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "OpenAI: RSS channel identity mismatch",
@@ -36871,6 +36917,21 @@
         "new_leads": 1
       },
       "run_id": "50615293810-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-20T16:07:16.402406+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "50648089058-1",
       "status": "BLOCKED"
     }
   ],
