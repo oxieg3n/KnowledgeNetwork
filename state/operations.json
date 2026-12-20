@@ -6800,6 +6800,14 @@
       "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
       "video_id": "uovCuQaV6Xo"
     },
+    "video:uv7gN-8uhZ4": {
+      "created_at": "2026-12-20T10:48:05.455786+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer MCP: Build with ChatGPT & Codex",
+      "url": "https://www.youtube.com/watch?v=uv7gN-8uhZ4",
+      "video_id": "uv7gN-8uhZ4"
+    },
     "video:uzAGtzL0-5Y": {
       "created_at": "2026-11-17T20:52:57.824102+00:00",
       "kind": "new_video",
@@ -7745,8 +7753,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-19T12:20:26.044461+00:00",
-      "last_monitored_at": "2026-12-19T12:20:26.044323+00:00",
+      "last_attempt_at": "2026-12-20T10:48:04.829378+00:00",
+      "last_monitored_at": "2026-12-20T10:48:04.829242+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -7886,8 +7894,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-19T12:20:26.610425+00:00",
-      "last_monitored_at": "2026-12-19T12:20:26.610305+00:00",
+      "last_attempt_at": "2026-12-20T10:48:05.455942+00:00",
+      "last_monitored_at": "2026-12-20T10:48:05.455811+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -31697,6 +31705,26 @@
         "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
         "video_id": "uovCuQaV6Xo"
       },
+      "uv7gN-8uhZ4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-20T10:48:05.455760+00:00",
+        "id": "uv7gN-8uhZ4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-19T17:00:10Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer MCP: Build with ChatGPT & Codex",
+        "url": "https://www.youtube.com/watch?v=uv7gN-8uhZ4",
+        "video_id": "uv7gN-8uhZ4"
+      },
       "uzAGtzL0-5Y": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33487,6 +33515,11 @@
       "general": 32,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-20": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -33940,21 +33973,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1323,
+  "revision": 1332,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T21:53:18.925294+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "local",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YOUTUBE_API_KEY missing; ranking not run"
@@ -36835,6 +36856,21 @@
         "new_leads": 0
       },
       "run_id": "50583199443-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-20T10:48:03.404712+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "50615293810-1",
       "status": "BLOCKED"
     }
   ],
