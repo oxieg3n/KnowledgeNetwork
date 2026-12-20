@@ -2808,6 +2808,14 @@
       "url": "https://www.youtube.com/watch?v=O5CPlL-1rYg",
       "video_id": "O5CPlL-1rYg"
     },
+    "video:OA4coY6IbQ4": {
+      "created_at": "2026-12-20T23:31:06.056760+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Introducing Skydive",
+      "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+      "video_id": "OA4coY6IbQ4"
+    },
     "video:OHCrenHN9oo": {
       "created_at": "2026-11-21T01:30:03.340554+00:00",
       "kind": "new_video",
@@ -7861,8 +7869,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-19T23:52:38.646175+00:00",
-      "last_monitored_at": "2026-12-19T23:52:38.646088+00:00",
+      "last_attempt_at": "2026-12-20T23:31:06.407591+00:00",
+      "last_monitored_at": "2026-12-20T23:31:06.407472+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -7948,8 +7956,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-19T23:52:38.188498+00:00",
-      "last_monitored_at": "2026-12-19T23:52:38.188407+00:00",
+      "last_attempt_at": "2026-12-20T23:31:06.057010+00:00",
+      "last_monitored_at": "2026-12-20T23:31:06.056917+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -21519,6 +21527,28 @@
         "url": "https://www.youtube.com/watch?v=O5CPlL-1rYg",
         "video_id": "O5CPlL-1rYg"
       },
+      "OA4coY6IbQ4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-20T23:31:06.056738+00:00",
+        "id": "OA4coY6IbQ4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-20T19:55:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Introducing Skydive",
+        "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+        "video_id": "OA4coY6IbQ4"
+      },
       "OHCrenHN9oo": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33601,7 +33631,7 @@
       "upload": 0
     },
     "2026-12-20": {
-      "general": 20,
+      "general": 26,
       "search": 0,
       "upload": 0
     }
@@ -34057,24 +34087,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1352,
+  "revision": 1361,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
-      ],
-      "checked_at": "2026-11-12T21:57:00.227584+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": false,
-        "channels_attempted": 10,
-        "channels_registered": 10,
-        "new_leads": 66
-      },
-      "run_id": "local-integration-2",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T21:59:47.031061+00:00",
@@ -36951,6 +36966,21 @@
         "new_leads": 1
       },
       "run_id": "50673137388-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-20T23:31:05.569592+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "50695072130-1",
       "status": "BLOCKED"
     }
   ],
