@@ -5448,6 +5448,14 @@
       "url": "https://www.youtube.com/watch?v=kI9IT2QJX7A",
       "video_id": "kI9IT2QJX7A"
     },
+    "video:kK4wx2tossg": {
+      "created_at": "2026-12-20T20:02:04.495919+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Hebra region, the land of wild, snow-covered mountains. \ud83c\udfd4\ufe0f",
+      "url": "https://www.youtube.com/watch?v=kK4wx2tossg",
+      "video_id": "kK4wx2tossg"
+    },
     "video:kLd9kBH1ReY": {
       "created_at": "2026-12-09T02:35:46.391963+00:00",
       "kind": "new_video",
@@ -7797,8 +7805,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-19T21:14:28.682036+00:00",
-      "last_monitored_at": "2026-12-19T21:14:28.681989+00:00",
+      "last_attempt_at": "2026-12-20T20:02:04.496083+00:00",
+      "last_monitored_at": "2026-12-20T20:02:04.495985+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -7968,8 +7976,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-19T21:14:29.265987+00:00",
-      "last_monitored_at": "2026-12-19T21:14:29.265920+00:00",
+      "last_attempt_at": "2026-12-20T20:02:05.331359+00:00",
+      "last_monitored_at": "2026-12-20T20:02:05.331232+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -28261,6 +28269,26 @@
         "url": "https://www.youtube.com/watch?v=kI9IT2QJX7A",
         "video_id": "kI9IT2QJX7A"
       },
+      "kK4wx2tossg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-20T20:02:04.495898+00:00",
+        "id": "kK4wx2tossg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-20T20:00:35Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Hebra region, the land of wild, snow-covered mountains. \ud83c\udfd4\ufe0f",
+        "url": "https://www.youtube.com/watch?v=kK4wx2tossg",
+        "video_id": "kK4wx2tossg"
+      },
       "kLd9kBH1ReY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33573,7 +33601,7 @@
       "upload": 0
     },
     "2026-12-20": {
-      "general": 14,
+      "general": 20,
       "search": 0,
       "upload": 0
     }
@@ -34029,33 +34057,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1343,
+  "revision": 1352,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "OpenAI: RSS channel identity mismatch",
-        "Google: RSS channel identity mismatch",
-        "Google DeepMind: RSS channel identity mismatch",
-        "NVIDIA: RSS channel identity mismatch",
-        "Webflow: RSS channel identity mismatch",
-        "Framer: RSS channel identity mismatch",
-        "PlayStation: RSS channel identity mismatch",
-        "Xbox: RSS channel identity mismatch",
-        "Nintendo of America: RSS channel identity mismatch",
-        "Google for Developers: RSS channel identity mismatch",
-        "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
-      ],
-      "checked_at": "2026-11-12T21:55:14.599483+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": false,
-        "channels_attempted": 10,
-        "new_leads": 0
-      },
-      "run_id": "local-integration-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
@@ -36932,6 +36936,21 @@
         "new_leads": 2
       },
       "run_id": "50648089058-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-20T20:02:02.718238+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "50673137388-1",
       "status": "BLOCKED"
     }
   ],
