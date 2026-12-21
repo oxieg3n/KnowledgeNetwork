@@ -2736,6 +2736,14 @@
       "url": "https://www.youtube.com/watch?v=NS220dAaRMo",
       "video_id": "NS220dAaRMo"
     },
+    "video:NU_C0S4jUYY": {
+      "created_at": "2026-12-21T15:10:04.037718+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "5 Ways to Use Claude in Webflow \u2013 Webflow tutorial",
+      "url": "https://www.youtube.com/watch?v=NU_C0S4jUYY",
+      "video_id": "NU_C0S4jUYY"
+    },
     "video:NXDwvNO4_HI": {
       "created_at": "2026-12-04T07:53:39.203214+00:00",
       "kind": "new_video",
@@ -7787,8 +7795,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-20T10:48:04.829378+00:00",
-      "last_monitored_at": "2026-12-20T10:48:04.829242+00:00",
+      "last_attempt_at": "2026-12-21T15:10:04.037910+00:00",
+      "last_monitored_at": "2026-12-21T15:10:04.037745+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -7928,8 +7936,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-20T10:48:05.455942+00:00",
-      "last_monitored_at": "2026-12-20T10:48:05.455811+00:00",
+      "last_attempt_at": "2026-12-21T15:10:04.821844+00:00",
+      "last_monitored_at": "2026-12-21T15:10:04.821763+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -21371,6 +21379,26 @@
         "url": "https://www.youtube.com/watch?v=NS220dAaRMo",
         "video_id": "NS220dAaRMo"
       },
+      "NU_C0S4jUYY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCELSb-IYi_d5rYFOxWeOz5g",
+        "channel_name": "Webflow",
+        "discovered_at": "2026-12-21T15:10:04.037693+00:00",
+        "id": "NU_C0S4jUYY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T14:43:00Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "5 Ways to Use Claude in Webflow \u2013 Webflow tutorial",
+        "url": "https://www.youtube.com/watch?v=NU_C0S4jUYY",
+        "video_id": "NU_C0S4jUYY"
+      },
       "NXDwvNO4_HI": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33662,6 +33690,11 @@
       "general": 32,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-21": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -34115,19 +34148,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1371,
+  "revision": 1380,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T21:59:47.637705+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 29
-      },
-      "run_id": "43315644697-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -37008,6 +37031,21 @@
       },
       "run_id": "50736203895-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-21T15:10:03.276136+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "50830489228-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
