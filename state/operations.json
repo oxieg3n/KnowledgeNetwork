@@ -7611,6 +7611,7 @@
     "https://poweredby.oxieg3n.com/blog/game-awards-2026-nominees-voting/": "1480e1522087fe7c85a269451d4fbe73f0b4cd0c3669888dfb38aae8e3cec76b",
     "https://poweredby.oxieg3n.com/blog/gemini-4-live-voice-agent-turn-status/": "1b5041b7a3cc3c30591fb4e61cca4d93169cb3bc0be604ae9d3f0baa209ec597",
     "https://poweredby.oxieg3n.com/blog/gemini-4-neon-copilot-pricing/": "2ecf18419e9c98a1f7a983466c6ca0928a7f8de4ce8eef15bd50546de29ce8a0",
+    "https://poweredby.oxieg3n.com/blog/gemini-helium-cost-per-accepted-result/": "cc3bf27530ef6af1d21381f427824edd5592267155411bcb94c86a4dd0a9b580",
     "https://poweredby.oxieg3n.com/blog/gemini-history-training-retention/": "53650669d09b945c0efbc0b15bcb9b1a8cad0536d7e852c2e9b94d6321e1ca34",
     "https://poweredby.oxieg3n.com/blog/gemini-hydrogen-coding-cost/": "fa16b6778b26cd721501b555f598867acc43fe57f5ce17d557ac815154ec02d2",
     "https://poweredby.oxieg3n.com/blog/gemini-notebook-interactive-site-review/": "89a1b6a88ae816d2dee8c29dbf4b7ac30873d9eddd4ce5e89daa01c80cfe8117",
@@ -7716,6 +7717,7 @@
     "https://poweredby.oxieg3n.com/blog/taste-ui-ux-pro-max-ai-design/": "6e67d327d2fed71d145a17284e5f1e2e3006c0193e285b33fc5faf16bb53409d",
     "https://poweredby.oxieg3n.com/blog/teamviewer-critical-update-check-hosts/": "2d90e8cd932602c16435e8310dab402eb4e21e4f1fe89df923cb33d8f43dfd2d",
     "https://poweredby.oxieg3n.com/blog/the-spotter-dig-or-die-console-launch/": "43c3f328dcafd1e2338a087836d06809bbb6b38cee4359909d650619563f2e82",
+    "https://poweredby.oxieg3n.com/blog/todays-artificial-intelligence-recap-2026-12-19/": "55295a0b409df19b099c1cef6259154288467cd99d47117b69d89ea7164ece52",
     "https://poweredby.oxieg3n.com/blog/todays-gaming-recap-2026-11-14/": "8d387b745abb0312e03c6ae8cc04c5f9be650e6739b0d4da8c822a089cafb9ab",
     "https://poweredby.oxieg3n.com/blog/typescript-71-css-import-attributes/": "3c0d705dadee29db54a6cac667668581341f2f0c892064fc0aa824fe7804f725",
     "https://poweredby.oxieg3n.com/blog/vercel-agent-compute-budget-controls/": "e95c3ef3062f80d3310399e7e7163caa6a672f9c5b8f3495268823f3cd681001",
@@ -7841,8 +7843,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-20T04:55:43.401106+00:00",
-      "last_monitored_at": "2026-12-20T04:55:43.400982+00:00",
+      "last_attempt_at": "2026-12-21T05:34:30.572000+00:00",
+      "last_monitored_at": "2026-12-21T05:34:30.571930+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -7898,8 +7900,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-20T04:55:42.904484+00:00",
-      "last_monitored_at": "2026-12-20T04:55:42.904373+00:00",
+      "last_attempt_at": "2026-12-21T05:34:30.120921+00:00",
+      "last_monitored_at": "2026-12-21T05:34:30.120830+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -9519,6 +9521,19 @@
         "status": "needs_editorial_review",
         "title": "GPU Task Manager and TMOG: A Useful Pair for Local AI Monitoring"
       },
+      "0fcf20964810c85f2c4e1b17b0dd5e4475ec9f7ffa4c5397df8a3cd437b24a8d": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/gemini-helium-cost-per-accepted-result/",
+        "discovered_at": "2026-12-21T05:34:31.153802+00:00",
+        "id": "0fcf20964810c85f2c4e1b17b0dd5e4475ec9f7ffa4c5397df8a3cd437b24a8d",
+        "live_verified_at": "2026-12-21T05:34:31.153786+00:00",
+        "original_published_at": "Sat, 19 Dec 2026 23:11:23 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "cc3bf27530ef6af1d21381f427824edd5592267155411bcb94c86a4dd0a9b580",
+        "status": "needs_editorial_review",
+        "title": "Test Gemini Helium by the Cost of a Usable Answer"
+      },
       "1108a8e62d7cc2880914ba90273695226cb885c5f82882a62a8c61fe9afb85f0": {
         "attempts": 0,
         "canonical_url": "https://poweredby.oxieg3n.com/blog/aws-quick-docs-preview-traceable-edits/",
@@ -10818,6 +10833,19 @@
         "source_version": "0fdadbcd56353a0bfb9c20612be825fafad83f0751b3661b9c3574afff54ccc9",
         "status": "needs_editorial_review",
         "title": "Part 8: Gabe Newell Beyond Valve: From New Zealand to the Deep Ocean"
+      },
+      "834ae7a08f216cf652f143883523a63b5c6cc16367eeb3b1352c3fd5ccf7e569": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/todays-artificial-intelligence-recap-2026-12-19/",
+        "discovered_at": "2026-12-21T05:34:30.881302+00:00",
+        "id": "834ae7a08f216cf652f143883523a63b5c6cc16367eeb3b1352c3fd5ccf7e569",
+        "live_verified_at": "2026-12-21T05:34:30.881285+00:00",
+        "original_published_at": "Sun, 20 Dec 2026 02:12:36 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "55295a0b409df19b099c1cef6259154288467cd99d47117b69d89ea7164ece52",
+        "status": "needs_editorial_review",
+        "title": "Today's Artificial Intelligence Recap"
       },
       "84e018b06e6129aa3af5d86ee61ddfb6114b14aa45eabca55918c02aab096f6d": {
         "attempts": 0,
@@ -33631,7 +33659,7 @@
       "upload": 0
     },
     "2026-12-20": {
-      "general": 26,
+      "general": 32,
       "search": 0,
       "upload": 0
     }
@@ -34087,36 +34115,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1361,
+  "revision": 1371,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T21:59:47.031061+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43315644697-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
-      ],
-      "checked_at": "2026-11-12T21:59:47.046016+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": false,
-        "channels_attempted": 10,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43315644697-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T21:59:47.637705+00:00",
@@ -36982,6 +36983,31 @@
       },
       "run_id": "50695072130-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-21T05:34:29.692878+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "50736203895-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-21T05:34:30.615657+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 2
+      },
+      "run_id": "50736203895-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
