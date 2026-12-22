@@ -744,6 +744,14 @@
       "url": "https://www.youtube.com/watch?v=5c21oaFNRW8",
       "video_id": "5c21oaFNRW8"
     },
+    "video:5dDhAVKj7AY": {
+      "created_at": "2026-12-22T23:52:30.566784+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer Awards 2026",
+      "url": "https://www.youtube.com/watch?v=5dDhAVKj7AY",
+      "video_id": "5dDhAVKj7AY"
+    },
     "video:5dsbNngehvs": {
       "created_at": "2026-12-10T06:51:18.055070+00:00",
       "kind": "new_video",
@@ -2960,6 +2968,14 @@
       "url": "https://www.youtube.com/watch?v=P-FxXvDfKsI",
       "video_id": "P-FxXvDfKsI"
     },
+    "video:PEKf_SA48lg": {
+      "created_at": "2026-12-22T23:52:30.566773+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer, now in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=PEKf_SA48lg",
+      "video_id": "PEKf_SA48lg"
+    },
     "video:PG61RxSb-Sk": {
       "created_at": "2026-12-17T00:55:41.951920+00:00",
       "kind": "new_video",
@@ -3943,6 +3959,14 @@
       "title": "A familiar face at the NVIDIA booth. \ud83d\udc4b",
       "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI",
       "video_id": "XX-rJ5EK6ZI"
+    },
+    "video:X_HjFlt-kOo": {
+      "created_at": "2026-12-22T23:52:30.566790+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Framer MCP: Build with Grok Bot",
+      "url": "https://www.youtube.com/watch?v=X_HjFlt-kOo",
+      "video_id": "X_HjFlt-kOo"
     },
     "video:Xeejd4xm3fs": {
       "created_at": "2026-12-18T17:42:11.947861+00:00",
@@ -7931,8 +7955,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-21T15:10:04.037910+00:00",
-      "last_monitored_at": "2026-12-21T15:10:04.037745+00:00",
+      "last_attempt_at": "2026-12-22T23:52:29.948123+00:00",
+      "last_monitored_at": "2026-12-22T23:52:29.947960+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -8072,8 +8096,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-21T15:10:04.821844+00:00",
-      "last_monitored_at": "2026-12-21T15:10:04.821763+00:00",
+      "last_attempt_at": "2026-12-22T23:52:30.566934+00:00",
+      "last_monitored_at": "2026-12-22T23:52:30.566812+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -16472,6 +16496,26 @@
         "url": "https://www.youtube.com/watch?v=5c21oaFNRW8",
         "video_id": "5c21oaFNRW8"
       },
+      "5dDhAVKj7AY": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-22T23:52:30.566780+00:00",
+        "id": "5dDhAVKj7AY",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T11:54:15Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer Awards 2026",
+        "url": "https://www.youtube.com/watch?v=5dDhAVKj7AY",
+        "video_id": "5dDhAVKj7AY"
+      },
       "5dsbNngehvs": {
         "api_verification": "verified",
         "attempts": 0,
@@ -22125,6 +22169,26 @@
         "url": "https://www.youtube.com/watch?v=P-FxXvDfKsI",
         "video_id": "P-FxXvDfKsI"
       },
+      "PEKf_SA48lg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-22T23:52:30.566754+00:00",
+        "id": "PEKf_SA48lg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T17:00:31Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer, now in ChatGPT",
+        "url": "https://www.youtube.com/watch?v=PEKf_SA48lg",
+        "video_id": "PEKf_SA48lg"
+      },
       "PG61RxSb-Sk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -24638,6 +24702,26 @@
         "title": "A familiar face at the NVIDIA booth. \ud83d\udc4b",
         "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI",
         "video_id": "XX-rJ5EK6ZI"
+      },
+      "X_HjFlt-kOo": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "channel_name": "Framer",
+        "discovered_at": "2026-12-22T23:52:30.566788+00:00",
+        "id": "X_HjFlt-kOo",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T17:00:02Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Framer MCP: Build with Grok Bot",
+        "url": "https://www.youtube.com/watch?v=X_HjFlt-kOo",
+        "video_id": "X_HjFlt-kOo"
       },
       "Xeejd4xm3fs": {
         "api_verification": "verified",
@@ -34219,7 +34303,7 @@
       "upload": 0
     },
     "2026-12-22": {
-      "general": 15,
+      "general": 21,
       "search": 3,
       "upload": 0
     }
@@ -34675,19 +34759,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1423,
+  "revision": 1432,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:05:50.475597+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43316644532-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -37564,6 +37638,21 @@
         "new_leads": 0
       },
       "run_id": "51146652262-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-22T23:52:29.280826+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "51202079768-1",
       "status": "BLOCKED"
     }
   ],
