@@ -656,6 +656,14 @@
       "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
       "video_id": "4ioilpQwK68"
     },
+    "video:53M1MRb08bw": {
+      "created_at": "2026-12-22T03:55:10.680836+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "video_id": "53M1MRb08bw"
+    },
     "video:5QSvEFeWSXc": {
       "created_at": "2026-12-19T01:15:49.756692+00:00",
       "kind": "new_video",
@@ -2855,6 +2863,14 @@
       "title": "Jaden Industries - Official Release XBOX Trailer",
       "url": "https://www.youtube.com/watch?v=OPASlFGPdW0",
       "video_id": "OPASlFGPdW0"
+    },
+    "video:OPCnNlEWd3o": {
+      "created_at": "2026-12-22T03:55:10.680815+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+      "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+      "video_id": "OPCnNlEWd3o"
     },
     "video:OQqZc8jLkHg": {
       "created_at": "2026-12-18T05:16:43.920925+00:00",
@@ -7112,6 +7128,14 @@
       "url": "https://www.youtube.com/watch?v=wNFuid4drrA",
       "video_id": "wNFuid4drrA"
     },
+    "video:wNLnak_6GvQ": {
+      "created_at": "2026-12-22T03:55:10.680828+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "\ud83c\udfb6 Jamming with Gemini: Inside the Gen Jam music experiment",
+      "url": "https://www.youtube.com/watch?v=wNLnak_6GvQ",
+      "video_id": "wNLnak_6GvQ"
+    },
     "video:wPoXRWqbUe4": {
       "created_at": "2026-12-11T00:07:18.390421+00:00",
       "kind": "new_video",
@@ -7367,6 +7391,14 @@
       "title": "Marathon - Expedition (PvE) Overview | PS5 & PC Games",
       "url": "https://www.youtube.com/watch?v=yO8t90KdURk",
       "video_id": "yO8t90KdURk"
+    },
+    "video:yQp2XzK9eyk": {
+      "created_at": "2026-12-22T03:55:09.859900+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Fortnite Reload \u2013 Doomsday Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+      "video_id": "yQp2XzK9eyk"
     },
     "video:ySYOynqgczk": {
       "created_at": "2026-12-09T02:35:46.392062+00:00",
@@ -7871,8 +7903,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-20T20:02:04.496083+00:00",
-      "last_monitored_at": "2026-12-20T20:02:04.495985+00:00",
+      "last_attempt_at": "2026-12-22T03:55:09.860084+00:00",
+      "last_monitored_at": "2026-12-22T03:55:09.859962+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8042,8 +8074,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-20T20:02:05.331359+00:00",
-      "last_monitored_at": "2026-12-20T20:02:05.331232+00:00",
+      "last_attempt_at": "2026-12-22T03:55:10.680992+00:00",
+      "last_monitored_at": "2026-12-22T03:55:10.680862+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -16122,6 +16154,26 @@
         "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
         "video_id": "4ioilpQwK68"
       },
+      "53M1MRb08bw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-22T03:55:10.680833+00:00",
+        "id": "53M1MRb08bw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T17:00:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+        "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+        "video_id": "53M1MRb08bw"
+      },
       "5QSvEFeWSXc": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21733,6 +21785,26 @@
         "title": "Jaden Industries - Official Release XBOX Trailer",
         "url": "https://www.youtube.com/watch?v=OPASlFGPdW0",
         "video_id": "OPASlFGPdW0"
+      },
+      "OPCnNlEWd3o": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-22T03:55:10.680794+00:00",
+        "id": "OPCnNlEWd3o",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T00:00:31Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+        "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+        "video_id": "OPCnNlEWd3o"
       },
       "OQqZc8jLkHg": {
         "api_verification": "verified",
@@ -32626,6 +32698,26 @@
         "url": "https://www.youtube.com/watch?v=wNFuid4drrA",
         "video_id": "wNFuid4drrA"
       },
+      "wNLnak_6GvQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-22T03:55:10.680824+00:00",
+        "id": "wNLnak_6GvQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T20:00:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "\ud83c\udfb6 Jamming with Gemini: Inside the Gen Jam music experiment",
+        "url": "https://www.youtube.com/watch?v=wNLnak_6GvQ",
+        "video_id": "wNLnak_6GvQ"
+      },
       "wPoXRWqbUe4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33277,6 +33369,26 @@
         "url": "https://www.youtube.com/watch?v=yO8t90KdURk",
         "video_id": "yO8t90KdURk"
       },
+      "yQp2XzK9eyk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-22T03:55:09.859881+00:00",
+        "id": "yQp2XzK9eyk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T17:00:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Fortnite Reload \u2013 Doomsday Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+        "video_id": "yQp2XzK9eyk"
+      },
       "ySYOynqgczk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -33860,7 +33972,7 @@
       "upload": 0
     },
     "2026-12-21": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -34316,24 +34428,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1389,
+  "revision": 1398,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
-      ],
-      "checked_at": "2026-11-12T22:01:35.663094+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": false,
-        "channels_attempted": 10,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43315945986-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "YOUTUBE_API_KEY missing; ranking not run"
@@ -37202,6 +37299,21 @@
         "new_leads": 6
       },
       "run_id": "50916219210-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-22T03:55:09.128424+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 4
+      },
+      "run_id": "50967301490-1",
       "status": "BLOCKED"
     }
   ],
