@@ -1368,6 +1368,14 @@
       "url": "https://www.youtube.com/watch?v=AovNgZ1GCj0",
       "video_id": "AovNgZ1GCj0"
     },
+    "video:AwwKGL3GUHw": {
+      "created_at": "2026-12-22T11:31:50.974696+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "In 2026, after 13 years of waiting, GTA VI logged in as a top trending game \ud83c\udf34 #YearInSearch",
+      "url": "https://www.youtube.com/watch?v=AwwKGL3GUHw",
+      "video_id": "AwwKGL3GUHw"
+    },
     "video:AzDmwM79cAA": {
       "created_at": "2026-11-26T05:00:05.435384+00:00",
       "kind": "new_video",
@@ -1879,6 +1887,14 @@
       "title": "Demi and the Fractured Dream | Release Date Trailer",
       "url": "https://www.youtube.com/watch?v=Fe039fXIueY",
       "video_id": "Fe039fXIueY"
+    },
+    "video:Fe1KhJWR-UI": {
+      "created_at": "2026-12-22T11:31:50.532784+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The future of game development",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "video_id": "Fe1KhJWR-UI"
     },
     "video:Fupb0CeuPoc": {
       "created_at": "2026-11-12T21:57:26.204249+00:00",
@@ -3056,6 +3072,14 @@
       "url": "https://www.youtube.com/watch?v=Q0T8Hj_dNmM",
       "video_id": "Q0T8Hj_dNmM"
     },
+    "video:Q1ZCj4CJ8-o": {
+      "created_at": "2026-12-22T11:31:50.532761+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "video_id": "Q1ZCj4CJ8-o"
+    },
     "video:Q1xJalWT3iM": {
       "created_at": "2026-12-12T07:42:27.914583+00:00",
       "kind": "new_video",
@@ -3871,6 +3895,14 @@
       "title": "An underrated way to use ChatGPT: Finding a doctor",
       "url": "https://www.youtube.com/watch?v=X19Q12hmRjY",
       "video_id": "X19Q12hmRjY"
+    },
+    "video:X4SyCMN4P8Y": {
+      "created_at": "2026-12-22T11:31:50.532790+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "How physicists are using GPT-Ada",
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+      "video_id": "X4SyCMN4P8Y"
     },
     "video:X6zgpHNkKrI": {
       "created_at": "2026-12-12T07:42:27.033899+00:00",
@@ -5504,6 +5536,14 @@
       "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0",
       "video_id": "k5u9SbOF1H0"
     },
+    "video:k6k-l4MAPCg": {
+      "created_at": "2026-12-22T11:31:50.532798+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+      "video_id": "k6k-l4MAPCg"
+    },
     "video:kCn3wJLJR_8": {
       "created_at": "2026-12-12T07:42:26.885129+00:00",
       "kind": "new_video",
@@ -6864,6 +6904,14 @@
       "url": "https://www.youtube.com/watch?v=uZ2lLVaNrXg",
       "video_id": "uZ2lLVaNrXg"
     },
+    "video:ubTQ1TSgPDU": {
+      "created_at": "2026-12-22T11:31:50.974685+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "In 2026, @Shakira shook the Search bar and became a top trending musician \ud83d\udc83 #YearInSearch",
+      "url": "https://www.youtube.com/watch?v=ubTQ1TSgPDU",
+      "video_id": "ubTQ1TSgPDU"
+    },
     "video:ueYDBKHQXx4": {
       "created_at": "2026-12-15T16:47:18.383646+00:00",
       "kind": "new_video",
@@ -7240,6 +7288,14 @@
       "url": "https://www.youtube.com/watch?v=xDfP2DVtNI8",
       "video_id": "xDfP2DVtNI8"
     },
+    "video:xEXg5UPsouw": {
+      "created_at": "2026-12-22T11:31:50.532776+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "video_id": "xEXg5UPsouw"
+    },
     "video:xG8AOhaPNBc": {
       "created_at": "2026-12-05T07:41:13.428664+00:00",
       "kind": "new_video",
@@ -7555,12 +7611,12 @@
   },
   "archive_progress": {
     "UC-2Y8dQb0S6DtpxNgAKoJKA": {
-      "checked_at": "2026-11-22T11:18:13.961006+00:00",
+      "checked_at": "2026-12-22T11:31:52.088893+00:00",
       "count": 10,
       "ranking": "best_available"
     },
     "UCELSb-IYi_d5rYFOxWeOz5g": {
-      "checked_at": "2026-11-20T11:34:00.891338+00:00",
+      "checked_at": "2026-12-22T11:31:51.388681+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -7585,7 +7641,7 @@
       "ranking": "best_available"
     },
     "UCW5gUZ7lKGrAbLOkHv2xfbw": {
-      "checked_at": "2026-11-22T11:18:13.603336+00:00",
+      "checked_at": "2026-12-22T11:31:51.714250+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -7959,8 +8015,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-20T23:31:06.407591+00:00",
-      "last_monitored_at": "2026-12-20T23:31:06.407472+00:00",
+      "last_attempt_at": "2026-12-22T11:31:50.974900+00:00",
+      "last_monitored_at": "2026-12-22T11:31:50.974749+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8046,8 +8102,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-20T23:31:06.057010+00:00",
-      "last_monitored_at": "2026-12-20T23:31:06.056917+00:00",
+      "last_attempt_at": "2026-12-22T11:31:50.533074+00:00",
+      "last_monitored_at": "2026-12-22T11:31:50.532946+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -12680,6 +12736,24 @@
         "video_id": "6xJWQRVl9nw",
         "view_count": 18261561
       },
+      "7K24lYvV6Tg": {
+        "attempts": 0,
+        "categories": [
+          "Website Design"
+        ],
+        "channel_id": "UCW5gUZ7lKGrAbLOkHv2xfbw",
+        "collected_at": "2026-12-22T11:31:51.714234+00:00",
+        "discovered_at": "2026-12-22T11:31:51.714236+00:00",
+        "id": "7K24lYvV6Tg",
+        "rank": 7,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Free Domains with Framer: Go Build It",
+        "url": "https://www.youtube.com/watch?v=7K24lYvV6Tg",
+        "video_id": "7K24lYvV6Tg",
+        "view_count": 9169268
+      },
       "8AHPXm9Y6mI": {
         "attempts": 0,
         "categories": [
@@ -13211,6 +13285,24 @@
         "url": "https://www.youtube.com/watch?v=MnLRlu3Ob8Y",
         "video_id": "MnLRlu3Ob8Y",
         "view_count": 13088892
+      },
+      "NHIkUzmNmc0": {
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "collected_at": "2026-12-22T11:31:52.088879+00:00",
+        "discovered_at": "2026-12-22T11:31:52.088882+00:00",
+        "id": "NHIkUzmNmc0",
+        "rank": 8,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Bloodborne - Soundtrack Recording Session - Behind the Scenes | PS4",
+        "url": "https://www.youtube.com/watch?v=NHIkUzmNmc0",
+        "video_id": "NHIkUzmNmc0",
+        "view_count": 4410009
       },
       "OgwNhN8bki8": {
         "attempts": 0,
@@ -15397,7 +15489,7 @@
         "published_at": "2026-12-18T23:37:19Z",
         "rights_path": "original_required",
         "status": "needs_editorial_review",
-        "title": "What\u2019s new with GPT-6.3 Astra?",
+        "title": "GPT-6.3 Astra explained for beginners",
         "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
         "video_id": "2Lx_Bgd7ILo"
       },
@@ -17970,6 +18062,26 @@
         "url": "https://www.youtube.com/watch?v=AovNgZ1GCj0",
         "video_id": "AovNgZ1GCj0"
       },
+      "AwwKGL3GUHw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
+        "channel_name": "Google",
+        "discovered_at": "2026-12-22T11:31:50.974692+00:00",
+        "id": "AwwKGL3GUHw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T17:02:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "In 2026, after 13 years of waiting, GTA VI logged in as a top trending game \ud83c\udf34 #YearInSearch",
+        "url": "https://www.youtube.com/watch?v=AwwKGL3GUHw",
+        "video_id": "AwwKGL3GUHw"
+      },
       "AzDmwM79cAA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -19280,6 +19392,28 @@
         "title": "Demi and the Fractured Dream | Release Date Trailer",
         "url": "https://www.youtube.com/watch?v=Fe039fXIueY",
         "video_id": "Fe039fXIueY"
+      },
+      "Fe1KhJWR-UI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-22T11:31:50.532781+00:00",
+        "id": "Fe1KhJWR-UI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T14:12:43Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The future of game development",
+        "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+        "video_id": "Fe1KhJWR-UI"
       },
       "Fupb0CeuPoc": {
         "api_verification": "verified",
@@ -22278,6 +22412,28 @@
         "url": "https://www.youtube.com/watch?v=Q0T8Hj_dNmM",
         "video_id": "Q0T8Hj_dNmM"
       },
+      "Q1ZCj4CJ8-o": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-22T11:31:50.532738+00:00",
+        "id": "Q1ZCj4CJ8-o",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T19:00:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How Qodo uses GPT-6 to improve AI code review",
+        "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+        "video_id": "Q1ZCj4CJ8-o"
+      },
       "Q1xJalWT3iM": {
         "api_verification": "verified",
         "attempts": 0,
@@ -24359,6 +24515,28 @@
         "title": "An underrated way to use ChatGPT: Finding a doctor",
         "url": "https://www.youtube.com/watch?v=X19Q12hmRjY",
         "video_id": "X19Q12hmRjY"
+      },
+      "X4SyCMN4P8Y": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-22T11:31:50.532788+00:00",
+        "id": "X4SyCMN4P8Y",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T14:12:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "How physicists are using GPT-Ada",
+        "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+        "video_id": "X4SyCMN4P8Y"
       },
       "X6zgpHNkKrI": {
         "api_verification": "verified",
@@ -28535,6 +28713,28 @@
         "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0",
         "video_id": "k5u9SbOF1H0"
       },
+      "k6k-l4MAPCg": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-22T11:31:50.532794+00:00",
+        "id": "k6k-l4MAPCg",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T14:10:11Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+        "video_id": "k6k-l4MAPCg"
+      },
       "kCn3wJLJR_8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32014,6 +32214,26 @@
         "url": "https://www.youtube.com/watch?v=uZ2lLVaNrXg",
         "video_id": "uZ2lLVaNrXg"
       },
+      "ubTQ1TSgPDU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
+        "channel_name": "Google",
+        "discovered_at": "2026-12-22T11:31:50.974663+00:00",
+        "id": "ubTQ1TSgPDU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T20:14:16Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "In 2026, @Shakira shook the Search bar and became a top trending musician \ud83d\udc83 #YearInSearch",
+        "url": "https://www.youtube.com/watch?v=ubTQ1TSgPDU",
+        "video_id": "ubTQ1TSgPDU"
+      },
       "ueYDBKHQXx4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32981,6 +33201,28 @@
         "title": "UEFA Champions League Challenge | PlayStation Tournaments",
         "url": "https://www.youtube.com/watch?v=xDfP2DVtNI8",
         "video_id": "xDfP2DVtNI8"
+      },
+      "xEXg5UPsouw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-22T11:31:50.532770+00:00",
+        "id": "xEXg5UPsouw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-21T17:25:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Last One Out | A Skydive Holiday Short",
+        "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+        "video_id": "xEXg5UPsouw"
       },
       "xG8AOhaPNBc": {
         "api_verification": "verified",
@@ -33975,6 +34217,11 @@
       "general": 18,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-22": {
+      "general": 9,
+      "search": 3,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -34428,31 +34675,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1398,
+  "revision": 1414,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YOUTUBE_API_KEY missing; ranking not run"
-      ],
-      "checked_at": "2026-11-12T22:02:19.222757+00:00",
-      "command": "archive",
-      "details": {},
-      "run_id": "43316065348-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:05:49.591247+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43316644532-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YOUTUBE_API_KEY missing; official RSS discovery only, uploads playlist reconciliation pending"
@@ -37315,6 +37540,31 @@
       },
       "run_id": "50967301490-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-22T11:31:49.974650+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 7
+      },
+      "run_id": "51046527291-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-22T11:31:51.039840+00:00",
+      "command": "archive",
+      "details": {
+        "candidates": 30
+      },
+      "run_id": "51046527291-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1

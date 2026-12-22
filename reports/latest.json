@@ -1,15 +1,10 @@
 {
-  "command": "monitor",
-  "run_id": "50967301490-1",
-  "checked_at": "2026-12-22T03:55:09.128424+00:00",
-  "status": "BLOCKED",
+  "command": "archive",
+  "run_id": "51046527291-1",
+  "checked_at": "2026-12-22T11:31:51.039840+00:00",
+  "status": "PASS",
   "details": {
-    "channels_registered": 10,
-    "channels_attempted": 2,
-    "new_leads": 4,
-    "api_enabled": true
+    "candidates": 30
   },
-  "blockers": [
-    "Bounded rotating batch; not all sources checked this run"
-  ]
+  "blockers": []
 }
