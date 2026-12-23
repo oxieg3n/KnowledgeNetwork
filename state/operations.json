@@ -344,6 +344,14 @@
       "url": "https://www.youtube.com/watch?v=2EgJDihn1D4",
       "video_id": "2EgJDihn1D4"
     },
+    "video:2IUyaL-yKjA": {
+      "created_at": "2026-12-23T05:57:17.920403+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Cast n Chill - Official Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=2IUyaL-yKjA",
+      "video_id": "2IUyaL-yKjA"
+    },
     "video:2JThQ9PPw7s": {
       "created_at": "2026-12-13T13:24:29.124374+00:00",
       "kind": "new_video",
@@ -623,6 +631,14 @@
       "title": "Way of the Hunter 2 | Pulsar Pack Trailer",
       "url": "https://www.youtube.com/watch?v=4RhGJIUKb-w",
       "video_id": "4RhGJIUKb-w"
+    },
+    "video:4S7FO2VLn30": {
+      "created_at": "2026-12-23T05:57:17.355842+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
+      "url": "https://www.youtube.com/watch?v=4S7FO2VLn30",
+      "video_id": "4S7FO2VLn30"
     },
     "video:4WYkWDsXSRI": {
       "created_at": "2026-12-04T07:53:39.203195+00:00",
@@ -5536,6 +5552,14 @@
       "url": "https://www.youtube.com/watch?v=jrCS6S-2TTw",
       "video_id": "jrCS6S-2TTw"
     },
+    "video:ju2eK-6SuyM": {
+      "created_at": "2026-12-23T05:57:17.920393+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The true Mythic Achievement is eating only one #XBOX #Holidays",
+      "url": "https://www.youtube.com/watch?v=ju2eK-6SuyM",
+      "video_id": "ju2eK-6SuyM"
+    },
     "video:jwDYCmVM2z8": {
       "created_at": "2026-11-12T23:07:37.009630+00:00",
       "kind": "new_video",
@@ -7927,8 +7951,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-21T22:37:14.817723+00:00",
-      "last_monitored_at": "2026-12-21T22:37:14.817609+00:00",
+      "last_attempt_at": "2026-12-23T05:57:17.356257+00:00",
+      "last_monitored_at": "2026-12-23T05:57:17.356125+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8182,8 +8206,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-21T22:37:15.375256+00:00",
-      "last_monitored_at": "2026-12-21T22:37:15.375124+00:00",
+      "last_attempt_at": "2026-12-23T05:57:17.920605+00:00",
+      "last_monitored_at": "2026-12-23T05:57:17.920494+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -15473,6 +15497,26 @@
         "url": "https://www.youtube.com/watch?v=2EgJDihn1D4",
         "video_id": "2EgJDihn1D4"
       },
+      "2IUyaL-yKjA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-23T05:57:17.920400+00:00",
+        "id": "2IUyaL-yKjA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T00:00:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Cast n Chill - Official Launch Trailer",
+        "url": "https://www.youtube.com/watch?v=2IUyaL-yKjA",
+        "video_id": "2IUyaL-yKjA"
+      },
       "2JThQ9PPw7s": {
         "api_verification": "verified",
         "attempts": 0,
@@ -16187,6 +16231,26 @@
         "title": "Way of the Hunter 2 | Pulsar Pack Trailer",
         "url": "https://www.youtube.com/watch?v=4RhGJIUKb-w",
         "video_id": "4RhGJIUKb-w"
+      },
+      "4S7FO2VLn30": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-23T05:57:17.355815+00:00",
+        "id": "4S7FO2VLn30",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T13:00:15Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
+        "url": "https://www.youtube.com/watch?v=4S7FO2VLn30",
+        "video_id": "4S7FO2VLn30"
       },
       "4WYkWDsXSRI": {
         "api_verification": "verified",
@@ -28737,6 +28801,26 @@
         "url": "https://www.youtube.com/watch?v=jrCS6S-2TTw",
         "video_id": "jrCS6S-2TTw"
       },
+      "ju2eK-6SuyM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-23T05:57:17.920372+00:00",
+        "id": "ju2eK-6SuyM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T20:00:09Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The true Mythic Achievement is eating only one #XBOX #Holidays",
+        "url": "https://www.youtube.com/watch?v=ju2eK-6SuyM",
+        "video_id": "ju2eK-6SuyM"
+      },
       "jwDYCmVM2z8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -34303,7 +34387,7 @@
       "upload": 0
     },
     "2026-12-22": {
-      "general": 21,
+      "general": 27,
       "search": 3,
       "upload": 0
     }
@@ -34759,50 +34843,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1432,
+  "revision": 1442,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-12T22:05:54.566684+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 66,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 29,
-          "DAILY_TECH_RECAP": 0,
-          "EVERGREEN_TOP10": 0,
-          "FRESH_UPLOAD": 66
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43316644532-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-12T22:14:06.859048+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 4
-      },
-      "run_id": "43317989328-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T22:14:55.381478+00:00",
@@ -37654,6 +37697,31 @@
       },
       "run_id": "51202079768-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-23T05:57:16.701714+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "51260954116-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-23T05:57:17.988649+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "51260954116-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
