@@ -1616,6 +1616,14 @@
       "url": "https://www.youtube.com/watch?v=DLV3XRdJAog",
       "video_id": "DLV3XRdJAog"
     },
+    "video:DQkzaW_jhP0": {
+      "created_at": "2026-12-23T13:43:50.523833+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "STAR WARS: Knights of the Old Republic Remake \u2013 Announcement Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
+      "video_id": "DQkzaW_jhP0"
+    },
     "video:DRDdzlNU2Zs": {
       "created_at": "2026-12-05T07:41:13.985870+00:00",
       "kind": "new_video",
@@ -4352,6 +4360,14 @@
       "url": "https://www.youtube.com/watch?v=_n7VMP7gzGM",
       "video_id": "_n7VMP7gzGM"
     },
+    "video:_pIeXLY1pTA": {
+      "created_at": "2026-12-23T13:43:50.523843+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "REANIMAL: Red Flags \u2013 Launch Trailer \u2013 Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=_pIeXLY1pTA",
+      "video_id": "_pIeXLY1pTA"
+    },
     "video:a22ukUDFHgY": {
       "created_at": "2026-12-17T00:55:41.951897+00:00",
       "kind": "new_video",
@@ -6016,6 +6032,14 @@
       "url": "https://www.youtube.com/watch?v=nY5CyZ1V4TE",
       "video_id": "nY5CyZ1V4TE"
     },
+    "video:nij2SeF120M": {
+      "created_at": "2026-12-23T13:43:50.523853+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Legend of Zelda \u2013 Official Trailer",
+      "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+      "video_id": "nij2SeF120M"
+    },
     "video:njGeCcA0WmU": {
       "created_at": "2026-12-15T16:47:18.383618+00:00",
       "kind": "new_video",
@@ -6815,6 +6839,14 @@
       "title": "Star Wars: Galactic Racer - Speed Legends Update Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=tEUpfZVrzyw",
       "video_id": "tEUpfZVrzyw"
+    },
+    "video:tEteIRs6ma8": {
+      "created_at": "2026-12-23T13:43:51.227351+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What's new in Nano Banana 3",
+      "url": "https://www.youtube.com/watch?v=tEteIRs6ma8",
+      "video_id": "tEteIRs6ma8"
     },
     "video:tFRa1e712Jw": {
       "created_at": "2026-11-12T23:07:36.462834+00:00",
@@ -8007,8 +8039,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-22T03:55:09.860084+00:00",
-      "last_monitored_at": "2026-12-22T03:55:09.859962+00:00",
+      "last_attempt_at": "2026-12-23T13:43:50.524010+00:00",
+      "last_monitored_at": "2026-12-23T13:43:50.523887+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8178,8 +8210,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-22T03:55:10.680992+00:00",
-      "last_monitored_at": "2026-12-22T03:55:10.680862+00:00",
+      "last_attempt_at": "2026-12-23T13:43:51.227539+00:00",
+      "last_monitored_at": "2026-12-23T13:43:51.227375+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -18744,6 +18776,26 @@
         "url": "https://www.youtube.com/watch?v=DLV3XRdJAog",
         "video_id": "DLV3XRdJAog"
       },
+      "DQkzaW_jhP0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-23T13:43:50.523810+00:00",
+        "id": "DQkzaW_jhP0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T01:00:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "STAR WARS: Knights of the Old Republic Remake \u2013 Announcement Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
+        "video_id": "DQkzaW_jhP0"
+      },
       "DRDdzlNU2Zs": {
         "api_verification": "verified",
         "attempts": 0,
@@ -25733,6 +25785,26 @@
         "url": "https://www.youtube.com/watch?v=_n7VMP7gzGM",
         "video_id": "_n7VMP7gzGM"
       },
+      "_pIeXLY1pTA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-23T13:43:50.523839+00:00",
+        "id": "_pIeXLY1pTA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T21:00:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "REANIMAL: Red Flags \u2013 Launch Trailer \u2013 Nintendo Switch 2",
+        "url": "https://www.youtube.com/watch?v=_pIeXLY1pTA",
+        "video_id": "_pIeXLY1pTA"
+      },
       "a22ukUDFHgY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -29983,6 +30055,26 @@
         "url": "https://www.youtube.com/watch?v=nY5CyZ1V4TE",
         "video_id": "nY5CyZ1V4TE"
       },
+      "nij2SeF120M": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-23T13:43:50.523851+00:00",
+        "id": "nij2SeF120M",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T14:07:52Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Legend of Zelda \u2013 Official Trailer",
+        "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+        "video_id": "nij2SeF120M"
+      },
       "njGeCcA0WmU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32035,6 +32127,26 @@
         "url": "https://www.youtube.com/watch?v=tEUpfZVrzyw",
         "video_id": "tEUpfZVrzyw"
       },
+      "tEteIRs6ma8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-23T13:43:51.227331+00:00",
+        "id": "tEteIRs6ma8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T17:00:15Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What's new in Nano Banana 3",
+        "url": "https://www.youtube.com/watch?v=tEteIRs6ma8",
+        "video_id": "tEteIRs6ma8"
+      },
       "tFRa1e712Jw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32575,12 +32687,12 @@
         "channel_name": "Nintendo of America",
         "discovered_at": "2026-12-18T21:56:25.999759+00:00",
         "id": "vCSXGgZgC1g",
-        "live_state": "upcoming",
+        "live_state": "none",
         "metadata_source": "youtube_data_api",
         "primary_sources": [],
-        "published_at": "2026-12-16T18:09:25Z",
+        "published_at": "2026-12-22T14:09:30Z",
         "rights_path": "original_required",
-        "status": "wait_for_completed_video",
+        "status": "needs_editorial_review",
         "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
         "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
         "video_id": "vCSXGgZgC1g"
@@ -34390,6 +34502,11 @@
       "general": 27,
       "search": 3,
       "upload": 0
+    },
+    "2026-12-23": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -34843,31 +34960,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1442,
+  "revision": 1452,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:14:55.381478+00:00",
-      "command": "archive",
-      "details": {
-        "candidates": 30
-      },
-      "run_id": "43318113760-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:18:48.122045+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43318666876-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -37721,6 +37816,31 @@
         "new_versions": 0
       },
       "run_id": "51260954116-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-23T13:43:49.915638+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 4
+      },
+      "run_id": "51346988006-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-23T13:43:51.271121+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "51346988006-1",
       "status": "PASS"
     }
   ],
