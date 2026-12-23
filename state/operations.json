@@ -232,6 +232,14 @@
       "url": "https://www.youtube.com/watch?v=1_ZrPLCMMF8",
       "video_id": "1_ZrPLCMMF8"
     },
+    "video:1d1jVHOBHzQ": {
+      "created_at": "2026-12-23T19:57:27.440471+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "In 2026, Alysa Liu rewrote the rules and became a top trending figure skater \u26f8\ufe0f #YearInSearch",
+      "url": "https://www.youtube.com/watch?v=1d1jVHOBHzQ",
+      "video_id": "1d1jVHOBHzQ"
+    },
     "video:1gU7bYJtAag": {
       "created_at": "2026-12-11T00:07:18.390425+00:00",
       "kind": "new_video",
@@ -519,6 +527,14 @@
       "title": "ChatGPT for Marketing | Market beyond your means",
       "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
       "video_id": "3ZQbp3FMCyA"
+    },
+    "video:3Zat8CbqKqw": {
+      "created_at": "2026-12-23T19:57:26.455588+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What's new in ChatGPT for Financial Services",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "video_id": "3Zat8CbqKqw"
     },
     "video:3_fayTbZrW8": {
       "created_at": "2026-11-21T17:29:31.495075+00:00",
@@ -2104,6 +2120,14 @@
       "url": "https://www.youtube.com/watch?v=HTFkfCmkmlI",
       "video_id": "HTFkfCmkmlI"
     },
+    "video:HW7Z91FmVYU": {
+      "created_at": "2026-12-23T19:57:26.455542+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What did you ship in 2026 that you\u2019re most proud of?",
+      "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
+      "video_id": "HW7Z91FmVYU"
+    },
     "video:HYKuWVzcNL8": {
       "created_at": "2026-12-02T08:58:53.635306+00:00",
       "kind": "new_video",
@@ -2368,6 +2392,14 @@
       "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
       "video_id": "JZxHB3lwU2g"
     },
+    "video:Ja10jidCRf8": {
+      "created_at": "2026-12-23T19:57:26.455562+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Create live music videos with Skydive",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "video_id": "Ja10jidCRf8"
+    },
     "video:Jc46W--7qZ8": {
       "created_at": "2026-12-08T04:24:19.171567+00:00",
       "kind": "new_video",
@@ -2583,6 +2615,14 @@
       "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
       "url": "https://www.youtube.com/watch?v=LT1VOFzSLxo",
       "video_id": "LT1VOFzSLxo"
+    },
+    "video:LTjFyjJPhA0": {
+      "created_at": "2026-12-23T19:57:26.455576+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "video_id": "LTjFyjJPhA0"
     },
     "video:LVjCphVlmBY": {
       "created_at": "2026-11-28T01:57:51.864457+00:00",
@@ -3951,6 +3991,14 @@
       "title": "Salt and Sacrilege - Announcement Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=X6zgpHNkKrI",
       "video_id": "X6zgpHNkKrI"
+    },
+    "video:XBz1yGo2NH4": {
+      "created_at": "2026-12-23T19:57:26.455600+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What happens when writing code gets easy?",
+      "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+      "video_id": "XBz1yGo2NH4"
     },
     "video:XGWSgDU9n3k": {
       "created_at": "2026-12-05T07:41:13.985750+00:00",
@@ -8095,8 +8143,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-22T11:31:50.974900+00:00",
-      "last_monitored_at": "2026-12-22T11:31:50.974749+00:00",
+      "last_attempt_at": "2026-12-23T19:57:27.440700+00:00",
+      "last_monitored_at": "2026-12-23T19:57:27.440523+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8182,8 +8230,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-22T11:31:50.533074+00:00",
-      "last_monitored_at": "2026-12-22T11:31:50.532946+00:00",
+      "last_attempt_at": "2026-12-23T19:57:26.455864+00:00",
+      "last_monitored_at": "2026-12-23T19:57:26.455749+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -15245,6 +15293,26 @@
         "url": "https://www.youtube.com/watch?v=1_ZrPLCMMF8",
         "video_id": "1_ZrPLCMMF8"
       },
+      "1d1jVHOBHzQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
+        "channel_name": "Google",
+        "discovered_at": "2026-12-23T19:57:27.440452+00:00",
+        "id": "1d1jVHOBHzQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T17:08:42Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "In 2026, Alysa Liu rewrote the rules and became a top trending figure skater \u26f8\ufe0f #YearInSearch",
+        "url": "https://www.youtube.com/watch?v=1d1jVHOBHzQ",
+        "video_id": "1d1jVHOBHzQ"
+      },
       "1gU7bYJtAag": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15976,6 +16044,28 @@
         "title": "ChatGPT for Marketing | Market beyond your means",
         "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
         "video_id": "3ZQbp3FMCyA"
+      },
+      "3Zat8CbqKqw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-23T19:57:26.455583+00:00",
+        "id": "3Zat8CbqKqw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T19:47:14Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What's new in ChatGPT for Financial Services",
+        "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+        "video_id": "3Zat8CbqKqw"
       },
       "3_fayTbZrW8": {
         "api_verification": "verified",
@@ -20021,6 +20111,28 @@
         "url": "https://www.youtube.com/watch?v=HTFkfCmkmlI",
         "video_id": "HTFkfCmkmlI"
       },
+      "HW7Z91FmVYU": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-23T19:57:26.455520+00:00",
+        "id": "HW7Z91FmVYU",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T19:01:17Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What did you ship in 2026 that you\u2019re most proud of?",
+        "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
+        "video_id": "HW7Z91FmVYU"
+      },
       "HYKuWVzcNL8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20691,6 +20803,28 @@
         "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
         "video_id": "JZxHB3lwU2g"
       },
+      "Ja10jidCRf8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-23T19:57:26.455555+00:00",
+        "id": "Ja10jidCRf8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T21:00:18Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Create live music videos with Skydive",
+        "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+        "video_id": "Ja10jidCRf8"
+      },
       "Jc46W--7qZ8": {
         "api_verification": "verified",
         "attempts": 0,
@@ -21241,6 +21375,28 @@
         "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
         "url": "https://www.youtube.com/watch?v=LT1VOFzSLxo",
         "video_id": "LT1VOFzSLxo"
+      },
+      "LTjFyjJPhA0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-23T19:57:26.455571+00:00",
+        "id": "LTjFyjJPhA0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T19:48:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+        "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+        "video_id": "LTjFyjJPhA0"
       },
       "LVjCphVlmBY": {
         "api_verification": "verified",
@@ -24737,6 +24893,28 @@
         "title": "Salt and Sacrilege - Announcement Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=X6zgpHNkKrI",
         "video_id": "X6zgpHNkKrI"
+      },
+      "XBz1yGo2NH4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-23T19:57:26.455595+00:00",
+        "id": "XBz1yGo2NH4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-22T19:00:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What happens when writing code gets easy?",
+        "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+        "video_id": "XBz1yGo2NH4"
       },
       "XGWSgDU9n3k": {
         "api_verification": "verified",
@@ -34504,7 +34682,7 @@
       "upload": 0
     },
     "2026-12-23": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -34960,24 +35138,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1452,
+  "revision": 1461,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-12T22:18:48.140943+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43318666876-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T22:18:49.209859+00:00",
@@ -37842,6 +38005,21 @@
       },
       "run_id": "51346988006-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-23T19:57:25.698345+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 6
+      },
+      "run_id": "51424772685-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
