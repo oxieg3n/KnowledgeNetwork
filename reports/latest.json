@@ -1,15 +1,10 @@
 {
-  "command": "monitor",
-  "run_id": "51424772685-1",
-  "checked_at": "2026-12-23T19:57:25.698345+00:00",
+  "command": "recap",
+  "run_id": "51471754988-1",
+  "checked_at": "2026-12-24T00:18:58.248818+00:00",
   "status": "BLOCKED",
-  "details": {
-    "channels_registered": 10,
-    "channels_attempted": 2,
-    "new_leads": 6,
-    "api_enabled": true
-  },
+  "details": {},
   "blockers": [
-    "Bounded rotating batch; not all sources checked this run"
+    "Editorial lineup, original script and approved narration/render required; no filler generated"
   ]
 }

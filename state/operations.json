@@ -8115,8 +8115,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-22T19:16:37.414035+00:00",
-      "last_monitored_at": "2026-12-22T19:16:37.413862+00:00",
+      "last_attempt_at": "2026-12-24T00:18:58.196250+00:00",
+      "last_monitored_at": "2026-12-24T00:18:58.196200+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -8172,8 +8172,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-22T19:16:36.936205+00:00",
-      "last_monitored_at": "2026-12-22T19:16:36.936062+00:00",
+      "last_attempt_at": "2026-12-24T00:18:57.418321+00:00",
+      "last_monitored_at": "2026-12-24T00:18:57.418271+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -12547,6 +12547,15 @@
         "discovered_at": "2026-12-17T00:55:42.404310+00:00",
         "id": "2026-12-16",
         "local_date": "2026-12-16",
+        "rights_path": "original_required",
+        "status": "needs_verified_story_lineup",
+        "story_ids": []
+      },
+      "2026-12-23": {
+        "attempts": 0,
+        "discovered_at": "2026-12-24T00:18:58.248948+00:00",
+        "id": "2026-12-23",
+        "local_date": "2026-12-23",
         "rights_path": "original_required",
         "status": "needs_verified_story_lineup",
         "story_ids": []
@@ -34682,7 +34691,7 @@
       "upload": 0
     },
     "2026-12-23": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -35138,45 +35147,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1461,
+  "revision": 1471,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:18:49.209859+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43318666876-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-12T22:18:53.196418+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 70,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 29,
-          "DAILY_TECH_RECAP": 0,
-          "EVERGREEN_TOP10": 30,
-          "FRESH_UPLOAD": 70
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43318666876-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T22:29:38.953785+00:00",
@@ -38019,6 +37992,31 @@
         "new_leads": 6
       },
       "run_id": "51424772685-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-24T00:18:56.833922+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "51471754988-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Editorial lineup, original script and approved narration/render required; no filler generated"
+      ],
+      "checked_at": "2026-12-24T00:18:58.248818+00:00",
+      "command": "recap",
+      "details": {},
+      "run_id": "51471754988-1",
       "status": "BLOCKED"
     }
   ],
