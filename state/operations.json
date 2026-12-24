@@ -352,6 +352,14 @@
       "url": "https://www.youtube.com/watch?v=2EgJDihn1D4",
       "video_id": "2EgJDihn1D4"
     },
+    "video:2HFFC5IuGYE": {
+      "created_at": "2026-12-24T15:41:24.734624+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Die in the Dungeon - XBOX Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE",
+      "video_id": "2HFFC5IuGYE"
+    },
     "video:2IUyaL-yKjA": {
       "created_at": "2026-12-23T05:57:17.920403+00:00",
       "kind": "new_video",
@@ -487,6 +495,14 @@
       "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
       "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
       "video_id": "3GC2Km67WVk"
+    },
+    "video:3JWoU1UP-qI": {
+      "created_at": "2026-12-24T15:41:24.030809+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "It\u2019s a great day to dive into a supersized platforming adventure with Astro Bot",
+      "url": "https://www.youtube.com/watch?v=3JWoU1UP-qI",
+      "video_id": "3JWoU1UP-qI"
     },
     "video:3MSsMna0utU": {
       "created_at": "2026-11-17T20:52:58.268391+00:00",
@@ -975,6 +991,14 @@
       "title": "Tetris\u00ae 99 \u2013 58th MAXIMUS CUP Gameplay Trailer \u2013 Nintendo Switch",
       "url": "https://www.youtube.com/watch?v=7AXiDrvTd7k",
       "video_id": "7AXiDrvTd7k"
+    },
+    "video:7LRSCOSILM8": {
+      "created_at": "2026-12-24T15:41:24.030829+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Arcade Archives Gaiapolis - Out Now | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=7LRSCOSILM8",
+      "video_id": "7LRSCOSILM8"
     },
     "video:7WAElql7uJM": {
       "created_at": "2026-12-04T07:53:39.203088+00:00",
@@ -4176,6 +4200,14 @@
       "url": "https://www.youtube.com/watch?v=YmxpxJZvm4M",
       "video_id": "YmxpxJZvm4M"
     },
+    "video:YnWsbMe7byw": {
+      "created_at": "2026-12-24T15:41:24.030834+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=YnWsbMe7byw",
+      "video_id": "YnWsbMe7byw"
+    },
     "video:YnagwDBHVVI": {
       "created_at": "2026-12-02T08:58:54.158498+00:00",
       "kind": "new_video",
@@ -4879,6 +4911,14 @@
       "title": "Lay down your own greatest hits with ChatGPT Voice.",
       "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
       "video_id": "dsZYoxcd_zQ"
+    },
+    "video:e0IrXveJeZA": {
+      "created_at": "2026-12-24T15:41:24.030822+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Console Archives Raiden DX - Out Now | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=e0IrXveJeZA",
+      "video_id": "e0IrXveJeZA"
     },
     "video:e2IY4_8WUuQ": {
       "created_at": "2026-11-12T21:57:21.142859+00:00",
@@ -7592,6 +7632,14 @@
       "url": "https://www.youtube.com/watch?v=ySYOynqgczk",
       "video_id": "ySYOynqgczk"
     },
+    "video:ybcq06dNWsc": {
+      "created_at": "2026-12-24T15:41:24.734633+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Warhounds | Official Release Trailer | XBOX",
+      "url": "https://www.youtube.com/watch?v=ybcq06dNWsc",
+      "video_id": "ybcq06dNWsc"
+    },
     "video:yeS7aAxxSDM": {
       "created_at": "2026-11-17T20:52:57.824075+00:00",
       "kind": "new_video",
@@ -8031,8 +8079,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-23T05:57:17.356257+00:00",
-      "last_monitored_at": "2026-12-23T05:57:17.356125+00:00",
+      "last_attempt_at": "2026-12-24T15:41:24.031038+00:00",
+      "last_monitored_at": "2026-12-24T15:41:24.030918+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8286,8 +8334,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-23T05:57:17.920605+00:00",
-      "last_monitored_at": "2026-12-23T05:57:17.920494+00:00",
+      "last_attempt_at": "2026-12-24T15:41:24.734830+00:00",
+      "last_monitored_at": "2026-12-24T15:41:24.734695+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -15606,6 +15654,26 @@
         "url": "https://www.youtube.com/watch?v=2EgJDihn1D4",
         "video_id": "2EgJDihn1D4"
       },
+      "2HFFC5IuGYE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-24T15:41:24.734606+00:00",
+        "id": "2HFFC5IuGYE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-24T14:00:35Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Die in the Dungeon - XBOX Launch Trailer",
+        "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE",
+        "video_id": "2HFFC5IuGYE"
+      },
       "2IUyaL-yKjA": {
         "api_verification": "verified",
         "attempts": 0,
@@ -15951,6 +16019,26 @@
         "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
         "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
         "video_id": "3GC2Km67WVk"
+      },
+      "3JWoU1UP-qI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-24T15:41:24.030788+00:00",
+        "id": "3JWoU1UP-qI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T20:25:03Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "It\u2019s a great day to dive into a supersized platforming adventure with Astro Bot",
+        "url": "https://www.youtube.com/watch?v=3JWoU1UP-qI",
+        "video_id": "3JWoU1UP-qI"
       },
       "3MSsMna0utU": {
         "api_verification": "verified",
@@ -17196,6 +17284,26 @@
         "title": "Tetris\u00ae 99 \u2013 58th MAXIMUS CUP Gameplay Trailer \u2013 Nintendo Switch",
         "url": "https://www.youtube.com/watch?v=7AXiDrvTd7k",
         "video_id": "7AXiDrvTd7k"
+      },
+      "7LRSCOSILM8": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-24T15:41:24.030826+00:00",
+        "id": "7LRSCOSILM8",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T15:00:03Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Arcade Archives Gaiapolis - Out Now | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=7LRSCOSILM8",
+        "video_id": "7LRSCOSILM8"
       },
       "7WAElql7uJM": {
         "api_verification": "verified",
@@ -25374,6 +25482,26 @@
         "url": "https://www.youtube.com/watch?v=YmxpxJZvm4M",
         "video_id": "YmxpxJZvm4M"
       },
+      "YnWsbMe7byw": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-24T15:41:24.030832+00:00",
+        "id": "YnWsbMe7byw",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T13:15:07Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=YnWsbMe7byw",
+        "video_id": "YnWsbMe7byw"
+      },
       "YnagwDBHVVI": {
         "api_verification": "verified",
         "attempts": 0,
@@ -27176,6 +27304,26 @@
         "title": "Lay down your own greatest hits with ChatGPT Voice.",
         "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
         "video_id": "dsZYoxcd_zQ"
+      },
+      "e0IrXveJeZA": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-24T15:41:24.030818+00:00",
+        "id": "e0IrXveJeZA",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T15:00:23Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Console Archives Raiden DX - Out Now | PS5 Games",
+        "url": "https://www.youtube.com/watch?v=e0IrXveJeZA",
+        "video_id": "e0IrXveJeZA"
       },
       "e2IY4_8WUuQ": {
         "api_verification": "verified",
@@ -34118,6 +34266,26 @@
         "url": "https://www.youtube.com/watch?v=ySYOynqgczk",
         "video_id": "ySYOynqgczk"
       },
+      "ybcq06dNWsc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-24T15:41:24.734630+00:00",
+        "id": "ybcq06dNWsc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T17:00:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Warhounds | Official Release Trailer | XBOX",
+        "url": "https://www.youtube.com/watch?v=ybcq06dNWsc",
+        "video_id": "ybcq06dNWsc"
+      },
       "yeS7aAxxSDM": {
         "api_verification": "verified",
         "attempts": 0,
@@ -34694,6 +34862,11 @@
       "general": 24,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-24": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35147,24 +35320,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1480,
+  "revision": 1489,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-12T22:29:38.970244+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43320379532-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T22:29:40.156651+00:00",
@@ -38020,6 +38178,21 @@
         "new_leads": 0
       },
       "run_id": "51535568122-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-24T15:41:23.247074+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 6
+      },
+      "run_id": "51617047401-1",
       "status": "BLOCKED"
     }
   ],
