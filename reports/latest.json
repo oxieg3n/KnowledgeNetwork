@@ -1,15 +1,10 @@
 {
-  "command": "monitor",
-  "run_id": "51617047401-1",
-  "checked_at": "2026-12-24T15:41:23.247074+00:00",
-  "status": "BLOCKED",
+  "command": "blog-sync",
+  "run_id": "51668504678-1",
+  "checked_at": "2026-12-24T21:17:06.193772+00:00",
+  "status": "PASS",
   "details": {
-    "channels_registered": 10,
-    "channels_attempted": 2,
-    "new_leads": 6,
-    "api_enabled": true
+    "new_versions": 0
   },
-  "blockers": [
-    "Bounded rotating batch; not all sources checked this run"
-  ]
+  "blockers": []
 }

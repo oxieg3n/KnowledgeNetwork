@@ -472,6 +472,14 @@
       "url": "https://www.youtube.com/watch?v=2pdF52EVlbM",
       "video_id": "2pdF52EVlbM"
     },
+    "video:2wvRG12xP1c": {
+      "created_at": "2026-12-24T21:17:06.131921+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Hardware hacking with Gemini Neon in Google Antigravity",
+      "url": "https://www.youtube.com/watch?v=2wvRG12xP1c",
+      "video_id": "2wvRG12xP1c"
+    },
     "video:3A3tqIuRjKo": {
       "created_at": "2026-12-05T07:41:13.985917+00:00",
       "kind": "new_video",
@@ -2295,6 +2303,14 @@
       "title": "In 2026, \u201cChoosin\u2019 Texas\u201d by @ellalangleymusic became a top trending song #YearInSearch",
       "url": "https://www.youtube.com/watch?v=IQe1htLUWik",
       "video_id": "IQe1htLUWik"
+    },
+    "video:IXpWWBLs2TI": {
+      "created_at": "2026-12-24T21:17:05.310379+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Tap to stop! Who'd you get? \ud83e\udd14",
+      "url": "https://www.youtube.com/watch?v=IXpWWBLs2TI",
+      "video_id": "IXpWWBLs2TI"
     },
     "video:IebosohgtDk": {
       "created_at": "2026-12-12T07:42:27.034694+00:00",
@@ -4959,6 +4975,14 @@
       "title": "Conscript - Director's Cut Update Launch Trailer | PS5 & PS4 Games",
       "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
       "video_id": "e_M-PPGybSc"
+    },
+    "video:eaSj3UVdtMk": {
+      "created_at": "2026-12-24T21:17:05.310366+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Nothing beats an Isle Delfino holiday. \ud83c\udfdd\ufe0f",
+      "url": "https://www.youtube.com/watch?v=eaSj3UVdtMk",
+      "video_id": "eaSj3UVdtMk"
     },
     "video:eftyt10Yg-4": {
       "created_at": "2026-12-08T04:24:19.171595+00:00",
@@ -8135,8 +8159,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-23T13:43:50.524010+00:00",
-      "last_monitored_at": "2026-12-23T13:43:50.523887+00:00",
+      "last_attempt_at": "2026-12-24T21:17:05.310538+00:00",
+      "last_monitored_at": "2026-12-24T21:17:05.310424+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8306,8 +8330,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-23T13:43:51.227539+00:00",
-      "last_monitored_at": "2026-12-23T13:43:51.227375+00:00",
+      "last_attempt_at": "2026-12-24T21:17:06.132070+00:00",
+      "last_monitored_at": "2026-12-24T21:17:06.131948+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -15960,6 +15984,26 @@
         "url": "https://www.youtube.com/watch?v=2pdF52EVlbM",
         "video_id": "2pdF52EVlbM"
       },
+      "2wvRG12xP1c": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "channel_name": "Google for Developers",
+        "discovered_at": "2026-12-24T21:17:06.131904+00:00",
+        "id": "2wvRG12xP1c",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T20:00:01Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Hardware hacking with Gemini Neon in Google Antigravity",
+        "url": "https://www.youtube.com/watch?v=2wvRG12xP1c",
+        "video_id": "2wvRG12xP1c"
+      },
       "3A3tqIuRjKo": {
         "api_verification": "verified",
         "attempts": 0,
@@ -20613,6 +20657,26 @@
         "title": "In 2026, \u201cChoosin\u2019 Texas\u201d by @ellalangleymusic became a top trending song #YearInSearch",
         "url": "https://www.youtube.com/watch?v=IQe1htLUWik",
         "video_id": "IQe1htLUWik"
+      },
+      "IXpWWBLs2TI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-24T21:17:05.310374+00:00",
+        "id": "IXpWWBLs2TI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T20:00:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Tap to stop! Who'd you get? \ud83e\udd14",
+        "url": "https://www.youtube.com/watch?v=IXpWWBLs2TI",
+        "video_id": "IXpWWBLs2TI"
       },
       "IebosohgtDk": {
         "api_verification": "verified",
@@ -27425,6 +27489,26 @@
         "title": "Conscript - Director's Cut Update Launch Trailer | PS5 & PS4 Games",
         "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
         "video_id": "e_M-PPGybSc"
+      },
+      "eaSj3UVdtMk": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-24T21:17:05.310348+00:00",
+        "id": "eaSj3UVdtMk",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T23:00:26Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Nothing beats an Isle Delfino holiday. \ud83c\udfdd\ufe0f",
+        "url": "https://www.youtube.com/watch?v=eaSj3UVdtMk",
+        "video_id": "eaSj3UVdtMk"
       },
       "eftyt10Yg-4": {
         "api_verification": "verified",
@@ -34864,7 +34948,7 @@
       "upload": 0
     },
     "2026-12-24": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -35320,45 +35404,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1489,
+  "revision": 1499,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:29:40.156651+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43320379532-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-12T22:29:45.402285+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 70,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 29,
-          "DAILY_TECH_RECAP": 0,
-          "EVERGREEN_TOP10": 30,
-          "FRESH_UPLOAD": 70
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43320379532-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-12T23:07:35.804047+00:00",
@@ -38194,6 +38242,31 @@
       },
       "run_id": "51617047401-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-24T21:17:04.729379+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "51668504678-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-24T21:17:06.193772+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "51668504678-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
