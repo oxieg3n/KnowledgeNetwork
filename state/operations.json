@@ -8059,8 +8059,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-22T23:52:29.948123+00:00",
-      "last_monitored_at": "2026-12-22T23:52:29.947960+00:00",
+      "last_attempt_at": "2026-12-24T07:24:54.248897+00:00",
+      "last_monitored_at": "2026-12-24T07:24:54.248760+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -8200,8 +8200,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-22T23:52:30.566934+00:00",
-      "last_monitored_at": "2026-12-22T23:52:30.566812+00:00",
+      "last_attempt_at": "2026-12-24T07:24:55.096440+00:00",
+      "last_monitored_at": "2026-12-24T07:24:55.096294+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -26941,12 +26941,12 @@
         "channel_name": "Webflow",
         "discovered_at": "2026-12-14T22:33:00.701974+00:00",
         "id": "cl7KmYdOzrg",
-        "live_state": "upcoming",
+        "live_state": "none",
         "metadata_source": "youtube_data_api",
         "primary_sources": [],
-        "published_at": "2026-12-14T18:48:50Z",
+        "published_at": "2026-12-23T06:09:31Z",
         "rights_path": "original_required",
-        "status": "wait_for_completed_video",
+        "status": "needs_editorial_review",
         "title": "View Source: Code, craft and the making of Source",
         "url": "https://www.youtube.com/watch?v=cl7KmYdOzrg",
         "video_id": "cl7KmYdOzrg"
@@ -34691,7 +34691,7 @@
       "upload": 0
     },
     "2026-12-23": {
-      "general": 18,
+      "general": 24,
       "search": 0,
       "upload": 0
     }
@@ -35147,21 +35147,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1471,
+  "revision": 1480,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T22:29:38.953785+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43320379532-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38017,6 +38005,21 @@
       "command": "recap",
       "details": {},
       "run_id": "51471754988-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-24T07:24:53.686052+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "51535568122-1",
       "status": "BLOCKED"
     }
   ],
