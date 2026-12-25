@@ -8147,8 +8147,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-24T07:24:54.248897+00:00",
-      "last_monitored_at": "2026-12-24T07:24:54.248760+00:00",
+      "last_attempt_at": "2026-12-25T16:33:23.615067+00:00",
+      "last_monitored_at": "2026-12-25T16:33:23.614939+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -8288,8 +8288,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-24T07:24:55.096440+00:00",
-      "last_monitored_at": "2026-12-24T07:24:55.096294+00:00",
+      "last_attempt_at": "2026-12-25T16:33:24.172319+00:00",
+      "last_monitored_at": "2026-12-25T16:33:24.172194+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -35013,7 +35013,7 @@
       "upload": 0
     },
     "2026-12-25": {
-      "general": 5,
+      "general": 11,
       "search": 0,
       "upload": 0
     }
@@ -35469,24 +35469,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1518,
+  "revision": 1527,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-13T02:37:45.421558+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43353483848-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-13T07:44:40.610174+00:00",
@@ -38334,6 +38319,21 @@
         "new_leads": 0
       },
       "run_id": "51759130866-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-25T16:33:23.031435+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "51815196987-1",
       "status": "BLOCKED"
     }
   ],
