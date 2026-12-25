@@ -112,6 +112,14 @@
       "url": "https://www.youtube.com/watch?v=0PgQ82XHrRQ",
       "video_id": "0PgQ82XHrRQ"
     },
+    "video:0R96QvzoPfI": {
+      "created_at": "2026-12-25T01:24:12.342668+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "video_id": "0R96QvzoPfI"
+    },
     "video:0WppbTW8nb4": {
       "created_at": "2026-12-13T13:24:29.124329+00:00",
       "kind": "new_video",
@@ -7352,6 +7360,14 @@
       "url": "https://www.youtube.com/watch?v=wBzU2krhFFY",
       "video_id": "wBzU2krhFFY"
     },
+    "video:wEkJ3qe5adM": {
+      "created_at": "2026-12-25T01:24:12.342679+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Holiday Fireplace with dots",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "video_id": "wEkJ3qe5adM"
+    },
     "video:wKzkKHInhHM": {
       "created_at": "2026-12-12T07:42:27.914543+00:00",
       "kind": "new_video",
@@ -8215,8 +8231,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-23T19:57:27.440700+00:00",
-      "last_monitored_at": "2026-12-23T19:57:27.440523+00:00",
+      "last_attempt_at": "2026-12-25T01:24:12.819471+00:00",
+      "last_monitored_at": "2026-12-25T01:24:12.819332+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8302,8 +8318,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-23T19:57:26.455864+00:00",
-      "last_monitored_at": "2026-12-23T19:57:26.455749+00:00",
+      "last_attempt_at": "2026-12-25T01:24:12.342877+00:00",
+      "last_monitored_at": "2026-12-25T01:24:12.342759+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -15069,6 +15085,28 @@
         "title": "Vindictus: Defying Fate - TGA Gameplay Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=0PgQ82XHrRQ",
         "video_id": "0PgQ82XHrRQ"
+      },
+      "0R96QvzoPfI": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-25T01:24:12.342649+00:00",
+        "id": "0R96QvzoPfI",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-24T17:00:02Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Get the most out of GPT-6.3 Astra",
+        "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+        "video_id": "0R96QvzoPfI"
       },
       "0WppbTW8nb4": {
         "api_verification": "verified",
@@ -33577,6 +33615,28 @@
         "url": "https://www.youtube.com/watch?v=wBzU2krhFFY",
         "video_id": "wBzU2krhFFY"
       },
+      "wEkJ3qe5adM": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2026-12-25T01:24:12.342675+00:00",
+        "id": "wEkJ3qe5adM",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-23T20:25:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Holiday Fireplace with dots",
+        "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+        "video_id": "wEkJ3qe5adM"
+      },
       "wKzkKHInhHM": {
         "api_verification": "verified",
         "attempts": 0,
@@ -34948,7 +35008,7 @@
       "upload": 0
     },
     "2026-12-24": {
-      "general": 12,
+      "general": 18,
       "search": 0,
       "upload": 0
     }
@@ -35404,46 +35464,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1499,
+  "revision": 1510,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T23:07:35.804047+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43326120082-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-12T23:07:35.815703+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 55
-      },
-      "run_id": "43326120082-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [],
-      "checked_at": "2026-11-12T23:07:37.020195+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43326120082-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -38267,6 +38290,57 @@
       },
       "run_id": "51668504678-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-25T01:24:11.820345+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "51701322782-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-25T01:24:12.868853+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "51701322782-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "YouTube uploader OAuth not configured",
+        "Operational email destination/route unconfirmed",
+        "Persistent production runner not verified"
+      ],
+      "checked_at": "2026-12-25T01:24:45.578202+00:00",
+      "command": "report",
+      "details": {
+        "control": {
+          "production_host_verified": false,
+          "publication_paused": true
+        },
+        "pending_alerts": 978,
+        "publication_count": 0,
+        "queues": {
+          "BLOG_VIDEO": 224,
+          "DAILY_TECH_RECAP": 9,
+          "EVERGREEN_TOP10": 123,
+          "FRESH_UPLOAD": 978
+        },
+        "verified_sources": 10
+      },
+      "run_id": "51701322782-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
