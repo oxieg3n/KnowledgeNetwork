@@ -8203,8 +8203,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-24T00:18:58.196250+00:00",
-      "last_monitored_at": "2026-12-24T00:18:58.196200+00:00",
+      "last_attempt_at": "2026-12-25T08:58:26.269091+00:00",
+      "last_monitored_at": "2026-12-25T08:58:26.268944+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -8260,8 +8260,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-24T00:18:57.418321+00:00",
-      "last_monitored_at": "2026-12-24T00:18:57.418271+00:00",
+      "last_attempt_at": "2026-12-25T08:58:25.815977+00:00",
+      "last_monitored_at": "2026-12-25T08:58:25.815914+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -35011,6 +35011,11 @@
       "general": 18,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-25": {
+      "general": 5,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35464,35 +35469,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1510,
+  "revision": 1518,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-12T23:07:40.354925+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 125,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 29,
-          "DAILY_TECH_RECAP": 1,
-          "EVERGREEN_TOP10": 30,
-          "FRESH_UPLOAD": 125
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43326120082-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38340,6 +38319,21 @@
         "verified_sources": 10
       },
       "run_id": "51701322782-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-25T08:58:25.488470+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "51759130866-1",
       "status": "BLOCKED"
     }
   ],
