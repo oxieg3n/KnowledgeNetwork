@@ -3416,6 +3416,14 @@
       "url": "https://www.youtube.com/watch?v=RYoEk21DgBY",
       "video_id": "RYoEk21DgBY"
     },
+    "video:RZuwi2ktu2M": {
+      "created_at": "2026-12-26T02:19:48.547650+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Wishing you happy holidays \u2728",
+      "url": "https://www.youtube.com/watch?v=RZuwi2ktu2M",
+      "video_id": "RZuwi2ktu2M"
+    },
     "video:R_sl8zEp9ng": {
       "created_at": "2026-11-18T11:37:37.325536+00:00",
       "kind": "new_video",
@@ -8191,8 +8199,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-24T21:17:05.310538+00:00",
-      "last_monitored_at": "2026-12-24T21:17:05.310424+00:00",
+      "last_attempt_at": "2026-12-26T02:19:48.547719+00:00",
+      "last_monitored_at": "2026-12-26T02:19:48.547675+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8362,8 +8370,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-24T21:17:06.132070+00:00",
-      "last_monitored_at": "2026-12-24T21:17:06.131948+00:00",
+      "last_attempt_at": "2026-12-26T02:19:49.080897+00:00",
+      "last_monitored_at": "2026-12-26T02:19:49.080843+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -23539,6 +23547,26 @@
         "url": "https://www.youtube.com/watch?v=RYoEk21DgBY",
         "video_id": "RYoEk21DgBY"
       },
+      "RZuwi2ktu2M": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-26T02:19:48.547639+00:00",
+        "id": "RZuwi2ktu2M",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-25T17:00:41Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Wishing you happy holidays \u2728",
+        "url": "https://www.youtube.com/watch?v=RZuwi2ktu2M",
+        "video_id": "RZuwi2ktu2M"
+      },
       "R_sl8zEp9ng": {
         "api_verification": "verified",
         "attempts": 0,
@@ -35069,7 +35097,7 @@
       "upload": 0
     },
     "2026-12-25": {
-      "general": 17,
+      "general": 23,
       "search": 0,
       "upload": 0
     }
@@ -35525,19 +35553,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1537,
+  "revision": 1546,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T07:44:41.476899+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 4
-      },
-      "run_id": "43387914673-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -38389,6 +38407,21 @@
       },
       "run_id": "51853875630-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-26T02:19:48.103660+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "51883046081-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
