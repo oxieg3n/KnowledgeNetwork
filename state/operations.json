@@ -8255,8 +8255,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-25T01:24:12.819471+00:00",
-      "last_monitored_at": "2026-12-25T01:24:12.819332+00:00",
+      "last_attempt_at": "2026-12-26T09:53:03.861758+00:00",
+      "last_monitored_at": "2026-12-26T09:53:03.861600+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8342,8 +8342,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-25T01:24:12.342877+00:00",
-      "last_monitored_at": "2026-12-25T01:24:12.342759+00:00",
+      "last_attempt_at": "2026-12-26T09:53:03.355187+00:00",
+      "last_monitored_at": "2026-12-26T09:53:03.355028+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -35100,6 +35100,11 @@
       "general": 23,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-26": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35553,50 +35558,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1546,
+  "revision": 1556,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-13T07:44:46.539365+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 126,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 33,
-          "DAILY_TECH_RECAP": 1,
-          "EVERGREEN_TOP10": 30,
-          "FRESH_UPLOAD": 126
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43387914673-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-13T10:55:38.311967+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43412885662-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-13T11:08:15.140341+00:00",
@@ -38422,6 +38386,31 @@
       },
       "run_id": "51883046081-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-26T09:53:02.867763+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "51930867171-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-26T09:53:03.946305+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "51930867171-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
