@@ -8179,8 +8179,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-26T20:51:22.176300+00:00",
-      "last_monitored_at": "2026-12-26T20:51:22.176202+00:00",
+      "last_attempt_at": "2026-12-27T23:49:14.757750+00:00",
+      "last_monitored_at": "2026-12-27T23:49:14.757595+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -8320,8 +8320,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-26T20:51:22.886889+00:00",
-      "last_monitored_at": "2026-12-26T20:51:22.886781+00:00",
+      "last_attempt_at": "2026-12-27T23:49:15.565351+00:00",
+      "last_monitored_at": "2026-12-27T23:49:15.565210+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -35144,7 +35144,7 @@
       "upload": 0
     },
     "2026-12-27": {
-      "general": 10,
+      "general": 16,
       "search": 0,
       "upload": 0
     }
@@ -35600,35 +35600,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1607,
+  "revision": 1616,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-13T11:21:42.310380+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 129,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 33,
-          "DAILY_TECH_RECAP": 1,
-          "EVERGREEN_TOP10": 31,
-          "FRESH_UPLOAD": 129
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43416415075-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-13T12:09:48.681364+00:00",
@@ -38452,6 +38426,21 @@
         "new_leads": 0
       },
       "run_id": "52161573381-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-27T23:49:14.018183+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "52190488668-1",
       "status": "BLOCKED"
     }
   ],
