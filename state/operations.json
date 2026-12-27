@@ -1408,6 +1408,14 @@
       "url": "https://www.youtube.com/watch?v=AVkhCctmnQQ",
       "video_id": "AVkhCctmnQQ"
     },
+    "video:AZby1baaflE": {
+      "created_at": "2026-12-27T07:10:22.673369+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Embark on an epic quest of \u1d50\u2071\u1d9c\u02b3\u1d52\u02e2\u1d9c\u1d52\u1d56\u2071\u1d9c \u1d56\u02b3\u1d52\u1d56\u1d52\u02b3\u1d57\u2071\u1d52\u207f\u02e2!",
+      "url": "https://www.youtube.com/watch?v=AZby1baaflE",
+      "video_id": "AZby1baaflE"
+    },
     "video:AcJdHN6pkE8": {
       "created_at": "2026-12-16T18:55:33.646829+00:00",
       "kind": "new_video",
@@ -8199,8 +8207,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-26T02:19:48.547719+00:00",
-      "last_monitored_at": "2026-12-26T02:19:48.547675+00:00",
+      "last_attempt_at": "2026-12-27T07:10:22.673487+00:00",
+      "last_monitored_at": "2026-12-27T07:10:22.673410+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8370,8 +8378,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-26T02:19:49.080897+00:00",
-      "last_monitored_at": "2026-12-26T02:19:49.080843+00:00",
+      "last_attempt_at": "2026-12-27T07:10:23.142967+00:00",
+      "last_monitored_at": "2026-12-27T07:10:23.142862+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -18419,6 +18427,26 @@
         "title": "The Spotter: Dig or Die - Official Launch Trailer | XBOX Series X|S",
         "url": "https://www.youtube.com/watch?v=AVkhCctmnQQ",
         "video_id": "AVkhCctmnQQ"
+      },
+      "AZby1baaflE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-27T07:10:22.673351+00:00",
+        "id": "AZby1baaflE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-26T20:00:24Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Embark on an epic quest of \u1d50\u2071\u1d9c\u02b3\u1d52\u02e2\u1d9c\u1d52\u1d56\u2071\u1d9c \u1d56\u02b3\u1d52\u1d56\u1d52\u02b3\u1d57\u2071\u1d52\u207f\u02e2!",
+        "url": "https://www.youtube.com/watch?v=AZby1baaflE",
+        "video_id": "AZby1baaflE"
       },
       "AcJdHN6pkE8": {
         "api_verification": "verified",
@@ -35111,7 +35139,7 @@
       "upload": 0
     },
     "2026-12-26": {
-      "general": 22,
+      "general": 28,
       "search": 0,
       "upload": 0
     }
@@ -35567,21 +35595,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1582,
+  "revision": 1591,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T11:21:37.834463+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43416415075-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38411,6 +38427,21 @@
       "command": "recap",
       "details": {},
       "run_id": "52033177923-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-27T07:10:22.135673+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "52073235544-1",
       "status": "BLOCKED"
     }
   ],
