@@ -8151,8 +8151,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-27T00:43:17.552609+00:00",
-      "last_monitored_at": "2026-12-27T00:43:17.552520+00:00",
+      "last_attempt_at": "2026-12-28T06:21:20.996621+00:00",
+      "last_monitored_at": "2026-12-28T06:21:20.996491+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8406,8 +8406,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-27T00:43:18.047850+00:00",
-      "last_monitored_at": "2026-12-27T00:43:18.047733+00:00",
+      "last_attempt_at": "2026-12-28T06:21:21.844208+00:00",
+      "last_monitored_at": "2026-12-28T06:21:21.844061+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -35144,7 +35144,7 @@
       "upload": 0
     },
     "2026-12-27": {
-      "general": 16,
+      "general": 22,
       "search": 0,
       "upload": 0
     }
@@ -35600,21 +35600,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1616,
+  "revision": 1625,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T12:09:48.681364+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43422832462-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38441,6 +38429,21 @@
         "new_leads": 0
       },
       "run_id": "52190488668-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-28T06:21:19.756352+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "52238659355-1",
       "status": "BLOCKED"
     }
   ],
