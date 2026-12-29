@@ -2032,6 +2032,14 @@
       "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
       "video_id": "G0-g_luTZMc"
     },
+    "video:G6dtvnz-VK4": {
+      "created_at": "2026-12-29T23:33:51.284982+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "2027 is shaping up nicely \ud83d\udcc5 #PS5",
+      "url": "https://www.youtube.com/watch?v=G6dtvnz-VK4",
+      "video_id": "G6dtvnz-VK4"
+    },
     "video:G9O1Ex3EXno": {
       "created_at": "2026-11-12T21:57:18.619674+00:00",
       "kind": "new_video",
@@ -6320,6 +6328,14 @@
       "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI",
       "video_id": "oWtHGZV5BxI"
     },
+    "video:oc6g1SO5PnE": {
+      "created_at": "2026-12-29T23:33:51.284992+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "What makes low-poly models and crunchy textures timelessly charming?  #PS5",
+      "url": "https://www.youtube.com/watch?v=oc6g1SO5PnE",
+      "video_id": "oc6g1SO5PnE"
+    },
     "video:ohOABLRVKgk": {
       "created_at": "2026-12-15T16:47:18.383641+00:00",
       "kind": "new_video",
@@ -6711,6 +6727,14 @@
       "title": "Hello from AWS re:Invent \ud83d\udc4b",
       "url": "https://www.youtube.com/watch?v=rO0NibB0lS4",
       "video_id": "rO0NibB0lS4"
+    },
+    "video:rQSttYjVq0U": {
+      "created_at": "2026-12-29T23:33:51.784542+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Introducing the XBOX Wireless Controller - Lunar New Year Special Edition",
+      "url": "https://www.youtube.com/watch?v=rQSttYjVq0U",
+      "video_id": "rQSttYjVq0U"
     },
     "video:rS0mS78XcGY": {
       "created_at": "2026-12-10T06:51:18.055096+00:00",
@@ -8151,8 +8175,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-28T06:21:20.996621+00:00",
-      "last_monitored_at": "2026-12-28T06:21:20.996491+00:00",
+      "last_attempt_at": "2026-12-29T23:33:51.285123+00:00",
+      "last_monitored_at": "2026-12-29T23:33:51.285018+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8406,8 +8430,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-28T06:21:21.844208+00:00",
-      "last_monitored_at": "2026-12-28T06:21:21.844061+00:00",
+      "last_attempt_at": "2026-12-29T23:33:51.784679+00:00",
+      "last_monitored_at": "2026-12-29T23:33:51.784557+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -20028,6 +20052,26 @@
         "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
         "video_id": "G0-g_luTZMc"
       },
+      "G6dtvnz-VK4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-29T23:33:51.284966+00:00",
+        "id": "G6dtvnz-VK4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-29T16:00:37Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "2027 is shaping up nicely \ud83d\udcc5 #PS5",
+        "url": "https://www.youtube.com/watch?v=G6dtvnz-VK4",
+        "video_id": "G6dtvnz-VK4"
+      },
       "G9O1Ex3EXno": {
         "api_verification": "verified",
         "attempts": 0,
@@ -30979,6 +31023,26 @@
         "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI",
         "video_id": "oWtHGZV5BxI"
       },
+      "oc6g1SO5PnE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-29T23:33:51.284989+00:00",
+        "id": "oc6g1SO5PnE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-28T16:00:27Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What makes low-poly models and crunchy textures timelessly charming?  #PS5",
+        "url": "https://www.youtube.com/watch?v=oc6g1SO5PnE",
+        "video_id": "oc6g1SO5PnE"
+      },
       "ohOABLRVKgk": {
         "api_verification": "verified",
         "attempts": 0,
@@ -31986,6 +32050,26 @@
         "title": "Hello from AWS re:Invent \ud83d\udc4b",
         "url": "https://www.youtube.com/watch?v=rO0NibB0lS4",
         "video_id": "rO0NibB0lS4"
+      },
+      "rQSttYjVq0U": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "channel_name": "Xbox",
+        "discovered_at": "2026-12-29T23:33:51.784523+00:00",
+        "id": "rQSttYjVq0U",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-29T17:00:19Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Introducing the XBOX Wireless Controller - Lunar New Year Special Edition",
+        "url": "https://www.youtube.com/watch?v=rQSttYjVq0U",
+        "video_id": "rQSttYjVq0U"
       },
       "rS0mS78XcGY": {
         "api_verification": "verified",
@@ -35154,7 +35238,7 @@
       "upload": 0
     },
     "2026-12-29": {
-      "general": 9,
+      "general": 15,
       "search": 0,
       "upload": 0
     }
@@ -35610,19 +35694,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1663,
+  "revision": 1672,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T13:30:53.445720+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43434278998-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -38440,6 +38514,21 @@
       },
       "run_id": "52580264653-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-29T23:33:50.738809+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 3
+      },
+      "run_id": "52637759582-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
