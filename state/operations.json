@@ -8263,8 +8263,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-27T14:31:17.790578+00:00",
-      "last_monitored_at": "2026-12-27T14:31:17.790427+00:00",
+      "last_attempt_at": "2026-12-29T01:51:27.289362+00:00",
+      "last_monitored_at": "2026-12-29T01:51:27.289212+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8350,8 +8350,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-27T14:31:17.138406+00:00",
-      "last_monitored_at": "2026-12-27T14:31:17.138274+00:00",
+      "last_attempt_at": "2026-12-29T01:51:26.797545+00:00",
+      "last_monitored_at": "2026-12-29T01:51:26.797434+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -35149,7 +35149,7 @@
       "upload": 0
     },
     "2026-12-28": {
-      "general": 6,
+      "general": 12,
       "search": 0,
       "upload": 0
     }
@@ -35605,62 +35605,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1635,
+  "revision": 1646,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-13T12:09:52.903499+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 129,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 33,
-          "DAILY_TECH_RECAP": 1,
-          "EVERGREEN_TOP10": 42,
-          "FRESH_UPLOAD": 129
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43422832462-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T12:25:04.673902+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43424955470-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-13T12:25:04.696935+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43424955470-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-13T12:25:05.425572+00:00",
@@ -38450,6 +38397,57 @@
       },
       "run_id": "52350484372-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-29T01:51:26.316119+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "52428371452-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-29T01:51:27.337243+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "52428371452-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "YouTube uploader OAuth not configured",
+        "Operational email destination/route unconfirmed",
+        "Persistent production runner not verified"
+      ],
+      "checked_at": "2026-12-29T01:51:51.897662+00:00",
+      "command": "report",
+      "details": {
+        "control": {
+          "production_host_verified": false,
+          "publication_paused": true
+        },
+        "pending_alerts": 982,
+        "publication_count": 0,
+        "queues": {
+          "BLOG_VIDEO": 224,
+          "DAILY_TECH_RECAP": 10,
+          "EVERGREEN_TOP10": 123,
+          "FRESH_UPLOAD": 982
+        },
+        "verified_sources": 10
+      },
+      "run_id": "52428371452-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
