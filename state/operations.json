@@ -8179,8 +8179,8 @@
         "https://www.youtube.com/@Webflow",
         "https://www.youtube.com/playlist?list=UUELSb-IYi_d5rYFOxWeOz5g"
       ],
-      "last_attempt_at": "2026-12-27T23:49:14.757750+00:00",
-      "last_monitored_at": "2026-12-27T23:49:14.757595+00:00",
+      "last_attempt_at": "2026-12-29T17:57:39.460498+00:00",
+      "last_monitored_at": "2026-12-29T17:57:39.460361+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Webflow",
@@ -8320,8 +8320,8 @@
         "https://www.youtube.com/@Framer",
         "https://www.youtube.com/playlist?list=UUW5gUZ7lKGrAbLOkHv2xfbw"
       ],
-      "last_attempt_at": "2026-12-27T23:49:15.565351+00:00",
-      "last_monitored_at": "2026-12-27T23:49:15.565210+00:00",
+      "last_attempt_at": "2026-12-29T17:57:39.984416+00:00",
+      "last_monitored_at": "2026-12-29T17:57:39.984343+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Framer",
@@ -35154,7 +35154,7 @@
       "upload": 0
     },
     "2026-12-29": {
-      "general": 4,
+      "general": 9,
       "search": 0,
       "upload": 0
     }
@@ -35610,36 +35610,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1654,
+  "revision": 1663,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-13T13:30:52.167515+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43434278998-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-13T13:30:52.189690+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43434278998-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-13T13:30:53.445720+00:00",
@@ -38441,6 +38414,31 @@
         "new_versions": 0
       },
       "run_id": "52491494448-1",
+      "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-29T17:57:38.676534+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "52580264653-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-29T17:57:40.049710+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 0
+      },
+      "run_id": "52580264653-1",
       "status": "PASS"
     }
   ],
