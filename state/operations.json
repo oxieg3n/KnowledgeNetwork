@@ -176,6 +176,14 @@
       "url": "https://www.youtube.com/watch?v=0zDPquLAT2I",
       "video_id": "0zDPquLAT2I"
     },
+    "video:10troJ5GsI0": {
+      "created_at": "2026-12-30T06:16:37.639927+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "The Lanayru region, home to the Zora and source of Hyrule's water. \ud83c\udf0a",
+      "url": "https://www.youtube.com/watch?v=10troJ5GsI0",
+      "video_id": "10troJ5GsI0"
+    },
     "video:12DGuTxjfmE": {
       "created_at": "2026-12-08T16:40:33.996339+00:00",
       "kind": "new_video",
@@ -4240,6 +4248,14 @@
       "url": "https://www.youtube.com/watch?v=YaaoIqGgQHU",
       "video_id": "YaaoIqGgQHU"
     },
+    "video:YeZg9SYCA-4": {
+      "created_at": "2026-12-30T06:16:37.639918+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "\ud83c\udfcc Good form!",
+      "url": "https://www.youtube.com/watch?v=YeZg9SYCA-4",
+      "video_id": "YeZg9SYCA-4"
+    },
     "video:Yf19aOaG3fU": {
       "created_at": "2026-11-26T05:00:05.435342+00:00",
       "kind": "new_video",
@@ -8231,8 +8247,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-28T17:44:30.287103+00:00",
-      "last_monitored_at": "2026-12-28T17:44:30.286959+00:00",
+      "last_attempt_at": "2026-12-30T06:16:37.640041+00:00",
+      "last_monitored_at": "2026-12-30T06:16:37.639950+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8402,8 +8418,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-28T17:44:31.214654+00:00",
-      "last_monitored_at": "2026-12-28T17:44:31.214561+00:00",
+      "last_attempt_at": "2026-12-30T06:16:38.142622+00:00",
+      "last_monitored_at": "2026-12-30T06:16:38.142497+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -15314,6 +15330,26 @@
         "title": "Holiday cheer has reached the search bar \u2728",
         "url": "https://www.youtube.com/watch?v=0zDPquLAT2I",
         "video_id": "0zDPquLAT2I"
+      },
+      "10troJ5GsI0": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-30T06:16:37.639924+00:00",
+        "id": "10troJ5GsI0",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-28T20:00:30Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Lanayru region, home to the Zora and source of Hyrule's water. \ud83c\udf0a",
+        "url": "https://www.youtube.com/watch?v=10troJ5GsI0",
+        "video_id": "10troJ5GsI0"
       },
       "12DGuTxjfmE": {
         "api_verification": "verified",
@@ -25687,6 +25723,26 @@
         "url": "https://www.youtube.com/watch?v=YaaoIqGgQHU",
         "video_id": "YaaoIqGgQHU"
       },
+      "YeZg9SYCA-4": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2026-12-30T06:16:37.639895+00:00",
+        "id": "YeZg9SYCA-4",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-29T20:00:22Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "\ud83c\udfcc Good form!",
+        "url": "https://www.youtube.com/watch?v=YeZg9SYCA-4",
+        "video_id": "YeZg9SYCA-4"
+      },
       "Yf19aOaG3fU": {
         "api_verification": "verified",
         "attempts": 0,
@@ -35238,7 +35294,7 @@
       "upload": 0
     },
     "2026-12-29": {
-      "general": 15,
+      "general": 21,
       "search": 0,
       "upload": 0
     }
@@ -35694,35 +35750,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1672,
+  "revision": 1681,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-13T13:30:57.660213+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 129,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 33,
-          "DAILY_TECH_RECAP": 1,
-          "EVERGREEN_TOP10": 42,
-          "FRESH_UPLOAD": 129
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43434278998-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38528,6 +38558,21 @@
         "new_leads": 3
       },
       "run_id": "52637759582-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-30T06:16:37.153478+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "52693251205-1",
       "status": "BLOCKED"
     }
   ],
