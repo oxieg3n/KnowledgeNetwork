@@ -4920,6 +4920,14 @@
       "url": "https://www.youtube.com/watch?v=co6G81wOYhY",
       "video_id": "co6G81wOYhY"
     },
+    "video:ctSHsEoSdTc": {
+      "created_at": "2026-12-30T21:19:48.238446+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Las Vegas, we\u2019ll see you soon. \ud83d\udc40",
+      "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc",
+      "video_id": "ctSHsEoSdTc"
+    },
     "video:dPUg3daIaP4": {
       "created_at": "2026-12-12T07:42:27.914588+00:00",
       "kind": "new_video",
@@ -6936,6 +6944,14 @@
       "url": "https://www.youtube.com/watch?v=s_YzD4S-fwY",
       "video_id": "s_YzD4S-fwY"
     },
+    "video:sdt2k-hHrSE": {
+      "created_at": "2026-12-30T21:19:48.238455+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "10 questions with someone who sees Earth a little differently. \ud83d\udef0\ufe0f",
+      "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE",
+      "video_id": "sdt2k-hHrSE"
+    },
     "video:sewdiX-dvKY": {
       "created_at": "2026-12-06T21:51:18.966546+00:00",
       "kind": "new_video",
@@ -8032,6 +8048,7 @@
     "https://poweredby.oxieg3n.com/blog/figma-wired-prototypes-design-handoff/": "5bc6473a4c43c483938d9c35ebb7e7f7ca14ec80548955fde4b6ec8c392a07b3",
     "https://poweredby.oxieg3n.com/blog/framer-image-shader-generation/": "a47c9998f6b71c45c185fc19d8df14bdb7cb3c7f0d07c6ace1c42f55845069c9",
     "https://poweredby.oxieg3n.com/blog/framer-template-quote-form-check/": "f0a2e6e6cf60f96707435a1400a3e8be3b80b403cd92a344b0996f4a2e9b2a61",
+    "https://poweredby.oxieg3n.com/blog/freshbooks-outage-reconcile-before-retry/": "324d95a0971d2beecc8758e3feb8db4af5cd050090872330d6fd2a391fd0d9ca",
     "https://poweredby.oxieg3n.com/blog/gabe-newell-before-valve/": "c9f2de7848dabede1a205510af2a3b7910c53eecdea6b5bd5ab307fa7cbe4903",
     "https://poweredby.oxieg3n.com/blog/gabe-newell-beyond-valve/": "0fdadbcd56353a0bfb9c20612be825fafad83f0751b3661b9c3574afff54ccc9",
     "https://poweredby.oxieg3n.com/blog/gabe-newell-dota-artifact/": "eda4c9b3d849c0688f56c559f14cb43be25a15bd4c3a87531bde4519b4a6d81f",
@@ -8275,8 +8292,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-29T09:29:56.472097+00:00",
-      "last_monitored_at": "2026-12-29T09:29:56.472048+00:00",
+      "last_attempt_at": "2026-12-30T21:19:48.238527+00:00",
+      "last_monitored_at": "2026-12-30T21:19:48.238459+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -8332,8 +8349,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-29T09:29:56.109424+00:00",
-      "last_monitored_at": "2026-12-29T09:29:56.109371+00:00",
+      "last_attempt_at": "2026-12-30T21:19:47.705015+00:00",
+      "last_monitored_at": "2026-12-30T21:19:47.704977+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -10654,6 +10671,19 @@
         "source_version": "d194d51fcb97229273c7bddc5e41a5b6a34873514b67fed24c679702b2c74b28",
         "status": "needs_editorial_review",
         "title": "Part 6: Gabe Newell\u2019s Valve: Flat Management and the Power of Steam"
+      },
+      "3a7d17caa029ef651a6722a6c9694afb566f695e9c41065f50e406f98099e5f4": {
+        "attempts": 0,
+        "canonical_url": "https://poweredby.oxieg3n.com/blog/freshbooks-outage-reconcile-before-retry/",
+        "discovered_at": "2026-12-30T21:19:48.583228+00:00",
+        "id": "3a7d17caa029ef651a6722a6c9694afb566f695e9c41065f50e406f98099e5f4",
+        "live_verified_at": "2026-12-30T21:19:48.583216+00:00",
+        "original_published_at": "Wed, 30 Dec 2026 17:37:32 +0000",
+        "primary_sources": [],
+        "rights_path": "original_required",
+        "source_version": "324d95a0971d2beecc8758e3feb8db4af5cd050090872330d6fd2a391fd0d9ca",
+        "status": "needs_editorial_review",
+        "title": "FreshBooks Recovery: What to Check Before You Resend an Invoice"
       },
       "3cc173060afdf2a3dc20a843f76b1576ae4a7c2c3410e7f036fb4fd431f3aabc": {
         "attempts": 0,
@@ -27442,6 +27472,26 @@
         "url": "https://www.youtube.com/watch?v=co6G81wOYhY",
         "video_id": "co6G81wOYhY"
       },
+      "ctSHsEoSdTc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-30T21:19:48.238431+00:00",
+        "id": "ctSHsEoSdTc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-30T17:24:21Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Las Vegas, we\u2019ll see you soon. \ud83d\udc40",
+        "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc",
+        "video_id": "ctSHsEoSdTc"
+      },
       "dPUg3daIaP4": {
         "api_verification": "verified",
         "attempts": 0,
@@ -32600,6 +32650,26 @@
         "url": "https://www.youtube.com/watch?v=s_YzD4S-fwY",
         "video_id": "s_YzD4S-fwY"
       },
+      "sdt2k-hHrSE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models"
+        ],
+        "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "channel_name": "NVIDIA",
+        "discovered_at": "2026-12-30T21:19:48.238452+00:00",
+        "id": "sdt2k-hHrSE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-29T19:32:04Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "10 questions with someone who sees Earth a little differently. \ud83d\udef0\ufe0f",
+        "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE",
+        "video_id": "sdt2k-hHrSE"
+      },
       "sewdiX-dvKY": {
         "api_verification": "verified",
         "attempts": 0,
@@ -35299,7 +35369,7 @@
       "upload": 0
     },
     "2026-12-30": {
-      "general": 5,
+      "general": 10,
       "search": 0,
       "upload": 0
     }
@@ -35755,34 +35825,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1689,
+  "revision": 1698,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-14T00:19:45.200470+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 11
-      },
-      "run_id": "43533434233-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [
-        "Editorial lineup, original script and approved narration/render required; no filler generated"
-      ],
-      "checked_at": "2026-11-14T00:19:47.067998+00:00",
-      "command": "recap",
-      "details": {},
-      "run_id": "43533434233-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38579,6 +38624,31 @@
       },
       "run_id": "52769721420-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-30T21:19:47.299727+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "52842164707-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-30T21:19:48.273256+00:00",
+      "command": "blog-sync",
+      "details": {
+        "new_versions": 1
+      },
+      "run_id": "52842164707-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
