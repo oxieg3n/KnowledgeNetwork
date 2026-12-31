@@ -936,6 +936,14 @@
       "url": "https://www.youtube.com/watch?v=6PfsfL50gvg",
       "video_id": "6PfsfL50gvg"
     },
+    "video:6aASQmyEF2E": {
+      "created_at": "2026-12-31T10:48:01.109942+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Can you guess the pitch? \u26be #PS5",
+      "url": "https://www.youtube.com/watch?v=6aASQmyEF2E",
+      "video_id": "6aASQmyEF2E"
+    },
     "video:6b78t_yCD-c": {
       "created_at": "2026-12-09T02:35:46.392043+00:00",
       "kind": "new_video",
@@ -3415,6 +3423,14 @@
       "title": "Vindictus: Defying Fate - Game Overview Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=R4Ql9j5O858",
       "video_id": "R4Ql9j5O858"
+    },
+    "video:RDB4Yf4KHkE": {
+      "created_at": "2026-12-31T10:48:01.109952+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Astro's putting the holiday time to good use #PS5",
+      "url": "https://www.youtube.com/watch?v=RDB4Yf4KHkE",
+      "video_id": "RDB4Yf4KHkE"
     },
     "video:RF7Tv4AF4tU": {
       "created_at": "2026-12-04T07:53:39.203201+00:00",
@@ -8208,8 +8224,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-29T23:33:51.285123+00:00",
-      "last_monitored_at": "2026-12-29T23:33:51.285018+00:00",
+      "last_attempt_at": "2026-12-31T10:48:01.110034+00:00",
+      "last_monitored_at": "2026-12-31T10:48:01.109971+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8463,8 +8479,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-29T23:33:51.784679+00:00",
-      "last_monitored_at": "2026-12-29T23:33:51.784557+00:00",
+      "last_attempt_at": "2026-12-31T10:48:01.480684+00:00",
+      "last_monitored_at": "2026-12-31T10:48:01.480609+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -17297,6 +17313,26 @@
         "url": "https://www.youtube.com/watch?v=6PfsfL50gvg",
         "video_id": "6PfsfL50gvg"
       },
+      "6aASQmyEF2E": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-31T10:48:01.109928+00:00",
+        "id": "6aASQmyEF2E",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-30T22:30:32Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Can you guess the pitch? \u26be #PS5",
+        "url": "https://www.youtube.com/watch?v=6aASQmyEF2E",
+        "video_id": "6aASQmyEF2E"
+      },
       "6b78t_yCD-c": {
         "api_verification": "verified",
         "attempts": 0,
@@ -23631,6 +23667,26 @@
         "title": "Vindictus: Defying Fate - Game Overview Trailer | PS5 Games",
         "url": "https://www.youtube.com/watch?v=R4Ql9j5O858",
         "video_id": "R4Ql9j5O858"
+      },
+      "RDB4Yf4KHkE": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+        "channel_name": "PlayStation",
+        "discovered_at": "2026-12-31T10:48:01.109948+00:00",
+        "id": "RDB4Yf4KHkE",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-30T18:15:34Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Astro's putting the holiday time to good use #PS5",
+        "url": "https://www.youtube.com/watch?v=RDB4Yf4KHkE",
+        "video_id": "RDB4Yf4KHkE"
       },
       "RF7Tv4AF4tU": {
         "api_verification": "verified",
@@ -35372,6 +35428,11 @@
       "general": 14,
       "search": 0,
       "upload": 0
+    },
+    "2026-12-31": {
+      "general": 6,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35825,24 +35886,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1705,
+  "revision": 1714,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-14T15:02:27.952536+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 4
-      },
-      "run_id": "43607985661-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38648,6 +38694,21 @@
         "new_leads": 0
       },
       "run_id": "52887814631-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-31T10:48:00.633621+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 2
+      },
+      "run_id": "52950813056-1",
       "status": "BLOCKED"
     }
   ],
