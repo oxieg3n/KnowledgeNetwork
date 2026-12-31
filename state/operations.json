@@ -8280,8 +8280,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-30T06:16:37.640041+00:00",
-      "last_monitored_at": "2026-12-30T06:16:37.639950+00:00",
+      "last_attempt_at": "2026-12-31T18:42:33.622986+00:00",
+      "last_monitored_at": "2026-12-31T18:42:33.622804+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8451,8 +8451,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-30T06:16:38.142622+00:00",
-      "last_monitored_at": "2026-12-30T06:16:38.142497+00:00",
+      "last_attempt_at": "2026-12-31T18:42:33.966259+00:00",
+      "last_monitored_at": "2026-12-31T18:42:33.966208+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -35430,7 +35430,7 @@
       "upload": 0
     },
     "2026-12-31": {
-      "general": 6,
+      "general": 11,
       "search": 0,
       "upload": 0
     }
@@ -35886,24 +35886,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1714,
+  "revision": 1722,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-14T19:55:42.498053+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 4
-      },
-      "run_id": "43634703997-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38709,6 +38694,21 @@
         "new_leads": 2
       },
       "run_id": "52950813056-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2026-12-31T18:42:33.149791+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "53019047914-1",
       "status": "BLOCKED"
     }
   ],
