@@ -8316,8 +8316,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2026-12-30T21:19:48.238527+00:00",
-      "last_monitored_at": "2026-12-30T21:19:48.238459+00:00",
+      "last_attempt_at": "2027-01-01T08:13:55.365648+00:00",
+      "last_monitored_at": "2027-01-01T08:13:55.365519+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -8373,8 +8373,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2026-12-30T21:19:47.705015+00:00",
-      "last_monitored_at": "2026-12-30T21:19:47.704977+00:00",
+      "last_attempt_at": "2027-01-01T08:13:54.865853+00:00",
+      "last_monitored_at": "2027-01-01T08:13:54.865778+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -35472,6 +35472,11 @@
       "general": 16,
       "search": 0,
       "upload": 0
+    },
+    "2027-01-01": {
+      "general": 5,
+      "search": 0,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35925,21 +35930,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1731,
+  "revision": 1739,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-15T07:27:21.596890+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43690010915-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "Bounded rotating batch; not all sources checked this run"
@@ -38743,6 +38736,21 @@
       "command": "recap",
       "details": {},
       "run_id": "53062481046-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-01T08:13:54.439107+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "53111614158-1",
       "status": "BLOCKED"
     }
   ],
