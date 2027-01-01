@@ -5704,6 +5704,14 @@
       "url": "https://www.youtube.com/watch?v=jKPF4i9pyDg",
       "video_id": "jKPF4i9pyDg"
     },
+    "video:jL8TOX4IxLQ": {
+      "created_at": "2027-01-01T00:30:27.027621+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "Preview iOS apps in Codex Cloud",
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "video_id": "jL8TOX4IxLQ"
+    },
     "video:jMTZpXBFiaw": {
       "created_at": "2026-12-10T06:51:18.055083+00:00",
       "kind": "new_video",
@@ -8336,8 +8344,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2026-12-30T14:26:27.234695+00:00",
-      "last_monitored_at": "2026-12-30T14:26:27.234651+00:00",
+      "last_attempt_at": "2027-01-01T00:30:27.380960+00:00",
+      "last_monitored_at": "2027-01-01T00:30:27.380914+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8423,8 +8431,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2026-12-30T14:26:26.875435+00:00",
-      "last_monitored_at": "2026-12-30T14:26:26.875375+00:00",
+      "last_attempt_at": "2027-01-01T00:30:27.027690+00:00",
+      "last_monitored_at": "2027-01-01T00:30:27.027625+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -12771,6 +12779,15 @@
         "discovered_at": "2026-12-27T00:43:18.112063+00:00",
         "id": "2026-12-26",
         "local_date": "2026-12-26",
+        "rights_path": "original_required",
+        "status": "needs_verified_story_lineup",
+        "story_ids": []
+      },
+      "2026-12-31": {
+        "attempts": 0,
+        "discovered_at": "2027-01-01T00:30:27.427669+00:00",
+        "id": "2026-12-31",
+        "local_date": "2026-12-31",
         "rights_path": "original_required",
         "status": "needs_verified_story_lineup",
         "story_ids": []
@@ -29492,6 +29509,28 @@
         "url": "https://www.youtube.com/watch?v=jKPF4i9pyDg",
         "video_id": "jKPF4i9pyDg"
       },
+      "jL8TOX4IxLQ": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "AI Models",
+          "Codex",
+          "ChatGPT"
+        ],
+        "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "channel_name": "OpenAI",
+        "discovered_at": "2027-01-01T00:30:27.027592+00:00",
+        "id": "jL8TOX4IxLQ",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2026-12-30T22:48:47Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Preview iOS apps in Codex Cloud",
+        "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+        "video_id": "jL8TOX4IxLQ"
+      },
       "jMTZpXBFiaw": {
         "api_verification": "verified",
         "attempts": 0,
@@ -35430,7 +35469,7 @@
       "upload": 0
     },
     "2026-12-31": {
-      "general": 11,
+      "general": 16,
       "search": 0,
       "upload": 0
     }
@@ -35886,39 +35925,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1722,
+  "revision": 1731,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-14T23:54:03.485067+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43655498757-1",
-      "status": "BLOCKED"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-15T06:26:04.303699+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 3
-      },
-      "run_id": "43685401760-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-15T07:27:21.596890+00:00",
@@ -38709,6 +38718,31 @@
         "new_leads": 0
       },
       "run_id": "53019047914-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-01T00:30:26.391800+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "53062481046-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Editorial lineup, original script and approved narration/render required; no filler generated"
+      ],
+      "checked_at": "2027-01-01T00:30:27.427509+00:00",
+      "command": "recap",
+      "details": {},
+      "run_id": "53062481046-1",
       "status": "BLOCKED"
     }
   ],
