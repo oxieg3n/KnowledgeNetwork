@@ -8232,8 +8232,8 @@
         "https://www.youtube.com/@PlayStation",
         "https://www.youtube.com/playlist?list=UU-2Y8dQb0S6DtpxNgAKoJKA"
       ],
-      "last_attempt_at": "2026-12-31T10:48:01.110034+00:00",
-      "last_monitored_at": "2026-12-31T10:48:01.109971+00:00",
+      "last_attempt_at": "2027-01-01T22:43:31.899538+00:00",
+      "last_monitored_at": "2027-01-01T22:43:31.899408+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "PlayStation",
@@ -8487,8 +8487,8 @@
         "https://www.youtube.com/@Xbox",
         "https://www.youtube.com/playlist?list=UUjBp_7RuDBUYbd1LegWEJ8g"
       ],
-      "last_attempt_at": "2026-12-31T10:48:01.480684+00:00",
-      "last_monitored_at": "2026-12-31T10:48:01.480609+00:00",
+      "last_attempt_at": "2027-01-01T22:43:32.704390+00:00",
+      "last_monitored_at": "2027-01-01T22:43:32.704226+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Xbox",
@@ -35474,7 +35474,7 @@
       "upload": 0
     },
     "2027-01-01": {
-      "general": 9,
+      "general": 15,
       "search": 0,
       "upload": 0
     }
@@ -35930,19 +35930,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1746,
+  "revision": 1755,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-15T07:27:22.606876+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 15
-      },
-      "run_id": "43690010915-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -38751,6 +38741,21 @@
         "new_leads": 0
       },
       "run_id": "53167610313-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-01T22:43:31.139360+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "53211172211-1",
       "status": "BLOCKED"
     }
   ],
