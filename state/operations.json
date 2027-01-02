@@ -7957,7 +7957,7 @@
       "ranking": "best_available"
     },
     "UCGIY_O-8vW4rfX98KlMkvRg": {
-      "checked_at": "2026-12-03T11:31:33.644552+00:00",
+      "checked_at": "2027-01-02T11:26:45.920669+00:00",
       "count": 10,
       "ranking": "best_available"
     },
@@ -7987,12 +7987,12 @@
       "ranking": "best_available"
     },
     "UC_x5XG1OV2P6uZZ5FSM9Ttw": {
-      "checked_at": "2026-12-03T11:31:34.028846+00:00",
+      "checked_at": "2027-01-02T11:26:46.305251+00:00",
       "count": 10,
       "ranking": "best_available"
     },
     "UCjBp_7RuDBUYbd1LegWEJ8g": {
-      "checked_at": "2026-11-22T11:18:14.341944+00:00",
+      "checked_at": "2027-01-02T11:26:45.540319+00:00",
       "count": 10,
       "ranking": "best_available"
     }
@@ -8352,8 +8352,8 @@
         "https://www.youtube.com/@Google",
         "https://www.youtube.com/playlist?list=UUK8sQmJBp8GCxrOtXWBpyEA"
       ],
-      "last_attempt_at": "2027-01-01T00:30:27.380960+00:00",
-      "last_monitored_at": "2027-01-01T00:30:27.380914+00:00",
+      "last_attempt_at": "2027-01-02T11:26:45.095380+00:00",
+      "last_monitored_at": "2027-01-02T11:26:45.095319+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google",
@@ -8439,8 +8439,8 @@
         "https://www.youtube.com/@OpenAI",
         "https://www.youtube.com/playlist?list=UUXZCJLdBC09xxGZ6gcdrc6A"
       ],
-      "last_attempt_at": "2027-01-01T00:30:27.027690+00:00",
-      "last_monitored_at": "2027-01-01T00:30:27.027625+00:00",
+      "last_attempt_at": "2027-01-02T11:26:44.648196+00:00",
+      "last_monitored_at": "2027-01-02T11:26:44.648055+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "OpenAI",
@@ -13790,6 +13790,24 @@
         "video_id": "Qyiautg41h8",
         "view_count": 73058538
       },
+      "RSGgCfbYrg0": {
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "collected_at": "2027-01-02T11:26:45.920652+00:00",
+        "discovered_at": "2027-01-02T11:26:45.920655+00:00",
+        "id": "RSGgCfbYrg0",
+        "rank": 7,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Luigi\u2019s Mansion 3 - Nintendo Switch Trailer - Nintendo E3 2019",
+        "url": "https://www.youtube.com/watch?v=RSGgCfbYrg0",
+        "video_id": "RSGgCfbYrg0",
+        "view_count": 7204602
+      },
       "RTmSrIFZanc": {
         "attempts": 0,
         "categories": [
@@ -14395,6 +14413,24 @@
         "video_id": "hGizn_843Mo",
         "view_count": 25732537
       },
+      "hczIkxpC7Tc": {
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+        "collected_at": "2027-01-02T11:26:45.540290+00:00",
+        "discovered_at": "2027-01-02T11:26:45.540293+00:00",
+        "id": "hczIkxpC7Tc",
+        "rank": 4,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "Xbox Game Pass: Play When You Want",
+        "url": "https://www.youtube.com/watch?v=hczIkxpC7Tc",
+        "video_id": "hczIkxpC7Tc",
+        "view_count": 11858685
+      },
       "hleLlcHwQLM": {
         "attempts": 0,
         "categories": [
@@ -14611,6 +14647,24 @@
         "url": "https://www.youtube.com/watch?v=mtjkqrvUg_4",
         "video_id": "mtjkqrvUg_4",
         "view_count": 3716691
+      },
+      "nij2SeF120M": {
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "collected_at": "2027-01-02T11:26:45.920630+00:00",
+        "discovered_at": "2027-01-02T11:26:45.920635+00:00",
+        "id": "nij2SeF120M",
+        "rank": 2,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "The Legend of Zelda \u2013 Official Trailer",
+        "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+        "video_id": "nij2SeF120M",
+        "view_count": 18265410
       },
       "nx_2KIwYEWA": {
         "attempts": 0,
@@ -14876,6 +14930,24 @@
         "url": "https://www.youtube.com/watch?v=wX9ybkEYDc0",
         "video_id": "wX9ybkEYDc0",
         "view_count": 14287695
+      },
+      "wr_RP850CIY": {
+        "attempts": 0,
+        "categories": [
+          "Google Gemini"
+        ],
+        "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+        "collected_at": "2027-01-02T11:26:46.305224+00:00",
+        "discovered_at": "2027-01-02T11:26:46.305227+00:00",
+        "id": "wr_RP850CIY",
+        "rank": 3,
+        "ranking": "best_available",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "What Googlers built with Gemini 4 Neon",
+        "url": "https://www.youtube.com/watch?v=wr_RP850CIY",
+        "video_id": "wr_RP850CIY",
+        "view_count": 22397733
       },
       "xKmEOXZsU_0": {
         "attempts": 0,
@@ -35505,6 +35577,11 @@
       "general": 20,
       "search": 0,
       "upload": 0
+    },
+    "2027-01-02": {
+      "general": 8,
+      "search": 3,
+      "upload": 0
     }
   },
   "render_jobs": {
@@ -35958,36 +36035,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1763,
+  "revision": 1778,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-15T07:41:25.806642+00:00",
-      "command": "seed",
-      "details": {
-        "category_entries": 150,
-        "distinct_names": 121,
-        "verified_channels": 10
-      },
-      "run_id": "43691051468-1",
-      "status": "PASS"
-    },
-    {
-      "blockers": [
-        "Bounded rotating batch; not all sources checked this run"
-      ],
-      "checked_at": "2026-11-15T07:41:25.851443+00:00",
-      "command": "monitor",
-      "details": {
-        "api_enabled": true,
-        "channels_attempted": 2,
-        "channels_registered": 10,
-        "new_leads": 0
-      },
-      "run_id": "43691051468-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-15T07:41:27.009939+00:00",
@@ -38774,6 +38824,31 @@
       },
       "run_id": "53241966053-1",
       "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-02T11:26:44.099280+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "53290792502-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [],
+      "checked_at": "2027-01-02T11:26:45.159414+00:00",
+      "command": "archive",
+      "details": {
+        "candidates": 30
+      },
+      "run_id": "53290792502-1",
+      "status": "PASS"
     }
   ],
   "schema_version": 1
