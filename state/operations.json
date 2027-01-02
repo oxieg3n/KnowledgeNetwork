@@ -8324,8 +8324,8 @@
         "https://www.youtube.com/@NVIDIA",
         "https://www.youtube.com/playlist?list=UUHuiy8bXnmK5nisYHUd1J5g"
       ],
-      "last_attempt_at": "2027-01-01T08:13:55.365648+00:00",
-      "last_monitored_at": "2027-01-01T08:13:55.365519+00:00",
+      "last_attempt_at": "2027-01-02T18:21:05.639738+00:00",
+      "last_monitored_at": "2027-01-02T18:21:05.639572+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "NVIDIA",
@@ -8381,8 +8381,8 @@
         "https://www.youtube.com/@GoogleDeepMind",
         "https://www.youtube.com/playlist?list=UUP7jMXSY2xbc3KCAE0MHQ-A"
       ],
-      "last_attempt_at": "2027-01-01T08:13:54.865853+00:00",
-      "last_monitored_at": "2027-01-01T08:13:54.865778+00:00",
+      "last_attempt_at": "2027-01-02T18:21:04.750250+00:00",
+      "last_monitored_at": "2027-01-02T18:21:04.750152+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google DeepMind",
@@ -35579,7 +35579,7 @@
       "upload": 0
     },
     "2027-01-02": {
-      "general": 8,
+      "general": 13,
       "search": 3,
       "upload": 0
     }
@@ -36035,19 +36035,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1778,
+  "revision": 1786,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [],
-      "checked_at": "2026-11-15T07:41:27.009939+00:00",
-      "command": "blog-sync",
-      "details": {
-        "new_versions": 0
-      },
-      "run_id": "43691051468-1",
-      "status": "PASS"
-    },
     {
       "blockers": [
         "YouTube uploader OAuth not configured",
@@ -38849,6 +38839,21 @@
       },
       "run_id": "53290792502-1",
       "status": "PASS"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-02T18:21:04.262497+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 0
+      },
+      "run_id": "53338404580-1",
+      "status": "BLOCKED"
     }
   ],
   "schema_version": 1
