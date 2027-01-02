@@ -1368,6 +1368,14 @@
       "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
       "video_id": "A4UNP-axGHU"
     },
+    "video:A9hZ9DytSzc": {
+      "created_at": "2027-01-02T03:27:03.967141+00:00",
+      "kind": "new_video",
+      "status": "pending",
+      "title": "New Year's Wishes from your Splatoon Raiders Friends!",
+      "url": "https://www.youtube.com/watch?v=A9hZ9DytSzc",
+      "video_id": "A9hZ9DytSzc"
+    },
     "video:AFclxMTQ2hI": {
       "created_at": "2026-11-12T21:57:26.204238+00:00",
       "kind": "new_video",
@@ -8288,8 +8296,8 @@
         "https://www.youtube.com/@NintendoAmerica",
         "https://www.youtube.com/playlist?list=UUGIY_O-8vW4rfX98KlMkvRg"
       ],
-      "last_attempt_at": "2026-12-31T18:42:33.622986+00:00",
-      "last_monitored_at": "2026-12-31T18:42:33.622804+00:00",
+      "last_attempt_at": "2027-01-02T03:27:03.967278+00:00",
+      "last_monitored_at": "2027-01-02T03:27:03.967161+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Nintendo of America",
@@ -8459,8 +8467,8 @@
         "https://www.youtube.com/@GoogleDevelopers",
         "https://www.youtube.com/playlist?list=UU_x5XG1OV2P6uZZ5FSM9Ttw"
       ],
-      "last_attempt_at": "2026-12-31T18:42:33.966259+00:00",
-      "last_monitored_at": "2026-12-31T18:42:33.966208+00:00",
+      "last_attempt_at": "2027-01-02T03:27:04.335844+00:00",
+      "last_monitored_at": "2027-01-02T03:27:04.335794+00:00",
       "media_reuse_rights": "research only; not a license to download or republish",
       "monitor_method": "youtube_data_api",
       "name": "Google for Developers",
@@ -18426,6 +18434,26 @@
         "title": "How your dot can keep work moving while you\u2019re away",
         "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
         "video_id": "A4UNP-axGHU"
+      },
+      "A9hZ9DytSzc": {
+        "api_verification": "verified",
+        "attempts": 0,
+        "categories": [
+          "Gaming"
+        ],
+        "channel_id": "UCGIY_O-8vW4rfX98KlMkvRg",
+        "channel_name": "Nintendo of America",
+        "discovered_at": "2027-01-02T03:27:03.967123+00:00",
+        "id": "A9hZ9DytSzc",
+        "live_state": "none",
+        "metadata_source": "youtube_data_api",
+        "primary_sources": [],
+        "published_at": "2027-01-01T08:01:28Z",
+        "rights_path": "original_required",
+        "status": "needs_editorial_review",
+        "title": "New Year's Wishes from your Splatoon Raiders Friends!",
+        "url": "https://www.youtube.com/watch?v=A9hZ9DytSzc",
+        "video_id": "A9hZ9DytSzc"
       },
       "AFclxMTQ2hI": {
         "api_verification": "verified",
@@ -35474,7 +35502,7 @@
       "upload": 0
     },
     "2027-01-01": {
-      "general": 15,
+      "general": 20,
       "search": 0,
       "upload": 0
     }
@@ -35930,35 +35958,9 @@
       "status": "rendered_pending_review"
     }
   },
-  "revision": 1755,
+  "revision": 1763,
   "rights_ledger": {},
   "runs": [
-    {
-      "blockers": [
-        "YouTube uploader OAuth not configured",
-        "Operational email destination/route unconfirmed",
-        "Persistent production runner not verified"
-      ],
-      "checked_at": "2026-11-15T07:27:29.512873+00:00",
-      "command": "report",
-      "details": {
-        "control": {
-          "production_host_verified": false,
-          "publication_paused": true
-        },
-        "pending_alerts": 154,
-        "publication_count": 0,
-        "queues": {
-          "BLOG_VIDEO": 48,
-          "DAILY_TECH_RECAP": 2,
-          "EVERGREEN_TOP10": 42,
-          "FRESH_UPLOAD": 154
-        },
-        "verified_sources": 10
-      },
-      "run_id": "43690010915-1",
-      "status": "BLOCKED"
-    },
     {
       "blockers": [],
       "checked_at": "2026-11-15T07:41:25.806642+00:00",
@@ -38756,6 +38758,21 @@
         "new_leads": 0
       },
       "run_id": "53211172211-1",
+      "status": "BLOCKED"
+    },
+    {
+      "blockers": [
+        "Bounded rotating batch; not all sources checked this run"
+      ],
+      "checked_at": "2027-01-02T03:27:03.523555+00:00",
+      "command": "monitor",
+      "details": {
+        "api_enabled": true,
+        "channels_attempted": 2,
+        "channels_registered": 10,
+        "new_leads": 1
+      },
+      "run_id": "53241966053-1",
       "status": "BLOCKED"
     }
   ],
